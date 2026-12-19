@@ -1,0 +1,110 @@
+# Wintertraining – 6-Wochen-Plan als App
+
+Web-App fürs Handy: zeigt jeden Tag die passende Einheit aus dem Fußball-Wintertrainingsplan,
+protokolliert Sätze, Schüsse (Routine / Zielzone / Tor), RPE, Leiste und Lernjournal und zeigt
+den Fortschritt Richtung Verbandsliga.
+
+## Starten
+
+Voraussetzung: [Node.js](https://nodejs.org) ab Version 20.
+
+```bash
+npm install      # einmalig
+npm run dev      # startet die App unter http://localhost:5173
+```
+
+Der Befehl zeigt auch eine Netzwerk-Adresse (z. B. `http://192.168.0.23:5173`). Die kannst du auf dem
+Handy im selben WLAN öffnen.
+
+Weitere Befehle:
+
+| Befehl | Was passiert |
+| --- | --- |
+| `npm test` | alle Tests ausführen |
+| `npm run build` | fertige App nach `dist/` bauen |
+| `npm run preview` | gebaute App lokal ansehen |
+
+## Auf dem Handy wie eine App
+
+Die App ist eine Web-App (PWA). Am einfachsten über GitHub Pages:
+
+1. Den Code in ein GitHub-Repository hochladen (Branch `main`).
+2. Im Repository unter **Settings → Pages → Build and deployment → Source** „GitHub Actions“ wählen.
+3. Bei jedem Push laufen die Tests, danach wird die App automatisch unter
+   `https://<dein-name>.github.io/<repo-name>/` veröffentlicht.
+4. Den Link auf dem Handy öffnen und **„Zum Startbildschirm hinzufügen“** wählen
+   (iPhone: Teilen-Symbol, Android: Menü ⋮). Danach startet sie wie eine App und läuft auch offline.
+
+**Deine Daten bleiben nur auf deinem Handy** (im Browser-Speicher). Der Code auf GitHub enthält
+keine Protokolle. Unter **Mehr → Backup** kannst du eine Sicherung herunterladen und wieder laden,
+z. B. beim Handywechsel.
+
+## Bedienung in Kürze
+
+- **Heute:** Einheit des Tages mit allen Übungen, Sätzen, Wiederholungen und Pausen. Satz antippen,
+  dann startet die Pause automatisch. Bei Zeitübungen startet „▶ Satz“ erst die Belastung, dann die Pause.
+- **Schüsse erfassen:** pro Schuss Routine, Zielzone und Tor jeweils mit Ja oder Nein beantworten.
+  Nach der dritten Antwort wird der Schuss gespeichert. Nach einem Fehlschuss erscheint 5 s lang der Reset.
+  Bei Druckstufe 3–4 sagt die App nach jeder Serie, ob die Challenge geschafft ist.
+- **Einheit abschließen:** RPE, Leiste (0–10), Notiz zur Nervosität und Lernjournal.
+  Leiste über 0 zeigt sofort die Warnzeichen-Regel und sperrt 48 h Schüsse und Richtungswechsel.
+- **Woche:** Wochenlog, Schüsse gegen Wochenziel, Steigerungsregel (steigern oder Woche wiederholen)
+  und Druck-Leiter (Stufe halten bei Routine-Quote unter 70 %).
+- **Fortschritt:** Quoten-Verlauf über die Wochen und Tests von Woche 1 und Woche 6 nebeneinander.
+- **Timer:** Pausen-Timer, Atemübung (4 s ein, 6 s aus) und 5-Minuten-Visualisierung.
+- **Mehr:** Startdatum, Winterpause 4 oder 6 Wochen, Backup, eigener Plan, Regeln.
+
+Zum Ausprobieren eines anderen Tages: `?heute=2027-01-07` an die Adresse hängen,
+z. B. `http://localhost:5173/?heute=2027-01-07`.
+
+## Den Plan anpassen
+
+Der komplette Trainingsplan steht in **`src/data/plan.json`**, nicht im Code. Welche Felder es gibt,
+steht in `src/plan/types.ts`. Die wichtigsten:
+
+- `phases`: RPE-Zielbereich, Druckstufe und Schussziel pro Phase
+- `schedules`: welche Planwoche bei 6 bzw. 4 Wochen Winterpause dran ist
+  (`"4": ["W1", "W3", "W4", "W6"]`)
+- `weeks`: Woche → Tag (`mo` … `so`) → Blöcke → Übungen mit `sets`, `reps`, `durationSec`,
+  `restSec`, `shots` (Schüsse pro Serie), `pressureLevel`, `intensity`, `note`
+- `mental`, `pressureLadder`, `progressionRule`, `groinRule`, `warmup`, `tests`: Regeln und Texte
+
+Nach einer Änderung `npm test` ausführen. Ein Test prüft, ob der Plan gültig ist (z. B. doppelte
+Übungs-IDs, fehlende Tage, unbekannte Druckstufen). Alternativ geht es ohne Code: In der App unter
+**Mehr → Trainingsplan anpassen** den Plan herunterladen, ändern und wieder laden.
+
+### Annahmen beim Übertragen des Plans
+
+Wo der Plan keine genauen Mengen nennt, steht in der App ein Hinweis an der Einheit:
+
+- Phase 2, Serie C „aus 4 Winkeln“: 4 × 4 Schüsse (eine Serie pro Winkel).
+- Phase 3, Woche 5: Mengen im Abschluss-Block (Mo) und in der Challenge-Runde (Do) wie in Phase 2.
+  Freistöße und Antritte am Donnerstag sind nicht aufgeführt und deshalb nicht drin.
+- Woche 6, Montag: lockerer Abschluss mit 1 × 6 + 1 × 4 (schwacher Fuß), also etwa halbes Volumen.
+- Der Starttest liegt am Donnerstag von Woche 1 vor dem normalen Programm.
+- Für die Steigerungsregel zählen die Trainingstage (Mo, Di, Do, Sa) als „alle Einheiten“.
+  RPE: jede Einheit muss im Zielbereich liegen (`progressionRule.rpeCheck`, alternativ `"average"`).
+- Pausen, die der Plan nicht nennt (z. B. Plank), sind leer gelassen.
+
+## Logik und Tests
+
+Die Logik steckt in reinen Funktionen unter `src/logic/`:
+
+| Datei | Inhalt |
+| --- | --- |
+| `schedule.ts` | Phase, Woche und Einheit nach Datum, 4/6-Wochen-Zuordnung, Wochen wiederholen |
+| `quotes.ts` | Routine-, Zielzonen- und Torquote, Quoten je Druckstufe, Challenge |
+| `progression.ts` | Steigerungsregel und Druck-Leiter |
+| `groin.ts` | Warnzeichen-Regel Leiste (48-h-Sperre, Arzt nach 3 Tagen) |
+| `testresults.ts` | Start-/End-Test, Wiederholsprints (Durchschnitt, Abfall) |
+
+Tests liegen in `tests/` (Vitest). `tests/app.test.tsx` klickt außerdem eine komplette Einheit durch.
+
+```bash
+npm test
+```
+
+## Technik
+
+React 19, TypeScript, Vite. Keine Server, keine Konten. Der Service Worker für den Offline-Betrieb
+wird beim Build automatisch erzeugt (`vite.config.ts`).

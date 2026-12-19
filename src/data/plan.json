@@ -1,0 +1,3584 @@
+{
+  "version": 1,
+  "title": "6-Wochen-Wintertrainingsplan",
+  "profile": {
+    "role": "Zehner und Stürmer, B-Jugend Kreisliga",
+    "goal": "Nächste Saison Verbandsliga oder höher",
+    "strengths": [
+      "Technik",
+      "Dribbling",
+      "Freistöße",
+      "Spielübersicht",
+      "Passspiel"
+    ],
+    "weaknesses": [
+      "Mentale Stärke",
+      "Torabschluss",
+      "Erfahrung als Offensivspieler",
+      "Nervosität vor dem Tor"
+    ],
+    "notes": [
+      "Früher ein Muskelfaserriss an der Leiste, inzwischen voll verheilt. Die Vorbeugung bleibt fester Teil des Plans.",
+      "Kein Gewichtsziel."
+    ]
+  },
+  "weekStructure": {
+    "mo": "Technik und Dribbling + 15 Min. Abschluss-Block (60 Min.)",
+    "di": "Fitnessstudio: Kraft, Rumpf, Leistenprävention (50–60 Min.)",
+    "mi": "Erholung + 5 Min. Visualisierung",
+    "do": "Zehner- und Stürmertraining, Schwerpunkt Abschluss (70 Min.)",
+    "fr": "Erholung + 5 Min. Atemübung und Visualisierung",
+    "sa": "Schnelligkeit, Ausdauer, Abschluss nach Belastung (60 Min.)",
+    "so": "Regeneration: Spaziergang, 10 Min. Mobility, 5 Min. Visualisierung"
+  },
+  "phases": [
+    {
+      "id": 1,
+      "name": "Phase 1",
+      "rpe": {
+        "min": 6,
+        "max": 7
+      },
+      "pressure": "1–2",
+      "shotsPerWeek": {
+        "min": 60,
+        "max": 70
+      },
+      "routineShortForm": false,
+      "zoneRateCounts": false,
+      "notes": [
+        "Schüsse in Woche 1 mit ca. 80 % Kraft, ab Woche 2 voll.",
+        "Richtungswechsel in Woche 1 bei 75–80 %, in Woche 2 bei 80–85 %.",
+        "In Phase 1 zählt nur die Routine-Quote."
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Phase 2",
+      "rpe": {
+        "min": 7,
+        "max": 8
+      },
+      "pressure": "3",
+      "shotsPerWeek": {
+        "min": 70,
+        "max": 90
+      },
+      "routineShortForm": true,
+      "zoneRateCounts": true,
+      "notes": [
+        "Sprinttempo 85–90 %.",
+        "Routine auch als Kurzform: ein Atemzug + Ecke."
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Phase 3",
+      "rpe": {
+        "min": 7,
+        "max": 8
+      },
+      "pressure": "4–5",
+      "shotsPerWeek": {
+        "min": 80,
+        "max": 90
+      },
+      "routineShortForm": true,
+      "zoneRateCounts": true,
+      "notes": [
+        "Woche 6 ist Testwoche mit etwa halbem Volumen."
+      ]
+    }
+  ],
+  "schedules": {
+    "4": [
+      "W1",
+      "W3",
+      "W4",
+      "W6"
+    ],
+    "6": [
+      "W1",
+      "W2",
+      "W3",
+      "W4",
+      "W5",
+      "W6"
+    ]
+  },
+  "weeks": [
+    {
+      "id": "W1",
+      "phase": 1,
+      "label": "Woche 1",
+      "pressureLevels": [
+        1,
+        2
+      ],
+      "notes": [
+        "Schüsse mit ca. 80 % Kraft.",
+        "Richtungswechsel bei 75–80 %."
+      ],
+      "days": {
+        "mo": {
+          "title": "Technik und Dribbling + Abschluss-Block",
+          "type": "training",
+          "durationMin": "60",
+          "blocks": [
+            {
+              "title": "Vorbereitung",
+              "kind": "prep",
+              "exercises": [
+                {
+                  "id": "atmung",
+                  "name": "Atemübung",
+                  "dose": "5 Zyklen",
+                  "intensity": "4 s ein, 6 s aus",
+                  "tool": "breathing",
+                  "note": "Vor jedem Training"
+                },
+                {
+                  "id": "aufwaermen",
+                  "name": "Standard-Aufwärmen",
+                  "dose": "10–15 Min.",
+                  "tool": "warmup"
+                }
+              ]
+            },
+            {
+              "title": "Technik und Dribbling",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "wandpass",
+                  "name": "Wandpässe rechts/links",
+                  "sets": 4,
+                  "durationSec": 45,
+                  "restSec": 30
+                },
+                {
+                  "id": "wandpass-schwach",
+                  "name": "Wandpässe nur schwacher Fuß",
+                  "sets": 2,
+                  "durationSec": 45,
+                  "restSec": 30,
+                  "weakFoot": true
+                },
+                {
+                  "id": "annahme",
+                  "name": "Annahme mit Schulterblick",
+                  "sets": 4,
+                  "reps": 8,
+                  "restSec": 30
+                },
+                {
+                  "id": "slalom",
+                  "name": "Slalom um 6 Hütchen",
+                  "sets": 6,
+                  "setLabel": "Durchgänge",
+                  "restSec": 45,
+                  "intensity": "75–80 %",
+                  "load": [
+                    "richtungswechsel"
+                  ],
+                  "note": "Davon 3 Durchgänge mit links beginnen"
+                },
+                {
+                  "id": "tempowechsel",
+                  "name": "Dribbling mit Tempowechsel im 10 × 10 m Feld",
+                  "sets": 5,
+                  "durationSec": 40,
+                  "restSec": 30,
+                  "intensity": "75–80 %",
+                  "load": [
+                    "richtungswechsel"
+                  ]
+                },
+                {
+                  "id": "wand-paesse",
+                  "name": "Pässe an die Wand",
+                  "sets": 3,
+                  "reps": 12,
+                  "perSide": "pro Fuß",
+                  "restSec": 30
+                }
+              ]
+            },
+            {
+              "title": "Abschluss-Block (15 Min.)",
+              "kind": "shooting",
+              "exercises": [
+                {
+                  "id": "einschiessen",
+                  "name": "Lockere Schüsse zum Einschießen",
+                  "dose": "5 Schüsse",
+                  "load": [
+                    "schuss"
+                  ],
+                  "note": "Vor jedem Schussblock (Teil des Standard-Aufwärmens)"
+                },
+                {
+                  "id": "ruhend",
+                  "name": "Schüsse vom ruhenden Ball aus 12–16 m",
+                  "sets": 2,
+                  "shots": 6,
+                  "restSec": 60,
+                  "intensity": "ca. 80 % Kraft",
+                  "pressureLevel": 1,
+                  "load": [
+                    "schuss"
+                  ],
+                  "note": "Zielecke vorher ansagen"
+                },
+                {
+                  "id": "ruhend-schwach",
+                  "name": "Schwacher Fuß vom ruhenden Ball",
+                  "sets": 1,
+                  "shots": 5,
+                  "restSec": 60,
+                  "intensity": "ca. 80 % Kraft",
+                  "pressureLevel": 1,
+                  "weakFoot": true,
+                  "load": [
+                    "schuss"
+                  ],
+                  "note": "Zielecke vorher ansagen"
+                }
+              ]
+            }
+          ]
+        },
+        "di": {
+          "title": "Fitnessstudio: Kraft, Rumpf, Leistenprävention",
+          "type": "training",
+          "durationMin": "50–60",
+          "blocks": [
+            {
+              "title": "Vorbereitung",
+              "kind": "prep",
+              "exercises": [
+                {
+                  "id": "atmung",
+                  "name": "Atemübung",
+                  "dose": "5 Zyklen",
+                  "intensity": "4 s ein, 6 s aus",
+                  "tool": "breathing",
+                  "note": "Vor jedem Training"
+                },
+                {
+                  "id": "aufwaermen",
+                  "name": "Standard-Aufwärmen",
+                  "dose": "10–15 Min.",
+                  "tool": "warmup"
+                }
+              ]
+            },
+            {
+              "title": "Kraft",
+              "kind": "main",
+              "note": "Last so wählen, dass noch 3–4 Wiederholungen übrig wären.",
+              "exercises": [
+                {
+                  "id": "kniebeuge",
+                  "name": "Goblet-Kniebeuge",
+                  "sets": 3,
+                  "reps": 8,
+                  "restSec": 90
+                },
+                {
+                  "id": "rdl",
+                  "name": "Rumänisches Kreuzheben mit Kurzhanteln",
+                  "sets": 3,
+                  "reps": 8,
+                  "restSec": 90
+                },
+                {
+                  "id": "ausfallschritt",
+                  "name": "Ausfallschritt rückwärts",
+                  "sets": 3,
+                  "reps": 8,
+                  "perSide": "pro Bein",
+                  "restSec": 60
+                },
+                {
+                  "id": "hipthrust",
+                  "name": "Hip Thrust",
+                  "sets": 3,
+                  "reps": 10,
+                  "restSec": 60
+                },
+                {
+                  "id": "bank",
+                  "name": "Kurzhantel-Bankdrücken oder Liegestütz",
+                  "sets": 3,
+                  "reps": "8–10",
+                  "restSec": 60
+                },
+                {
+                  "id": "rudern",
+                  "name": "Einarmiges Rudern",
+                  "sets": 3,
+                  "reps": 10,
+                  "perSide": "pro Seite",
+                  "restSec": 60
+                }
+              ]
+            },
+            {
+              "title": "Rumpf und Leistenprävention",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "plank",
+                  "name": "Plank",
+                  "sets": 3,
+                  "durationSec": 30
+                },
+                {
+                  "id": "seitstuetz",
+                  "name": "Seitstütz",
+                  "sets": 3,
+                  "durationSec": 20,
+                  "perSide": "pro Seite"
+                },
+                {
+                  "id": "copenhagen",
+                  "name": "Copenhagen-Plank Kurzhebel",
+                  "sets": 3,
+                  "durationSec": 15,
+                  "perSide": "pro Seite",
+                  "restSec": 45
+                }
+              ]
+            }
+          ]
+        },
+        "mi": {
+          "title": "Erholung + Visualisierung",
+          "type": "recovery",
+          "durationMin": "5",
+          "blocks": [
+            {
+              "title": "Mental",
+              "kind": "mental",
+              "exercises": [
+                {
+                  "id": "visualisierung",
+                  "name": "Visualisierung",
+                  "durationSec": 300,
+                  "tool": "visualization",
+                  "note": "Erst ein erfolgreicher Abschluss, dann ein Fehlschuss mit Reset"
+                }
+              ]
+            }
+          ]
+        },
+        "do": {
+          "title": "Zehner- und Stürmertraining, Schwerpunkt Abschluss",
+          "type": "training",
+          "durationMin": "70",
+          "notes": [
+            "Heute ist Starttest: Tests direkt nach dem kompletten Aufwärmen, mit vollem Einsatz (auch die Schüsse, obwohl sonst in Woche 1 nur ca. 80 % Kraft)."
+          ],
+          "blocks": [
+            {
+              "title": "Vorbereitung",
+              "kind": "prep",
+              "exercises": [
+                {
+                  "id": "atmung",
+                  "name": "Atemübung",
+                  "dose": "5 Zyklen",
+                  "intensity": "4 s ein, 6 s aus",
+                  "tool": "breathing",
+                  "note": "Vor jedem Training"
+                },
+                {
+                  "id": "aufwaermen",
+                  "name": "Standard-Aufwärmen",
+                  "dose": "12 Min.",
+                  "tool": "warmup"
+                }
+              ]
+            },
+            {
+              "title": "Starttest",
+              "kind": "test",
+              "testSlot": "start",
+              "note": "Voller Einsatz nach komplettem Aufwärmen. Ergebnisse unter „Tests“ eintragen.",
+              "exercises": [
+                {
+                  "id": "t-ruhend",
+                  "name": "Schusstest: ruhender Ball aus 16 m",
+                  "sets": 1,
+                  "shots": 10,
+                  "pressureLevel": 1,
+                  "testKey": "shotStatic",
+                  "load": [
+                    "schuss"
+                  ]
+                },
+                {
+                  "id": "t-dribbling",
+                  "name": "Schusstest: nach Dribbling",
+                  "sets": 1,
+                  "shots": 10,
+                  "pressureLevel": 1,
+                  "testKey": "shotDribble",
+                  "load": [
+                    "schuss",
+                    "richtungswechsel"
+                  ]
+                },
+                {
+                  "id": "t-direkt",
+                  "name": "Schusstest: direkt nach Zuspiel",
+                  "sets": 1,
+                  "shots": 10,
+                  "pressureLevel": 1,
+                  "testKey": "shotDirect",
+                  "load": [
+                    "schuss"
+                  ]
+                },
+                {
+                  "id": "t-druck",
+                  "name": "Schusstest mit Druck: Direktschüsse",
+                  "sets": 1,
+                  "shots": 10,
+                  "pressureLevel": 4,
+                  "testKey": "shotPressure",
+                  "load": [
+                    "schuss"
+                  ],
+                  "note": "Stufe 4: Zuschauer zählt mit oder Handy filmt"
+                },
+                {
+                  "id": "t-sprint10",
+                  "name": "10-m-Sprint",
+                  "dose": "Zeit in s",
+                  "testKey": "sprint10m"
+                },
+                {
+                  "id": "t-5105",
+                  "name": "5-10-5",
+                  "dose": "Zeit in s",
+                  "testKey": "agility5105",
+                  "load": [
+                    "richtungswechsel"
+                  ]
+                },
+                {
+                  "id": "t-sprung",
+                  "name": "Standsprung",
+                  "dose": "Reichhöhe in cm",
+                  "testKey": "standingJump"
+                },
+                {
+                  "id": "t-wdh",
+                  "name": "Wiederholsprints",
+                  "sets": 6,
+                  "distance": "30 m",
+                  "intensity": "alle 30 s",
+                  "testKey": "repeatSprints",
+                  "note": "Alle 6 Zeiten notieren (Durchschnitt und Abfall rechnet die App)"
+                }
+              ]
+            },
+            {
+              "title": "Passspiel",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "steckpass",
+                  "name": "Steckpässe durch ein 1-m-Hütchentor aus 15–20 m",
+                  "sets": 4,
+                  "reps": 6,
+                  "perSide": "pro Fuß"
+                },
+                {
+                  "id": "slalom-pass",
+                  "name": "Slalom mit anschließendem Pass",
+                  "sets": 6,
+                  "setLabel": "Durchgänge",
+                  "intensity": "75–80 %",
+                  "load": [
+                    "richtungswechsel"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Abschluss",
+              "kind": "shooting",
+              "exercises": [
+                {
+                  "id": "einschiessen",
+                  "name": "Lockere Schüsse zum Einschießen",
+                  "dose": "5 Schüsse",
+                  "load": [
+                    "schuss"
+                  ],
+                  "note": "Vor jedem Schussblock (Teil des Standard-Aufwärmens)"
+                },
+                {
+                  "id": "a",
+                  "name": "A · Ruhender Ball aus 16 m",
+                  "sets": 2,
+                  "shots": 5,
+                  "intensity": "ca. 80 % Kraft",
+                  "pressureLevel": 1,
+                  "load": [
+                    "schuss"
+                  ]
+                },
+                {
+                  "id": "b",
+                  "name": "B · Nach Slalom aus 14–18 m",
+                  "sets": 2,
+                  "shots": 5,
+                  "intensity": "ca. 80 % Kraft",
+                  "pressureLevel": 1,
+                  "load": [
+                    "schuss",
+                    "richtungswechsel"
+                  ]
+                },
+                {
+                  "id": "c",
+                  "name": "C · Direktabschluss nach Wandpass aus 3 Winkeln",
+                  "sets": 3,
+                  "shots": 4,
+                  "intensity": "ca. 80 % Kraft",
+                  "pressureLevel": 2,
+                  "load": [
+                    "schuss"
+                  ],
+                  "note": "Schuss innerhalb von 3 s"
+                },
+                {
+                  "id": "d",
+                  "name": "D · Schwacher Fuß",
+                  "sets": 2,
+                  "shots": 5,
+                  "intensity": "ca. 80 % Kraft",
+                  "pressureLevel": 1,
+                  "weakFoot": true,
+                  "load": [
+                    "schuss"
+                  ]
+                },
+                {
+                  "id": "e",
+                  "name": "E · Freistöße aus 18–22 m",
+                  "sets": 1,
+                  "shots": 10,
+                  "pressureLevel": 1,
+                  "load": [
+                    "schuss"
+                  ],
+                  "note": "10 Versuche"
+                }
+              ]
+            },
+            {
+              "title": "Antritte",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "antritte",
+                  "name": "Antritte mit Ball",
+                  "sets": 5,
+                  "distance": "10–15 m",
+                  "intensity": "75 %"
+                }
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "title": "Erholung + Atemübung und Visualisierung",
+          "type": "recovery",
+          "durationMin": "5",
+          "blocks": [
+            {
+              "title": "Mental",
+              "kind": "mental",
+              "exercises": [
+                {
+                  "id": "atmung",
+                  "name": "Atemübung",
+                  "dose": "5 Zyklen",
+                  "intensity": "4 s ein, 6 s aus",
+                  "tool": "breathing",
+                  "note": "Danach direkt die Visualisierung"
+                },
+                {
+                  "id": "visualisierung",
+                  "name": "Visualisierung",
+                  "durationSec": 300,
+                  "tool": "visualization",
+                  "note": "Erst ein erfolgreicher Abschluss, dann ein Fehlschuss mit Reset"
+                }
+              ]
+            }
+          ]
+        },
+        "sa": {
+          "title": "Schnelligkeit und Ausdauer",
+          "type": "training",
+          "durationMin": "60",
+          "blocks": [
+            {
+              "title": "Vorbereitung",
+              "kind": "prep",
+              "exercises": [
+                {
+                  "id": "atmung",
+                  "name": "Atemübung",
+                  "dose": "5 Zyklen",
+                  "intensity": "4 s ein, 6 s aus",
+                  "tool": "breathing",
+                  "note": "Vor jedem Training"
+                },
+                {
+                  "id": "aufwaermen",
+                  "name": "Standard-Aufwärmen",
+                  "dose": "15 Min.",
+                  "tool": "warmup",
+                  "note": "Plus 3 Steigerungsläufe"
+                }
+              ]
+            },
+            {
+              "title": "Schnelligkeit",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "antritt",
+                  "name": "Antritt",
+                  "sets": 6,
+                  "distance": "10 m"
+                },
+                {
+                  "id": "5105",
+                  "name": "5-10-5-Lauf",
+                  "sets": 4,
+                  "setLabel": "Läufe",
+                  "restSec": 90,
+                  "intensity": "75–80 %",
+                  "load": [
+                    "richtungswechsel"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Ausdauer",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "ausdauer",
+                  "name": "Ausdauerlauf",
+                  "sets": 3,
+                  "durationSec": 240,
+                  "restSec": 180,
+                  "restNote": "3 Min. traben",
+                  "intensity": "RPE 7"
+                }
+              ]
+            },
+            {
+              "title": "Abwärmen",
+              "kind": "cooldown",
+              "exercises": [
+                {
+                  "id": "abwaermen",
+                  "name": "Abwärmen",
+                  "durationSec": 600
+                }
+              ]
+            }
+          ]
+        },
+        "so": {
+          "title": "Regeneration",
+          "type": "recovery",
+          "blocks": [
+            {
+              "title": "Regeneration",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "spaziergang",
+                  "name": "Spaziergang",
+                  "dose": "locker"
+                },
+                {
+                  "id": "mobility",
+                  "name": "Mobility",
+                  "durationSec": 600
+                }
+              ]
+            },
+            {
+              "title": "Mental",
+              "kind": "mental",
+              "exercises": [
+                {
+                  "id": "visualisierung",
+                  "name": "Visualisierung",
+                  "durationSec": 300,
+                  "tool": "visualization",
+                  "note": "Erst ein erfolgreicher Abschluss, dann ein Fehlschuss mit Reset"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "W2",
+      "phase": 1,
+      "label": "Woche 2",
+      "pressureLevels": [
+        1,
+        2
+      ],
+      "notes": [
+        "Schüsse ab jetzt mit voller Kraft.",
+        "Richtungswechsel bei 80–85 %."
+      ],
+      "days": {
+        "mo": {
+          "title": "Technik und Dribbling + Abschluss-Block",
+          "type": "training",
+          "durationMin": "60",
+          "blocks": [
+            {
+              "title": "Vorbereitung",
+              "kind": "prep",
+              "exercises": [
+                {
+                  "id": "atmung",
+                  "name": "Atemübung",
+                  "dose": "5 Zyklen",
+                  "intensity": "4 s ein, 6 s aus",
+                  "tool": "breathing",
+                  "note": "Vor jedem Training"
+                },
+                {
+                  "id": "aufwaermen",
+                  "name": "Standard-Aufwärmen",
+                  "dose": "10–15 Min.",
+                  "tool": "warmup"
+                }
+              ]
+            },
+            {
+              "title": "Technik und Dribbling",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "wandpass",
+                  "name": "Wandpässe rechts/links",
+                  "sets": 4,
+                  "durationSec": 45,
+                  "restSec": 30
+                },
+                {
+                  "id": "wandpass-schwach",
+                  "name": "Wandpässe nur schwacher Fuß",
+                  "sets": 2,
+                  "durationSec": 45,
+                  "restSec": 30,
+                  "weakFoot": true
+                },
+                {
+                  "id": "annahme",
+                  "name": "Annahme mit Schulterblick",
+                  "sets": 4,
+                  "reps": 8,
+                  "restSec": 30
+                },
+                {
+                  "id": "slalom",
+                  "name": "Slalom um 6 Hütchen",
+                  "sets": 6,
+                  "setLabel": "Durchgänge",
+                  "restSec": 45,
+                  "intensity": "80–85 %",
+                  "load": [
+                    "richtungswechsel"
+                  ],
+                  "note": "Davon 3 Durchgänge mit links beginnen"
+                },
+                {
+                  "id": "tempowechsel",
+                  "name": "Dribbling mit Tempowechsel im 10 × 10 m Feld",
+                  "sets": 5,
+                  "durationSec": 40,
+                  "restSec": 30,
+                  "intensity": "80–85 %",
+                  "load": [
+                    "richtungswechsel"
+                  ]
+                },
+                {
+                  "id": "wand-paesse",
+                  "name": "Pässe an die Wand",
+                  "sets": 3,
+                  "reps": 12,
+                  "perSide": "pro Fuß",
+                  "restSec": 30
+                }
+              ]
+            },
+            {
+              "title": "Abschluss-Block (15 Min.)",
+              "kind": "shooting",
+              "exercises": [
+                {
+                  "id": "einschiessen",
+                  "name": "Lockere Schüsse zum Einschießen",
+                  "dose": "5 Schüsse",
+                  "load": [
+                    "schuss"
+                  ],
+                  "note": "Vor jedem Schussblock (Teil des Standard-Aufwärmens)"
+                },
+                {
+                  "id": "ruhend",
+                  "name": "Schüsse vom ruhenden Ball aus 12–16 m",
+                  "sets": 2,
+                  "shots": 6,
+                  "restSec": 60,
+                  "intensity": "volle Kraft",
+                  "pressureLevel": 1,
+                  "load": [
+                    "schuss"
+                  ],
+                  "note": "Zielecke vorher ansagen"
+                },
+                {
+                  "id": "ruhend-schwach",
+                  "name": "Schwacher Fuß vom ruhenden Ball",
+                  "sets": 1,
+                  "shots": 5,
+                  "restSec": 60,
+                  "intensity": "volle Kraft",
+                  "pressureLevel": 1,
+                  "weakFoot": true,
+                  "load": [
+                    "schuss"
+                  ],
+                  "note": "Zielecke vorher ansagen"
+                }
+              ]
+            }
+          ]
+        },
+        "di": {
+          "title": "Fitnessstudio: Kraft, Rumpf, Leistenprävention",
+          "type": "training",
+          "durationMin": "50–60",
+          "blocks": [
+            {
+              "title": "Vorbereitung",
+              "kind": "prep",
+              "exercises": [
+                {
+                  "id": "atmung",
+                  "name": "Atemübung",
+                  "dose": "5 Zyklen",
+                  "intensity": "4 s ein, 6 s aus",
+                  "tool": "breathing",
+                  "note": "Vor jedem Training"
+                },
+                {
+                  "id": "aufwaermen",
+                  "name": "Standard-Aufwärmen",
+                  "dose": "10–15 Min.",
+                  "tool": "warmup"
+                }
+              ]
+            },
+            {
+              "title": "Kraft",
+              "kind": "main",
+              "note": "Last so wählen, dass noch 3–4 Wiederholungen übrig wären.",
+              "exercises": [
+                {
+                  "id": "kniebeuge",
+                  "name": "Goblet-Kniebeuge",
+                  "sets": 3,
+                  "reps": 8,
+                  "restSec": 90
+                },
+                {
+                  "id": "rdl",
+                  "name": "Rumänisches Kreuzheben mit Kurzhanteln",
+                  "sets": 3,
+                  "reps": 8,
+                  "restSec": 90
+                },
+                {
+                  "id": "ausfallschritt",
+                  "name": "Ausfallschritt rückwärts",
+                  "sets": 3,
+                  "reps": 8,
+                  "perSide": "pro Bein",
+                  "restSec": 60
+                },
+                {
+                  "id": "hipthrust",
+                  "name": "Hip Thrust",
+                  "sets": 3,
+                  "reps": 10,
+                  "restSec": 60
+                },
+                {
+                  "id": "bank",
+                  "name": "Kurzhantel-Bankdrücken oder Liegestütz",
+                  "sets": 3,
+                  "reps": "8–10",
+                  "restSec": 60
+                },
+                {
+                  "id": "rudern",
+                  "name": "Einarmiges Rudern",
+                  "sets": 3,
+                  "reps": 10,
+                  "perSide": "pro Seite",
+                  "restSec": 60
+                }
+              ]
+            },
+            {
+              "title": "Rumpf und Leistenprävention",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "plank",
+                  "name": "Plank",
+                  "sets": 3,
+                  "durationSec": 30
+                },
+                {
+                  "id": "seitstuetz",
+                  "name": "Seitstütz",
+                  "sets": 3,
+                  "durationSec": 20,
+                  "perSide": "pro Seite"
+                },
+                {
+                  "id": "copenhagen",
+                  "name": "Copenhagen-Plank Kurzhebel",
+                  "sets": 3,
+                  "durationSec": 15,
+                  "perSide": "pro Seite",
+                  "restSec": 45
+                }
+              ]
+            }
+          ]
+        },
+        "mi": {
+          "title": "Erholung + Visualisierung",
+          "type": "recovery",
+          "durationMin": "5",
+          "blocks": [
+            {
+              "title": "Mental",
+              "kind": "mental",
+              "exercises": [
+                {
+                  "id": "visualisierung",
+                  "name": "Visualisierung",
+                  "durationSec": 300,
+                  "tool": "visualization",
+                  "note": "Erst ein erfolgreicher Abschluss, dann ein Fehlschuss mit Reset"
+                }
+              ]
+            }
+          ]
+        },
+        "do": {
+          "title": "Zehner- und Stürmertraining, Schwerpunkt Abschluss",
+          "type": "training",
+          "durationMin": "70",
+          "blocks": [
+            {
+              "title": "Vorbereitung",
+              "kind": "prep",
+              "exercises": [
+                {
+                  "id": "atmung",
+                  "name": "Atemübung",
+                  "dose": "5 Zyklen",
+                  "intensity": "4 s ein, 6 s aus",
+                  "tool": "breathing",
+                  "note": "Vor jedem Training"
+                },
+                {
+                  "id": "aufwaermen",
+                  "name": "Standard-Aufwärmen",
+                  "dose": "12 Min.",
+                  "tool": "warmup"
+                }
+              ]
+            },
+            {
+              "title": "Passspiel",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "steckpass",
+                  "name": "Steckpässe durch ein 1-m-Hütchentor aus 15–20 m",
+                  "sets": 4,
+                  "reps": 6,
+                  "perSide": "pro Fuß"
+                },
+                {
+                  "id": "slalom-pass",
+                  "name": "Slalom mit anschließendem Pass",
+                  "sets": 6,
+                  "setLabel": "Durchgänge",
+                  "intensity": "80–85 %",
+                  "load": [
+                    "richtungswechsel"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Abschluss",
+              "kind": "shooting",
+              "exercises": [
+                {
+                  "id": "einschiessen",
+                  "name": "Lockere Schüsse zum Einschießen",
+                  "dose": "5 Schüsse",
+                  "load": [
+                    "schuss"
+                  ],
+                  "note": "Vor jedem Schussblock (Teil des Standard-Aufwärmens)"
+                },
+                {
+                  "id": "a",
+                  "name": "A · Ruhender Ball aus 16 m",
+                  "sets": 2,
+                  "shots": 5,
+                  "intensity": "volle Kraft",
+                  "pressureLevel": 1,
+                  "load": [
+                    "schuss"
+                  ]
+                },
+                {
+                  "id": "b",
+                  "name": "B · Nach Slalom aus 14–18 m",
+                  "sets": 2,
+                  "shots": 5,
+                  "intensity": "volle Kraft",
+                  "pressureLevel": 1,
+                  "load": [
+                    "schuss",
+                    "richtungswechsel"
+                  ]
+                },
+                {
+                  "id": "c",
+                  "name": "C · Direktabschluss nach Wandpass aus 3 Winkeln",
+                  "sets": 3,
+                  "shots": 4,
+                  "intensity": "volle Kraft",
+                  "pressureLevel": 2,
+                  "load": [
+                    "schuss"
+                  ],
+                  "note": "Schuss innerhalb von 3 s"
+                },
+                {
+                  "id": "d",
+                  "name": "D · Schwacher Fuß",
+                  "sets": 2,
+                  "shots": 5,
+                  "intensity": "volle Kraft",
+                  "pressureLevel": 1,
+                  "weakFoot": true,
+                  "load": [
+                    "schuss"
+                  ]
+                },
+                {
+                  "id": "e",
+                  "name": "E · Freistöße aus 18–22 m",
+                  "sets": 1,
+                  "shots": 10,
+                  "pressureLevel": 1,
+                  "load": [
+                    "schuss"
+                  ],
+                  "note": "10 Versuche"
+                }
+              ]
+            },
+            {
+              "title": "Antritte",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "antritte",
+                  "name": "Antritte mit Ball",
+                  "sets": 5,
+                  "distance": "10–15 m",
+                  "intensity": "75 %"
+                }
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "title": "Erholung + Atemübung und Visualisierung",
+          "type": "recovery",
+          "durationMin": "5",
+          "blocks": [
+            {
+              "title": "Mental",
+              "kind": "mental",
+              "exercises": [
+                {
+                  "id": "atmung",
+                  "name": "Atemübung",
+                  "dose": "5 Zyklen",
+                  "intensity": "4 s ein, 6 s aus",
+                  "tool": "breathing",
+                  "note": "Danach direkt die Visualisierung"
+                },
+                {
+                  "id": "visualisierung",
+                  "name": "Visualisierung",
+                  "durationSec": 300,
+                  "tool": "visualization",
+                  "note": "Erst ein erfolgreicher Abschluss, dann ein Fehlschuss mit Reset"
+                }
+              ]
+            }
+          ]
+        },
+        "sa": {
+          "title": "Schnelligkeit und Ausdauer",
+          "type": "training",
+          "durationMin": "60",
+          "blocks": [
+            {
+              "title": "Vorbereitung",
+              "kind": "prep",
+              "exercises": [
+                {
+                  "id": "atmung",
+                  "name": "Atemübung",
+                  "dose": "5 Zyklen",
+                  "intensity": "4 s ein, 6 s aus",
+                  "tool": "breathing",
+                  "note": "Vor jedem Training"
+                },
+                {
+                  "id": "aufwaermen",
+                  "name": "Standard-Aufwärmen",
+                  "dose": "15 Min.",
+                  "tool": "warmup",
+                  "note": "Plus 3 Steigerungsläufe"
+                }
+              ]
+            },
+            {
+              "title": "Schnelligkeit",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "antritt",
+                  "name": "Antritt",
+                  "sets": 6,
+                  "distance": "10 m"
+                },
+                {
+                  "id": "5105",
+                  "name": "5-10-5-Lauf",
+                  "sets": 4,
+                  "setLabel": "Läufe",
+                  "restSec": 90,
+                  "intensity": "80–85 %",
+                  "load": [
+                    "richtungswechsel"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Ausdauer",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "ausdauer",
+                  "name": "Ausdauerlauf",
+                  "sets": 3,
+                  "durationSec": 240,
+                  "restSec": 180,
+                  "restNote": "3 Min. traben",
+                  "intensity": "RPE 7"
+                }
+              ]
+            },
+            {
+              "title": "Abwärmen",
+              "kind": "cooldown",
+              "exercises": [
+                {
+                  "id": "abwaermen",
+                  "name": "Abwärmen",
+                  "durationSec": 600
+                }
+              ]
+            }
+          ]
+        },
+        "so": {
+          "title": "Regeneration",
+          "type": "recovery",
+          "blocks": [
+            {
+              "title": "Regeneration",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "spaziergang",
+                  "name": "Spaziergang",
+                  "dose": "locker"
+                },
+                {
+                  "id": "mobility",
+                  "name": "Mobility",
+                  "durationSec": 600
+                }
+              ]
+            },
+            {
+              "title": "Mental",
+              "kind": "mental",
+              "exercises": [
+                {
+                  "id": "visualisierung",
+                  "name": "Visualisierung",
+                  "durationSec": 300,
+                  "tool": "visualization",
+                  "note": "Erst ein erfolgreicher Abschluss, dann ein Fehlschuss mit Reset"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "W3",
+      "phase": 2,
+      "label": "Woche 3",
+      "pressureLevels": [
+        3
+      ],
+      "notes": [
+        "Sprinttempo 85–90 %.",
+        "Routine ab jetzt auch als Kurzform: ein Atemzug + Ecke."
+      ],
+      "days": {
+        "mo": {
+          "title": "Technik und Dribbling + Abschluss-Block",
+          "type": "training",
+          "durationMin": "60",
+          "blocks": [
+            {
+              "title": "Vorbereitung",
+              "kind": "prep",
+              "exercises": [
+                {
+                  "id": "atmung",
+                  "name": "Atemübung",
+                  "dose": "5 Zyklen",
+                  "intensity": "4 s ein, 6 s aus",
+                  "tool": "breathing",
+                  "note": "Vor jedem Training"
+                },
+                {
+                  "id": "aufwaermen",
+                  "name": "Standard-Aufwärmen",
+                  "dose": "10–15 Min.",
+                  "tool": "warmup"
+                }
+              ]
+            },
+            {
+              "title": "Technik und Dribbling",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "wandpass",
+                  "name": "Wandpässe rechts/links",
+                  "sets": 4,
+                  "durationSec": 45,
+                  "restSec": 30
+                },
+                {
+                  "id": "wandpass-schwach",
+                  "name": "Wandpässe nur schwacher Fuß",
+                  "sets": 2,
+                  "durationSec": 45,
+                  "restSec": 30,
+                  "weakFoot": true
+                },
+                {
+                  "id": "annahme",
+                  "name": "Annahme mit Schulterblick",
+                  "sets": 4,
+                  "reps": 8,
+                  "restSec": 30
+                },
+                {
+                  "id": "slalom",
+                  "name": "Slalom um 6 Hütchen",
+                  "sets": 6,
+                  "setLabel": "Durchgänge",
+                  "restSec": 45,
+                  "intensity": "Zeitlimit 12 s",
+                  "load": [
+                    "richtungswechsel"
+                  ],
+                  "note": "Davon 3 Durchgänge mit links beginnen"
+                },
+                {
+                  "id": "tempowechsel",
+                  "name": "Dribbling mit Tempowechsel im 10 × 10 m Feld",
+                  "sets": 5,
+                  "durationSec": 40,
+                  "restSec": 30,
+                  "load": [
+                    "richtungswechsel"
+                  ]
+                },
+                {
+                  "id": "wand-paesse",
+                  "name": "Pässe an die Wand",
+                  "sets": 3,
+                  "reps": 12,
+                  "perSide": "pro Fuß",
+                  "restSec": 30
+                }
+              ]
+            },
+            {
+              "title": "Abschluss-Block (15 Min.)",
+              "kind": "shooting",
+              "exercises": [
+                {
+                  "id": "einschiessen",
+                  "name": "Lockere Schüsse zum Einschießen",
+                  "dose": "5 Schüsse",
+                  "load": [
+                    "schuss"
+                  ],
+                  "note": "Vor jedem Schussblock (Teil des Standard-Aufwärmens)"
+                },
+                {
+                  "id": "ruhend",
+                  "name": "Schüsse aus 12–16 m als Challenge",
+                  "sets": 2,
+                  "shots": 6,
+                  "restSec": 60,
+                  "pressureLevel": 3,
+                  "load": [
+                    "schuss"
+                  ],
+                  "note": "Druckstufe 3: Zielzone-Challenge, sonst 10 Liegestütze"
+                },
+                {
+                  "id": "ruhend-schwach",
+                  "name": "Schwacher Fuß vom ruhenden Ball",
+                  "sets": 1,
+                  "shots": 5,
+                  "restSec": 60,
+                  "pressureLevel": 1,
+                  "weakFoot": true,
+                  "load": [
+                    "schuss"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "di": {
+          "title": "Fitnessstudio: Kraft, Rumpf, Leistenprävention",
+          "type": "training",
+          "durationMin": "50–60",
+          "blocks": [
+            {
+              "title": "Vorbereitung",
+              "kind": "prep",
+              "exercises": [
+                {
+                  "id": "atmung",
+                  "name": "Atemübung",
+                  "dose": "5 Zyklen",
+                  "intensity": "4 s ein, 6 s aus",
+                  "tool": "breathing",
+                  "note": "Vor jedem Training"
+                },
+                {
+                  "id": "aufwaermen",
+                  "name": "Standard-Aufwärmen",
+                  "dose": "10–15 Min.",
+                  "tool": "warmup"
+                }
+              ]
+            },
+            {
+              "title": "Kraft",
+              "kind": "main",
+              "note": "Last so wählen, dass noch 2–3 Wiederholungen übrig wären.",
+              "exercises": [
+                {
+                  "id": "kniebeuge",
+                  "name": "Goblet-Kniebeuge",
+                  "sets": 4,
+                  "reps": 6,
+                  "restSec": 90
+                },
+                {
+                  "id": "rdl",
+                  "name": "Rumänisches Kreuzheben mit Kurzhanteln",
+                  "sets": 4,
+                  "reps": 6,
+                  "restSec": 90
+                },
+                {
+                  "id": "ausfallschritt",
+                  "name": "Ausfallschritt rückwärts",
+                  "sets": 3,
+                  "reps": 8,
+                  "perSide": "pro Bein",
+                  "restSec": 60
+                },
+                {
+                  "id": "hipthrust",
+                  "name": "Hip Thrust",
+                  "sets": 3,
+                  "reps": 8,
+                  "restSec": 60
+                },
+                {
+                  "id": "bank",
+                  "name": "Kurzhantel-Bankdrücken oder Liegestütz",
+                  "sets": 3,
+                  "reps": 8,
+                  "restSec": 60
+                },
+                {
+                  "id": "rudern",
+                  "name": "Einarmiges Rudern",
+                  "sets": 3,
+                  "reps": 8,
+                  "perSide": "pro Seite",
+                  "restSec": 60
+                },
+                {
+                  "id": "boxsprung",
+                  "name": "Boxsprünge auf 30–40 cm",
+                  "sets": 3,
+                  "reps": 5,
+                  "restSec": 90
+                }
+              ]
+            },
+            {
+              "title": "Rumpf und Leistenprävention",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "plank",
+                  "name": "Plank",
+                  "sets": 3,
+                  "durationSec": 30
+                },
+                {
+                  "id": "seitstuetz",
+                  "name": "Seitstütz",
+                  "sets": 3,
+                  "durationSec": 20,
+                  "perSide": "pro Seite"
+                },
+                {
+                  "id": "copenhagen",
+                  "name": "Copenhagen-Plank Kurzhebel",
+                  "sets": 3,
+                  "durationSec": 20,
+                  "perSide": "pro Seite",
+                  "restSec": 45
+                }
+              ]
+            }
+          ]
+        },
+        "mi": {
+          "title": "Erholung + Visualisierung",
+          "type": "recovery",
+          "durationMin": "5",
+          "blocks": [
+            {
+              "title": "Mental",
+              "kind": "mental",
+              "exercises": [
+                {
+                  "id": "visualisierung",
+                  "name": "Visualisierung",
+                  "durationSec": 300,
+                  "tool": "visualization",
+                  "note": "Erst ein erfolgreicher Abschluss, dann ein Fehlschuss mit Reset"
+                }
+              ]
+            }
+          ]
+        },
+        "do": {
+          "title": "Zehner- und Stürmertraining, Schwerpunkt Abschluss",
+          "type": "training",
+          "durationMin": "70",
+          "blocks": [
+            {
+              "title": "Vorbereitung",
+              "kind": "prep",
+              "exercises": [
+                {
+                  "id": "atmung",
+                  "name": "Atemübung",
+                  "dose": "5 Zyklen",
+                  "intensity": "4 s ein, 6 s aus",
+                  "tool": "breathing",
+                  "note": "Vor jedem Training"
+                },
+                {
+                  "id": "aufwaermen",
+                  "name": "Standard-Aufwärmen",
+                  "dose": "12 Min.",
+                  "tool": "warmup"
+                }
+              ]
+            },
+            {
+              "title": "Passspiel",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "steckpass",
+                  "name": "Steckpässe durch ein 1-m-Hütchentor aus 15–20 m",
+                  "sets": 4,
+                  "reps": 6,
+                  "perSide": "pro Fuß"
+                },
+                {
+                  "id": "slalom-pass",
+                  "name": "Slalom mit anschließendem Pass",
+                  "sets": 6,
+                  "setLabel": "Durchgänge",
+                  "load": [
+                    "richtungswechsel"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Abschluss",
+              "kind": "shooting",
+              "note": "A, B und D als Challenge (Druckstufe 3: 3 von 5 in die Zielzone, sonst 10 Liegestütze).",
+              "exercises": [
+                {
+                  "id": "einschiessen",
+                  "name": "Lockere Schüsse zum Einschießen",
+                  "dose": "5 Schüsse",
+                  "load": [
+                    "schuss"
+                  ],
+                  "note": "Vor jedem Schussblock (Teil des Standard-Aufwärmens)"
+                },
+                {
+                  "id": "a",
+                  "name": "A · Ruhender Ball aus 16 m (Challenge)",
+                  "sets": 2,
+                  "shots": 5,
+                  "pressureLevel": 3,
+                  "load": [
+                    "schuss"
+                  ]
+                },
+                {
+                  "id": "b",
+                  "name": "B · Nach Slalom aus 14–18 m (Challenge)",
+                  "sets": 2,
+                  "shots": 5,
+                  "pressureLevel": 3,
+                  "load": [
+                    "schuss",
+                    "richtungswechsel"
+                  ]
+                },
+                {
+                  "id": "c",
+                  "name": "C · Direktabschluss nach Wandpass aus 4 Winkeln",
+                  "sets": 4,
+                  "shots": 4,
+                  "pressureLevel": 2,
+                  "load": [
+                    "schuss"
+                  ],
+                  "note": "Schuss innerhalb von 2 s, eine Serie pro Winkel"
+                },
+                {
+                  "id": "d",
+                  "name": "D · Schwacher Fuß (Challenge)",
+                  "sets": 2,
+                  "shots": 5,
+                  "pressureLevel": 3,
+                  "weakFoot": true,
+                  "load": [
+                    "schuss"
+                  ]
+                },
+                {
+                  "id": "steckpass-abschluss",
+                  "name": "Abschluss nach Steckpass mit Partner",
+                  "sets": 3,
+                  "shots": 5,
+                  "pressureLevel": 3,
+                  "load": [
+                    "schuss"
+                  ]
+                },
+                {
+                  "id": "e",
+                  "name": "E · Freistöße aus 18–22 m",
+                  "sets": 1,
+                  "shots": 10,
+                  "pressureLevel": 1,
+                  "load": [
+                    "schuss"
+                  ],
+                  "note": "10 Versuche"
+                }
+              ]
+            },
+            {
+              "title": "Antritte",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "antritte",
+                  "name": "Antritte mit Ball",
+                  "sets": 6,
+                  "distance": "15 m",
+                  "intensity": "85 %"
+                }
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "title": "Erholung + Atemübung und Visualisierung",
+          "type": "recovery",
+          "durationMin": "5",
+          "blocks": [
+            {
+              "title": "Mental",
+              "kind": "mental",
+              "exercises": [
+                {
+                  "id": "atmung",
+                  "name": "Atemübung",
+                  "dose": "5 Zyklen",
+                  "intensity": "4 s ein, 6 s aus",
+                  "tool": "breathing",
+                  "note": "Danach direkt die Visualisierung"
+                },
+                {
+                  "id": "visualisierung",
+                  "name": "Visualisierung",
+                  "durationSec": 300,
+                  "tool": "visualization",
+                  "note": "Erst ein erfolgreicher Abschluss, dann ein Fehlschuss mit Reset"
+                }
+              ]
+            }
+          ]
+        },
+        "sa": {
+          "title": "Schnelligkeit, Ausdauer, Abschluss nach Belastung",
+          "type": "training",
+          "durationMin": "60",
+          "blocks": [
+            {
+              "title": "Vorbereitung",
+              "kind": "prep",
+              "exercises": [
+                {
+                  "id": "atmung",
+                  "name": "Atemübung",
+                  "dose": "5 Zyklen",
+                  "intensity": "4 s ein, 6 s aus",
+                  "tool": "breathing",
+                  "note": "Vor jedem Training"
+                },
+                {
+                  "id": "aufwaermen",
+                  "name": "Standard-Aufwärmen",
+                  "dose": "15 Min.",
+                  "tool": "warmup",
+                  "note": "Plus 3 Steigerungsläufe"
+                }
+              ]
+            },
+            {
+              "title": "Schnelligkeit",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "antritt",
+                  "name": "Antritt",
+                  "sets": 8,
+                  "distance": "15 m",
+                  "intensity": "85–90 %"
+                },
+                {
+                  "id": "5105",
+                  "name": "5-10-5-Lauf",
+                  "sets": 5,
+                  "setLabel": "Läufe",
+                  "restSec": 90,
+                  "intensity": "85 %",
+                  "load": [
+                    "richtungswechsel"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Ausdauer",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "ausdauer",
+                  "name": "Ausdauerlauf",
+                  "sets": 4,
+                  "durationSec": 240,
+                  "restSec": 180,
+                  "restNote": "3 Min. traben",
+                  "intensity": "RPE 7–8"
+                }
+              ]
+            },
+            {
+              "title": "Abschluss nach Belastung",
+              "kind": "shooting",
+              "exercises": [
+                {
+                  "id": "belastung",
+                  "name": "Schüsse direkt nach dem Ausdauerblock",
+                  "sets": 2,
+                  "shots": 3,
+                  "restSec": 60,
+                  "pressureLevel": 3,
+                  "load": [
+                    "schuss"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Abwärmen",
+              "kind": "cooldown",
+              "exercises": [
+                {
+                  "id": "abwaermen",
+                  "name": "Abwärmen",
+                  "durationSec": 600
+                }
+              ]
+            }
+          ]
+        },
+        "so": {
+          "title": "Regeneration",
+          "type": "recovery",
+          "blocks": [
+            {
+              "title": "Regeneration",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "spaziergang",
+                  "name": "Spaziergang",
+                  "dose": "locker"
+                },
+                {
+                  "id": "mobility",
+                  "name": "Mobility",
+                  "durationSec": 600
+                }
+              ]
+            },
+            {
+              "title": "Mental",
+              "kind": "mental",
+              "exercises": [
+                {
+                  "id": "visualisierung",
+                  "name": "Visualisierung",
+                  "durationSec": 300,
+                  "tool": "visualization",
+                  "note": "Erst ein erfolgreicher Abschluss, dann ein Fehlschuss mit Reset"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "W4",
+      "phase": 2,
+      "label": "Woche 4",
+      "pressureLevels": [
+        3
+      ],
+      "notes": [
+        "5-10-5 jetzt bei 90 %.",
+        "Nach dem Ausdauerblock 2 × 4 Schüsse."
+      ],
+      "days": {
+        "mo": {
+          "title": "Technik und Dribbling + Abschluss-Block",
+          "type": "training",
+          "durationMin": "60",
+          "blocks": [
+            {
+              "title": "Vorbereitung",
+              "kind": "prep",
+              "exercises": [
+                {
+                  "id": "atmung",
+                  "name": "Atemübung",
+                  "dose": "5 Zyklen",
+                  "intensity": "4 s ein, 6 s aus",
+                  "tool": "breathing",
+                  "note": "Vor jedem Training"
+                },
+                {
+                  "id": "aufwaermen",
+                  "name": "Standard-Aufwärmen",
+                  "dose": "10–15 Min.",
+                  "tool": "warmup"
+                }
+              ]
+            },
+            {
+              "title": "Technik und Dribbling",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "wandpass",
+                  "name": "Wandpässe rechts/links",
+                  "sets": 4,
+                  "durationSec": 45,
+                  "restSec": 30
+                },
+                {
+                  "id": "wandpass-schwach",
+                  "name": "Wandpässe nur schwacher Fuß",
+                  "sets": 2,
+                  "durationSec": 45,
+                  "restSec": 30,
+                  "weakFoot": true
+                },
+                {
+                  "id": "annahme",
+                  "name": "Annahme mit Schulterblick",
+                  "sets": 4,
+                  "reps": 8,
+                  "restSec": 30
+                },
+                {
+                  "id": "slalom",
+                  "name": "Slalom um 6 Hütchen",
+                  "sets": 6,
+                  "setLabel": "Durchgänge",
+                  "restSec": 45,
+                  "intensity": "Zeitlimit 12 s",
+                  "load": [
+                    "richtungswechsel"
+                  ],
+                  "note": "Davon 3 Durchgänge mit links beginnen"
+                },
+                {
+                  "id": "tempowechsel",
+                  "name": "Dribbling mit Tempowechsel im 10 × 10 m Feld",
+                  "sets": 5,
+                  "durationSec": 40,
+                  "restSec": 30,
+                  "load": [
+                    "richtungswechsel"
+                  ]
+                },
+                {
+                  "id": "wand-paesse",
+                  "name": "Pässe an die Wand",
+                  "sets": 3,
+                  "reps": 12,
+                  "perSide": "pro Fuß",
+                  "restSec": 30
+                }
+              ]
+            },
+            {
+              "title": "Abschluss-Block (15 Min.)",
+              "kind": "shooting",
+              "exercises": [
+                {
+                  "id": "einschiessen",
+                  "name": "Lockere Schüsse zum Einschießen",
+                  "dose": "5 Schüsse",
+                  "load": [
+                    "schuss"
+                  ],
+                  "note": "Vor jedem Schussblock (Teil des Standard-Aufwärmens)"
+                },
+                {
+                  "id": "ruhend",
+                  "name": "Schüsse aus 12–16 m als Challenge",
+                  "sets": 2,
+                  "shots": 6,
+                  "restSec": 60,
+                  "pressureLevel": 3,
+                  "load": [
+                    "schuss"
+                  ],
+                  "note": "Druckstufe 3: Zielzone-Challenge, sonst 10 Liegestütze"
+                },
+                {
+                  "id": "ruhend-schwach",
+                  "name": "Schwacher Fuß vom ruhenden Ball",
+                  "sets": 1,
+                  "shots": 5,
+                  "restSec": 60,
+                  "pressureLevel": 1,
+                  "weakFoot": true,
+                  "load": [
+                    "schuss"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "di": {
+          "title": "Fitnessstudio: Kraft, Rumpf, Leistenprävention",
+          "type": "training",
+          "durationMin": "50–60",
+          "blocks": [
+            {
+              "title": "Vorbereitung",
+              "kind": "prep",
+              "exercises": [
+                {
+                  "id": "atmung",
+                  "name": "Atemübung",
+                  "dose": "5 Zyklen",
+                  "intensity": "4 s ein, 6 s aus",
+                  "tool": "breathing",
+                  "note": "Vor jedem Training"
+                },
+                {
+                  "id": "aufwaermen",
+                  "name": "Standard-Aufwärmen",
+                  "dose": "10–15 Min.",
+                  "tool": "warmup"
+                }
+              ]
+            },
+            {
+              "title": "Kraft",
+              "kind": "main",
+              "note": "Last so wählen, dass noch 2–3 Wiederholungen übrig wären.",
+              "exercises": [
+                {
+                  "id": "kniebeuge",
+                  "name": "Goblet-Kniebeuge",
+                  "sets": 4,
+                  "reps": 6,
+                  "restSec": 90
+                },
+                {
+                  "id": "rdl",
+                  "name": "Rumänisches Kreuzheben mit Kurzhanteln",
+                  "sets": 4,
+                  "reps": 6,
+                  "restSec": 90
+                },
+                {
+                  "id": "ausfallschritt",
+                  "name": "Ausfallschritt rückwärts",
+                  "sets": 3,
+                  "reps": 8,
+                  "perSide": "pro Bein",
+                  "restSec": 60
+                },
+                {
+                  "id": "hipthrust",
+                  "name": "Hip Thrust",
+                  "sets": 3,
+                  "reps": 8,
+                  "restSec": 60
+                },
+                {
+                  "id": "bank",
+                  "name": "Kurzhantel-Bankdrücken oder Liegestütz",
+                  "sets": 3,
+                  "reps": 8,
+                  "restSec": 60
+                },
+                {
+                  "id": "rudern",
+                  "name": "Einarmiges Rudern",
+                  "sets": 3,
+                  "reps": 8,
+                  "perSide": "pro Seite",
+                  "restSec": 60
+                },
+                {
+                  "id": "boxsprung",
+                  "name": "Boxsprünge auf 30–40 cm",
+                  "sets": 3,
+                  "reps": 5,
+                  "restSec": 90
+                }
+              ]
+            },
+            {
+              "title": "Rumpf und Leistenprävention",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "plank",
+                  "name": "Plank",
+                  "sets": 3,
+                  "durationSec": 30
+                },
+                {
+                  "id": "seitstuetz",
+                  "name": "Seitstütz",
+                  "sets": 3,
+                  "durationSec": 20,
+                  "perSide": "pro Seite"
+                },
+                {
+                  "id": "copenhagen",
+                  "name": "Copenhagen-Plank Kurzhebel",
+                  "sets": 3,
+                  "durationSec": 20,
+                  "perSide": "pro Seite",
+                  "restSec": 45
+                }
+              ]
+            }
+          ]
+        },
+        "mi": {
+          "title": "Erholung + Visualisierung",
+          "type": "recovery",
+          "durationMin": "5",
+          "blocks": [
+            {
+              "title": "Mental",
+              "kind": "mental",
+              "exercises": [
+                {
+                  "id": "visualisierung",
+                  "name": "Visualisierung",
+                  "durationSec": 300,
+                  "tool": "visualization",
+                  "note": "Erst ein erfolgreicher Abschluss, dann ein Fehlschuss mit Reset"
+                }
+              ]
+            }
+          ]
+        },
+        "do": {
+          "title": "Zehner- und Stürmertraining, Schwerpunkt Abschluss",
+          "type": "training",
+          "durationMin": "70",
+          "blocks": [
+            {
+              "title": "Vorbereitung",
+              "kind": "prep",
+              "exercises": [
+                {
+                  "id": "atmung",
+                  "name": "Atemübung",
+                  "dose": "5 Zyklen",
+                  "intensity": "4 s ein, 6 s aus",
+                  "tool": "breathing",
+                  "note": "Vor jedem Training"
+                },
+                {
+                  "id": "aufwaermen",
+                  "name": "Standard-Aufwärmen",
+                  "dose": "12 Min.",
+                  "tool": "warmup"
+                }
+              ]
+            },
+            {
+              "title": "Passspiel",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "steckpass",
+                  "name": "Steckpässe durch ein 1-m-Hütchentor aus 15–20 m",
+                  "sets": 4,
+                  "reps": 6,
+                  "perSide": "pro Fuß"
+                },
+                {
+                  "id": "slalom-pass",
+                  "name": "Slalom mit anschließendem Pass",
+                  "sets": 6,
+                  "setLabel": "Durchgänge",
+                  "load": [
+                    "richtungswechsel"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Abschluss",
+              "kind": "shooting",
+              "note": "A, B und D als Challenge (Druckstufe 3: 3 von 5 in die Zielzone, sonst 10 Liegestütze).",
+              "exercises": [
+                {
+                  "id": "einschiessen",
+                  "name": "Lockere Schüsse zum Einschießen",
+                  "dose": "5 Schüsse",
+                  "load": [
+                    "schuss"
+                  ],
+                  "note": "Vor jedem Schussblock (Teil des Standard-Aufwärmens)"
+                },
+                {
+                  "id": "a",
+                  "name": "A · Ruhender Ball aus 16 m (Challenge)",
+                  "sets": 2,
+                  "shots": 5,
+                  "pressureLevel": 3,
+                  "load": [
+                    "schuss"
+                  ]
+                },
+                {
+                  "id": "b",
+                  "name": "B · Nach Slalom aus 14–18 m (Challenge)",
+                  "sets": 2,
+                  "shots": 5,
+                  "pressureLevel": 3,
+                  "load": [
+                    "schuss",
+                    "richtungswechsel"
+                  ]
+                },
+                {
+                  "id": "c",
+                  "name": "C · Direktabschluss nach Wandpass aus 4 Winkeln",
+                  "sets": 4,
+                  "shots": 4,
+                  "pressureLevel": 2,
+                  "load": [
+                    "schuss"
+                  ],
+                  "note": "Schuss innerhalb von 2 s, eine Serie pro Winkel"
+                },
+                {
+                  "id": "d",
+                  "name": "D · Schwacher Fuß (Challenge)",
+                  "sets": 2,
+                  "shots": 5,
+                  "pressureLevel": 3,
+                  "weakFoot": true,
+                  "load": [
+                    "schuss"
+                  ]
+                },
+                {
+                  "id": "steckpass-abschluss",
+                  "name": "Abschluss nach Steckpass mit Partner",
+                  "sets": 3,
+                  "shots": 5,
+                  "pressureLevel": 3,
+                  "load": [
+                    "schuss"
+                  ]
+                },
+                {
+                  "id": "e",
+                  "name": "E · Freistöße aus 18–22 m",
+                  "sets": 1,
+                  "shots": 10,
+                  "pressureLevel": 1,
+                  "load": [
+                    "schuss"
+                  ],
+                  "note": "10 Versuche"
+                }
+              ]
+            },
+            {
+              "title": "Antritte",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "antritte",
+                  "name": "Antritte mit Ball",
+                  "sets": 6,
+                  "distance": "15 m",
+                  "intensity": "85 %"
+                }
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "title": "Erholung + Atemübung und Visualisierung",
+          "type": "recovery",
+          "durationMin": "5",
+          "blocks": [
+            {
+              "title": "Mental",
+              "kind": "mental",
+              "exercises": [
+                {
+                  "id": "atmung",
+                  "name": "Atemübung",
+                  "dose": "5 Zyklen",
+                  "intensity": "4 s ein, 6 s aus",
+                  "tool": "breathing",
+                  "note": "Danach direkt die Visualisierung"
+                },
+                {
+                  "id": "visualisierung",
+                  "name": "Visualisierung",
+                  "durationSec": 300,
+                  "tool": "visualization",
+                  "note": "Erst ein erfolgreicher Abschluss, dann ein Fehlschuss mit Reset"
+                }
+              ]
+            }
+          ]
+        },
+        "sa": {
+          "title": "Schnelligkeit, Ausdauer, Abschluss nach Belastung",
+          "type": "training",
+          "durationMin": "60",
+          "blocks": [
+            {
+              "title": "Vorbereitung",
+              "kind": "prep",
+              "exercises": [
+                {
+                  "id": "atmung",
+                  "name": "Atemübung",
+                  "dose": "5 Zyklen",
+                  "intensity": "4 s ein, 6 s aus",
+                  "tool": "breathing",
+                  "note": "Vor jedem Training"
+                },
+                {
+                  "id": "aufwaermen",
+                  "name": "Standard-Aufwärmen",
+                  "dose": "15 Min.",
+                  "tool": "warmup",
+                  "note": "Plus 3 Steigerungsläufe"
+                }
+              ]
+            },
+            {
+              "title": "Schnelligkeit",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "antritt",
+                  "name": "Antritt",
+                  "sets": 8,
+                  "distance": "15 m",
+                  "intensity": "85–90 %"
+                },
+                {
+                  "id": "5105",
+                  "name": "5-10-5-Lauf",
+                  "sets": 5,
+                  "setLabel": "Läufe",
+                  "restSec": 90,
+                  "intensity": "90 %",
+                  "load": [
+                    "richtungswechsel"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Ausdauer",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "ausdauer",
+                  "name": "Ausdauerlauf",
+                  "sets": 4,
+                  "durationSec": 240,
+                  "restSec": 180,
+                  "restNote": "3 Min. traben",
+                  "intensity": "RPE 7–8"
+                }
+              ]
+            },
+            {
+              "title": "Abschluss nach Belastung",
+              "kind": "shooting",
+              "exercises": [
+                {
+                  "id": "belastung",
+                  "name": "Schüsse direkt nach dem Ausdauerblock",
+                  "sets": 2,
+                  "shots": 4,
+                  "restSec": 60,
+                  "pressureLevel": 3,
+                  "load": [
+                    "schuss"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Abwärmen",
+              "kind": "cooldown",
+              "exercises": [
+                {
+                  "id": "abwaermen",
+                  "name": "Abwärmen",
+                  "durationSec": 600
+                }
+              ]
+            }
+          ]
+        },
+        "so": {
+          "title": "Regeneration",
+          "type": "recovery",
+          "blocks": [
+            {
+              "title": "Regeneration",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "spaziergang",
+                  "name": "Spaziergang",
+                  "dose": "locker"
+                },
+                {
+                  "id": "mobility",
+                  "name": "Mobility",
+                  "durationSec": 600
+                }
+              ]
+            },
+            {
+              "title": "Mental",
+              "kind": "mental",
+              "exercises": [
+                {
+                  "id": "visualisierung",
+                  "name": "Visualisierung",
+                  "durationSec": 300,
+                  "tool": "visualization",
+                  "note": "Erst ein erfolgreicher Abschluss, dann ein Fehlschuss mit Reset"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "W5",
+      "phase": 3,
+      "label": "Woche 5",
+      "pressureLevels": [
+        4,
+        5
+      ],
+      "notes": [
+        "Druckstufe 4–5.",
+        "Kraft mit ca. einem Drittel weniger Sätzen."
+      ],
+      "days": {
+        "mo": {
+          "title": "1 gegen 1, 2 gegen 2 + Abschluss-Block",
+          "type": "training",
+          "durationMin": "60",
+          "notes": [
+            "Schussmengen im Abschluss-Block wie in Phase 2 übernommen (im Plan für Phase 3 nicht einzeln angegeben)."
+          ],
+          "blocks": [
+            {
+              "title": "Vorbereitung",
+              "kind": "prep",
+              "exercises": [
+                {
+                  "id": "atmung",
+                  "name": "Atemübung",
+                  "dose": "5 Zyklen",
+                  "intensity": "4 s ein, 6 s aus",
+                  "tool": "breathing",
+                  "note": "Vor jedem Training"
+                },
+                {
+                  "id": "aufwaermen",
+                  "name": "Standard-Aufwärmen",
+                  "dose": "10–15 Min.",
+                  "tool": "warmup"
+                }
+              ]
+            },
+            {
+              "title": "Spielformen",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "1g1",
+                  "name": "1 gegen 1 und 2 gegen 2",
+                  "sets": 4,
+                  "durationSec": 240,
+                  "restSec": 90,
+                  "load": [
+                    "richtungswechsel"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Abschluss-Block (15 Min.)",
+              "kind": "shooting",
+              "note": "Druckstufe 4: Zuschauer zählt mit oder Handy filmt.",
+              "exercises": [
+                {
+                  "id": "einschiessen",
+                  "name": "Lockere Schüsse zum Einschießen",
+                  "dose": "5 Schüsse",
+                  "load": [
+                    "schuss"
+                  ],
+                  "note": "Vor jedem Schussblock (Teil des Standard-Aufwärmens)"
+                },
+                {
+                  "id": "ruhend",
+                  "name": "Schüsse aus 12–16 m",
+                  "sets": 2,
+                  "shots": 6,
+                  "restSec": 60,
+                  "pressureLevel": 4,
+                  "load": [
+                    "schuss"
+                  ]
+                },
+                {
+                  "id": "ruhend-schwach",
+                  "name": "Schwacher Fuß",
+                  "sets": 1,
+                  "shots": 5,
+                  "restSec": 60,
+                  "pressureLevel": 4,
+                  "weakFoot": true,
+                  "load": [
+                    "schuss"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "di": {
+          "title": "Fitnessstudio: Kraft, Rumpf, Leistenprävention",
+          "type": "training",
+          "durationMin": "50–60",
+          "notes": [
+            "Kraft wie Phase 2 mit ca. einem Drittel weniger Sätzen."
+          ],
+          "blocks": [
+            {
+              "title": "Vorbereitung",
+              "kind": "prep",
+              "exercises": [
+                {
+                  "id": "atmung",
+                  "name": "Atemübung",
+                  "dose": "5 Zyklen",
+                  "intensity": "4 s ein, 6 s aus",
+                  "tool": "breathing",
+                  "note": "Vor jedem Training"
+                },
+                {
+                  "id": "aufwaermen",
+                  "name": "Standard-Aufwärmen",
+                  "dose": "10–15 Min.",
+                  "tool": "warmup"
+                }
+              ]
+            },
+            {
+              "title": "Kraft",
+              "kind": "main",
+              "note": "Last so wählen, dass noch 2–3 Wiederholungen übrig wären.",
+              "exercises": [
+                {
+                  "id": "kniebeuge",
+                  "name": "Goblet-Kniebeuge",
+                  "sets": 3,
+                  "reps": 6,
+                  "restSec": 90
+                },
+                {
+                  "id": "rdl",
+                  "name": "Rumänisches Kreuzheben mit Kurzhanteln",
+                  "sets": 3,
+                  "reps": 6,
+                  "restSec": 90
+                },
+                {
+                  "id": "ausfallschritt",
+                  "name": "Ausfallschritt rückwärts",
+                  "sets": 2,
+                  "reps": 8,
+                  "perSide": "pro Bein",
+                  "restSec": 60
+                },
+                {
+                  "id": "hipthrust",
+                  "name": "Hip Thrust",
+                  "sets": 2,
+                  "reps": 8,
+                  "restSec": 60
+                },
+                {
+                  "id": "bank",
+                  "name": "Kurzhantel-Bankdrücken oder Liegestütz",
+                  "sets": 2,
+                  "reps": 8,
+                  "restSec": 60
+                },
+                {
+                  "id": "rudern",
+                  "name": "Einarmiges Rudern",
+                  "sets": 2,
+                  "reps": 8,
+                  "perSide": "pro Seite",
+                  "restSec": 60
+                },
+                {
+                  "id": "boxsprung",
+                  "name": "Boxsprünge auf 30–40 cm",
+                  "sets": 3,
+                  "reps": 6,
+                  "restSec": 90
+                },
+                {
+                  "id": "hocksprung",
+                  "name": "Hocksprung",
+                  "sets": 3,
+                  "reps": 5
+                }
+              ]
+            },
+            {
+              "title": "Rumpf und Leistenprävention",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "plank",
+                  "name": "Plank",
+                  "sets": 3,
+                  "durationSec": 30
+                },
+                {
+                  "id": "seitstuetz",
+                  "name": "Seitstütz",
+                  "sets": 3,
+                  "durationSec": 20,
+                  "perSide": "pro Seite"
+                },
+                {
+                  "id": "copenhagen",
+                  "name": "Copenhagen-Plank Kurzhebel",
+                  "sets": 3,
+                  "durationSec": 20,
+                  "perSide": "pro Seite",
+                  "restSec": 45
+                }
+              ]
+            }
+          ]
+        },
+        "mi": {
+          "title": "Erholung + Visualisierung",
+          "type": "recovery",
+          "durationMin": "5",
+          "blocks": [
+            {
+              "title": "Mental",
+              "kind": "mental",
+              "exercises": [
+                {
+                  "id": "visualisierung",
+                  "name": "Visualisierung",
+                  "durationSec": 300,
+                  "tool": "visualization",
+                  "note": "Erst ein erfolgreicher Abschluss, dann ein Fehlschuss mit Reset"
+                }
+              ]
+            }
+          ]
+        },
+        "do": {
+          "title": "Zehner- und Stürmertraining: Spielformen mit Abschluss",
+          "type": "training",
+          "durationMin": "70",
+          "notes": [
+            "Serienlängen der Challenge-Runde wie in Phase 2 übernommen (im Plan für Phase 3 nicht einzeln angegeben)."
+          ],
+          "blocks": [
+            {
+              "title": "Vorbereitung",
+              "kind": "prep",
+              "exercises": [
+                {
+                  "id": "atmung",
+                  "name": "Atemübung",
+                  "dose": "5 Zyklen",
+                  "intensity": "4 s ein, 6 s aus",
+                  "tool": "breathing",
+                  "note": "Vor jedem Training"
+                },
+                {
+                  "id": "aufwaermen",
+                  "name": "Standard-Aufwärmen",
+                  "dose": "12 Min.",
+                  "tool": "warmup"
+                }
+              ]
+            },
+            {
+              "title": "Spielformen mit Abschluss",
+              "kind": "shooting",
+              "exercises": [
+                {
+                  "id": "einschiessen",
+                  "name": "Lockere Schüsse zum Einschießen",
+                  "dose": "5 Schüsse",
+                  "load": [
+                    "schuss"
+                  ],
+                  "note": "Vor jedem Schussblock (Teil des Standard-Aufwärmens)"
+                },
+                {
+                  "id": "spielform",
+                  "name": "Spielformen mit Abschluss",
+                  "dose": "Abschlüsse frei erfassen",
+                  "pressureLevel": 4,
+                  "load": [
+                    "schuss",
+                    "richtungswechsel"
+                  ],
+                  "shots": 0
+                },
+                {
+                  "id": "steckpass-tw",
+                  "name": "Abschluss nach Steckpass mit Torwart und Zuschauer",
+                  "sets": 3,
+                  "shots": 5,
+                  "pressureLevel": 4,
+                  "load": [
+                    "schuss"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Challenge-Runde bei Stufe 4",
+              "kind": "shooting",
+              "note": "Zuschauer zählt mit oder Handy filmt.",
+              "exercises": [
+                {
+                  "id": "a",
+                  "name": "A · Ruhender Ball aus 16 m",
+                  "sets": 2,
+                  "shots": 5,
+                  "pressureLevel": 4,
+                  "load": [
+                    "schuss"
+                  ]
+                },
+                {
+                  "id": "b",
+                  "name": "B · Nach Slalom aus 14–18 m",
+                  "sets": 2,
+                  "shots": 5,
+                  "pressureLevel": 4,
+                  "load": [
+                    "schuss",
+                    "richtungswechsel"
+                  ]
+                },
+                {
+                  "id": "c",
+                  "name": "C · Direktabschluss nach Wandpass aus 4 Winkeln",
+                  "sets": 4,
+                  "shots": 4,
+                  "pressureLevel": 4,
+                  "load": [
+                    "schuss"
+                  ],
+                  "note": "Schuss innerhalb von 2 s"
+                },
+                {
+                  "id": "d",
+                  "name": "D · Schwacher Fuß",
+                  "sets": 2,
+                  "shots": 5,
+                  "pressureLevel": 4,
+                  "weakFoot": true,
+                  "load": [
+                    "schuss"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "title": "Erholung + Atemübung und Visualisierung",
+          "type": "recovery",
+          "durationMin": "5",
+          "blocks": [
+            {
+              "title": "Mental",
+              "kind": "mental",
+              "exercises": [
+                {
+                  "id": "atmung",
+                  "name": "Atemübung",
+                  "dose": "5 Zyklen",
+                  "intensity": "4 s ein, 6 s aus",
+                  "tool": "breathing",
+                  "note": "Danach direkt die Visualisierung"
+                },
+                {
+                  "id": "visualisierung",
+                  "name": "Visualisierung",
+                  "durationSec": 300,
+                  "tool": "visualization",
+                  "note": "Erst ein erfolgreicher Abschluss, dann ein Fehlschuss mit Reset"
+                }
+              ]
+            }
+          ]
+        },
+        "sa": {
+          "title": "Ausdauer mit Ball, Abschluss nach Belastung, Sprints",
+          "type": "training",
+          "durationMin": "60",
+          "blocks": [
+            {
+              "title": "Vorbereitung",
+              "kind": "prep",
+              "exercises": [
+                {
+                  "id": "atmung",
+                  "name": "Atemübung",
+                  "dose": "5 Zyklen",
+                  "intensity": "4 s ein, 6 s aus",
+                  "tool": "breathing",
+                  "note": "Vor jedem Training"
+                },
+                {
+                  "id": "aufwaermen",
+                  "name": "Standard-Aufwärmen",
+                  "dose": "15 Min.",
+                  "tool": "warmup",
+                  "note": "Plus 3 Steigerungsläufe"
+                }
+              ]
+            },
+            {
+              "title": "Ausdauer mit Ball",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "ausdauer-ball",
+                  "name": "Ausdauer mit Ball",
+                  "sets": 4,
+                  "durationSec": 240,
+                  "restSec": 180,
+                  "restNote": "3 Min. traben",
+                  "intensity": "RPE 8"
+                }
+              ]
+            },
+            {
+              "title": "Abschluss nach Belastung",
+              "kind": "shooting",
+              "note": "Druckstufe 5: Abschluss nach körperlicher Belastung.",
+              "exercises": [
+                {
+                  "id": "belastung",
+                  "name": "Schüsse direkt nach dem Ausdauerblock",
+                  "sets": 2,
+                  "shots": 5,
+                  "restSec": 60,
+                  "pressureLevel": 5,
+                  "load": [
+                    "schuss"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Sprints",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "sprints30",
+                  "name": "Sprints über 30 m",
+                  "sets": 6,
+                  "distance": "30 m",
+                  "intensity": "alle 30 s"
+                }
+              ]
+            },
+            {
+              "title": "Abwärmen",
+              "kind": "cooldown",
+              "exercises": [
+                {
+                  "id": "abwaermen",
+                  "name": "Abwärmen",
+                  "durationSec": 600
+                }
+              ]
+            }
+          ]
+        },
+        "so": {
+          "title": "Regeneration",
+          "type": "recovery",
+          "blocks": [
+            {
+              "title": "Regeneration",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "spaziergang",
+                  "name": "Spaziergang",
+                  "dose": "locker"
+                },
+                {
+                  "id": "mobility",
+                  "name": "Mobility",
+                  "durationSec": 600
+                }
+              ]
+            },
+            {
+              "title": "Mental",
+              "kind": "mental",
+              "exercises": [
+                {
+                  "id": "visualisierung",
+                  "name": "Visualisierung",
+                  "durationSec": 300,
+                  "tool": "visualization",
+                  "note": "Erst ein erfolgreicher Abschluss, dann ein Fehlschuss mit Reset"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "W6",
+      "phase": 3,
+      "label": "Woche 6 (Testwoche)",
+      "testWeek": true,
+      "pressureLevels": [
+        2,
+        4
+      ],
+      "shotsPerWeek": {
+        "min": 40,
+        "max": 45
+      },
+      "notes": [
+        "Testwoche mit etwa halbem Volumen.",
+        "Do: Schusstest und Sprinttests, Sa: Wiederholsprints."
+      ],
+      "days": {
+        "mo": {
+          "title": "Technik (2 Durchgänge) + lockerer Abschluss",
+          "type": "training",
+          "durationMin": "60",
+          "notes": [
+            "Testwoche mit etwa halbem Volumen. Die Schussmenge im Abschluss-Block ist eine Annahme (halbiert)."
+          ],
+          "blocks": [
+            {
+              "title": "Vorbereitung",
+              "kind": "prep",
+              "exercises": [
+                {
+                  "id": "atmung",
+                  "name": "Atemübung",
+                  "dose": "5 Zyklen",
+                  "intensity": "4 s ein, 6 s aus",
+                  "tool": "breathing",
+                  "note": "Vor jedem Training"
+                },
+                {
+                  "id": "aufwaermen",
+                  "name": "Standard-Aufwärmen",
+                  "dose": "10–15 Min.",
+                  "tool": "warmup"
+                }
+              ]
+            },
+            {
+              "title": "Technik und Dribbling",
+              "kind": "main",
+              "note": "2 Durchgänge pro Übung.",
+              "exercises": [
+                {
+                  "id": "wandpass",
+                  "name": "Wandpässe rechts/links",
+                  "sets": 2,
+                  "durationSec": 45,
+                  "restSec": 30
+                },
+                {
+                  "id": "wandpass-schwach",
+                  "name": "Wandpässe nur schwacher Fuß",
+                  "sets": 2,
+                  "durationSec": 45,
+                  "restSec": 30,
+                  "weakFoot": true
+                },
+                {
+                  "id": "annahme",
+                  "name": "Annahme mit Schulterblick",
+                  "sets": 2,
+                  "reps": 8,
+                  "restSec": 30
+                },
+                {
+                  "id": "slalom",
+                  "name": "Slalom um 6 Hütchen",
+                  "sets": 2,
+                  "setLabel": "Durchgänge",
+                  "restSec": 45,
+                  "load": [
+                    "richtungswechsel"
+                  ]
+                },
+                {
+                  "id": "tempowechsel",
+                  "name": "Dribbling mit Tempowechsel im 10 × 10 m Feld",
+                  "sets": 2,
+                  "durationSec": 40,
+                  "restSec": 30,
+                  "load": [
+                    "richtungswechsel"
+                  ]
+                },
+                {
+                  "id": "wand-paesse",
+                  "name": "Pässe an die Wand",
+                  "sets": 2,
+                  "reps": 12,
+                  "perSide": "pro Fuß",
+                  "restSec": 30
+                }
+              ]
+            },
+            {
+              "title": "Abschluss-Block (locker)",
+              "kind": "shooting",
+              "note": "Druckstufe 2: Zeitlimit 3 s.",
+              "exercises": [
+                {
+                  "id": "einschiessen",
+                  "name": "Lockere Schüsse zum Einschießen",
+                  "dose": "5 Schüsse",
+                  "load": [
+                    "schuss"
+                  ],
+                  "note": "Vor jedem Schussblock (Teil des Standard-Aufwärmens)"
+                },
+                {
+                  "id": "ruhend",
+                  "name": "Schüsse aus 12–16 m",
+                  "sets": 1,
+                  "shots": 6,
+                  "restSec": 60,
+                  "pressureLevel": 2,
+                  "load": [
+                    "schuss"
+                  ]
+                },
+                {
+                  "id": "ruhend-schwach",
+                  "name": "Schwacher Fuß",
+                  "sets": 1,
+                  "shots": 4,
+                  "restSec": 60,
+                  "pressureLevel": 2,
+                  "weakFoot": true,
+                  "load": [
+                    "schuss"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "di": {
+          "title": "Fitnessstudio: Kraft, Rumpf, Leistenprävention",
+          "type": "training",
+          "notes": [
+            "2 Sätze pro Übung, keine Sprünge. Copenhagen-Plank bleibt."
+          ],
+          "blocks": [
+            {
+              "title": "Vorbereitung",
+              "kind": "prep",
+              "exercises": [
+                {
+                  "id": "atmung",
+                  "name": "Atemübung",
+                  "dose": "5 Zyklen",
+                  "intensity": "4 s ein, 6 s aus",
+                  "tool": "breathing",
+                  "note": "Vor jedem Training"
+                },
+                {
+                  "id": "aufwaermen",
+                  "name": "Standard-Aufwärmen",
+                  "dose": "10–15 Min.",
+                  "tool": "warmup"
+                }
+              ]
+            },
+            {
+              "title": "Kraft",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "kniebeuge",
+                  "name": "Goblet-Kniebeuge",
+                  "sets": 2,
+                  "reps": 6,
+                  "restSec": 90
+                },
+                {
+                  "id": "rdl",
+                  "name": "Rumänisches Kreuzheben mit Kurzhanteln",
+                  "sets": 2,
+                  "reps": 6,
+                  "restSec": 90
+                },
+                {
+                  "id": "ausfallschritt",
+                  "name": "Ausfallschritt rückwärts",
+                  "sets": 2,
+                  "reps": 8,
+                  "perSide": "pro Bein",
+                  "restSec": 60
+                },
+                {
+                  "id": "hipthrust",
+                  "name": "Hip Thrust",
+                  "sets": 2,
+                  "reps": 8,
+                  "restSec": 60
+                },
+                {
+                  "id": "bank",
+                  "name": "Kurzhantel-Bankdrücken oder Liegestütz",
+                  "sets": 2,
+                  "reps": 8,
+                  "restSec": 60
+                },
+                {
+                  "id": "rudern",
+                  "name": "Einarmiges Rudern",
+                  "sets": 2,
+                  "reps": 8,
+                  "perSide": "pro Seite",
+                  "restSec": 60
+                }
+              ]
+            },
+            {
+              "title": "Rumpf und Leistenprävention",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "plank",
+                  "name": "Plank",
+                  "sets": 2,
+                  "durationSec": 30
+                },
+                {
+                  "id": "seitstuetz",
+                  "name": "Seitstütz",
+                  "sets": 2,
+                  "durationSec": 20,
+                  "perSide": "pro Seite"
+                },
+                {
+                  "id": "copenhagen",
+                  "name": "Copenhagen-Plank Kurzhebel",
+                  "sets": 3,
+                  "durationSec": 20,
+                  "perSide": "pro Seite",
+                  "restSec": 45
+                }
+              ]
+            }
+          ]
+        },
+        "mi": {
+          "title": "Erholung + Visualisierung",
+          "type": "recovery",
+          "durationMin": "5",
+          "blocks": [
+            {
+              "title": "Mental",
+              "kind": "mental",
+              "exercises": [
+                {
+                  "id": "visualisierung",
+                  "name": "Visualisierung",
+                  "durationSec": 300,
+                  "tool": "visualization",
+                  "note": "Erst ein erfolgreicher Abschluss, dann ein Fehlschuss mit Reset"
+                }
+              ]
+            }
+          ]
+        },
+        "do": {
+          "title": "Testtag: Schusstest und Sprinttests",
+          "type": "training",
+          "durationMin": "70",
+          "notes": [
+            "Voller Einsatz nach komplettem Aufwärmen. Bei mehreren Versuchen den besten Wert eintragen."
+          ],
+          "blocks": [
+            {
+              "title": "Vorbereitung",
+              "kind": "prep",
+              "exercises": [
+                {
+                  "id": "atmung",
+                  "name": "Atemübung",
+                  "dose": "5 Zyklen",
+                  "intensity": "4 s ein, 6 s aus",
+                  "tool": "breathing",
+                  "note": "Vor jedem Training"
+                },
+                {
+                  "id": "aufwaermen",
+                  "name": "Standard-Aufwärmen",
+                  "dose": "12 Min.",
+                  "tool": "warmup"
+                }
+              ]
+            },
+            {
+              "title": "Endtest: Schüsse",
+              "kind": "test",
+              "testSlot": "end",
+              "exercises": [
+                {
+                  "id": "einschiessen",
+                  "name": "Lockere Schüsse zum Einschießen",
+                  "dose": "5 Schüsse",
+                  "load": [
+                    "schuss"
+                  ],
+                  "note": "Vor jedem Schussblock (Teil des Standard-Aufwärmens)"
+                },
+                {
+                  "id": "t-ruhend",
+                  "name": "Schusstest: ruhender Ball aus 16 m",
+                  "sets": 1,
+                  "shots": 10,
+                  "pressureLevel": 1,
+                  "testKey": "shotStatic",
+                  "load": [
+                    "schuss"
+                  ]
+                },
+                {
+                  "id": "t-dribbling",
+                  "name": "Schusstest: nach Dribbling",
+                  "sets": 1,
+                  "shots": 10,
+                  "pressureLevel": 1,
+                  "testKey": "shotDribble",
+                  "load": [
+                    "schuss",
+                    "richtungswechsel"
+                  ]
+                },
+                {
+                  "id": "t-direkt",
+                  "name": "Schusstest: direkt nach Zuspiel",
+                  "sets": 1,
+                  "shots": 10,
+                  "pressureLevel": 1,
+                  "testKey": "shotDirect",
+                  "load": [
+                    "schuss"
+                  ]
+                },
+                {
+                  "id": "t-druck",
+                  "name": "Schusstest mit Druck: Direktschüsse",
+                  "sets": 1,
+                  "shots": 10,
+                  "pressureLevel": 4,
+                  "testKey": "shotPressure",
+                  "load": [
+                    "schuss"
+                  ],
+                  "note": "Stufe 4: Zuschauer zählt mit oder Handy filmt"
+                }
+              ]
+            },
+            {
+              "title": "Endtest: Sprint und Sprung",
+              "kind": "test",
+              "testSlot": "end",
+              "exercises": [
+                {
+                  "id": "t-sprint10",
+                  "name": "10-m-Sprint",
+                  "dose": "Zeit in s",
+                  "testKey": "sprint10m"
+                },
+                {
+                  "id": "t-5105",
+                  "name": "5-10-5",
+                  "dose": "Zeit in s",
+                  "testKey": "agility5105",
+                  "load": [
+                    "richtungswechsel"
+                  ]
+                },
+                {
+                  "id": "t-sprung",
+                  "name": "Standsprung",
+                  "dose": "Reichhöhe in cm",
+                  "testKey": "standingJump"
+                }
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "title": "Erholung + Atemübung und Visualisierung",
+          "type": "recovery",
+          "durationMin": "5",
+          "blocks": [
+            {
+              "title": "Mental",
+              "kind": "mental",
+              "exercises": [
+                {
+                  "id": "atmung",
+                  "name": "Atemübung",
+                  "dose": "5 Zyklen",
+                  "intensity": "4 s ein, 6 s aus",
+                  "tool": "breathing",
+                  "note": "Danach direkt die Visualisierung"
+                },
+                {
+                  "id": "visualisierung",
+                  "name": "Visualisierung",
+                  "durationSec": 300,
+                  "tool": "visualization",
+                  "note": "Erst ein erfolgreicher Abschluss, dann ein Fehlschuss mit Reset"
+                }
+              ]
+            }
+          ]
+        },
+        "sa": {
+          "title": "Testtag: Wiederholsprints",
+          "type": "training",
+          "blocks": [
+            {
+              "title": "Vorbereitung",
+              "kind": "prep",
+              "exercises": [
+                {
+                  "id": "atmung",
+                  "name": "Atemübung",
+                  "dose": "5 Zyklen",
+                  "intensity": "4 s ein, 6 s aus",
+                  "tool": "breathing",
+                  "note": "Vor jedem Training"
+                },
+                {
+                  "id": "aufwaermen",
+                  "name": "Standard-Aufwärmen",
+                  "dose": "15 Min.",
+                  "tool": "warmup",
+                  "note": "Plus 3 Steigerungsläufe"
+                }
+              ]
+            },
+            {
+              "title": "Endtest: Wiederholsprints",
+              "kind": "test",
+              "testSlot": "end",
+              "exercises": [
+                {
+                  "id": "t-wdh",
+                  "name": "Wiederholsprints",
+                  "sets": 6,
+                  "distance": "30 m",
+                  "intensity": "alle 30 s",
+                  "testKey": "repeatSprints",
+                  "note": "Alle 6 Zeiten notieren (Durchschnitt und Abfall rechnet die App)"
+                }
+              ]
+            },
+            {
+              "title": "Locker mit Ball",
+              "kind": "cooldown",
+              "exercises": [
+                {
+                  "id": "locker-ball",
+                  "name": "Locker mit Ball",
+                  "sets": 2,
+                  "durationSec": 180
+                }
+              ]
+            }
+          ]
+        },
+        "so": {
+          "title": "Regeneration",
+          "type": "recovery",
+          "blocks": [
+            {
+              "title": "Regeneration",
+              "kind": "main",
+              "exercises": [
+                {
+                  "id": "spaziergang",
+                  "name": "Spaziergang",
+                  "dose": "locker"
+                },
+                {
+                  "id": "mobility",
+                  "name": "Mobility",
+                  "durationSec": 600
+                }
+              ]
+            },
+            {
+              "title": "Mental",
+              "kind": "mental",
+              "exercises": [
+                {
+                  "id": "visualisierung",
+                  "name": "Visualisierung",
+                  "durationSec": 300,
+                  "tool": "visualization",
+                  "note": "Erst ein erfolgreicher Abschluss, dann ein Fehlschuss mit Reset"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "warmup": {
+    "title": "Standard-Aufwärmen",
+    "duration": "10–15 Min.",
+    "steps": [
+      "3 Min. joggen",
+      "Hüftkreisen und Beinpendeln",
+      "Seitgalopp",
+      "Seitlicher Ausfallschritt",
+      "Skippings und Anfersen",
+      "3 Steigerungsläufe bei 60 / 70 / 80 %",
+      "Vor Schussblöcken: 5 lockere Schüsse"
+    ]
+  },
+  "mental": {
+    "routine": {
+      "title": "3-Schritt-Routine bei jedem Schuss",
+      "full": [
+        "Atmen: 4 s ein, 6 s aus",
+        "Zielecke festlegen und ansagen",
+        "Schießen ohne Umentscheiden"
+      ],
+      "short": [
+        "Ein Atemzug",
+        "Ecke ansagen"
+      ]
+    },
+    "processGoals": [
+      "Nach jedem Schuss: Routine eingehalten ja/nein und Zielzone getroffen ja/nein.",
+      "In Phase 1 zählt nur die Routine-Quote."
+    ],
+    "reset": {
+      "withinSec": 5,
+      "steps": [
+        "Ausatmen",
+        "Am Trikot ziehen",
+        "„Nächster Ball“ sagen"
+      ]
+    },
+    "breathing": {
+      "cycles": 5,
+      "inhaleSec": 4,
+      "exhaleSec": 6,
+      "when": "Vor Training und Spielen"
+    },
+    "visualization": {
+      "durationMin": 5,
+      "steps": [
+        {
+          "title": "Erfolgreicher Abschluss",
+          "text": "Stell dir eine Torchance genau vor: Atmen, Zielecke festlegen, schießen ohne Umentscheiden. Der Ball geht in die Ecke."
+        },
+        {
+          "title": "Fehlschuss mit Reset",
+          "text": "Jetzt geht ein Schuss vorbei. Innerhalb von 5 s: ausatmen, am Trikot ziehen, „Nächster Ball“. Dann die nächste Chance mit voller Routine."
+        }
+      ]
+    },
+    "journal": [
+      "Was lief gut?",
+      "Wo war ich nervös?",
+      "Was mache ich nächstes Mal anders?"
+    ],
+    "matchGoals": [
+      "Zwei Prozessziele pro Spiel in der Rückrunde.",
+      "Beispiel: „Mindestens 3 Abschlüsse mit voller Routine.“"
+    ]
+  },
+  "pressureLadder": {
+    "minRoutineRate": 0.7,
+    "rule": "Liegt die Routine-Quote auf einer Stufe unter 70 %, bleibst du eine Woche auf dieser Stufe.",
+    "challenge": {
+      "levels": [
+        3,
+        4
+      ],
+      "hits": 3,
+      "of": 5,
+      "penalty": "10 Liegestütze"
+    },
+    "levels": [
+      {
+        "level": 1,
+        "name": "Ohne Druck",
+        "description": "Ruhig schießen, keine Zusatzbedingung."
+      },
+      {
+        "level": 2,
+        "name": "Zeitlimit",
+        "description": "Schuss innerhalb von 3 s."
+      },
+      {
+        "level": 3,
+        "name": "Challenge mit Einsatz",
+        "description": "3 von 5 in die Zielzone, sonst 10 Liegestütze."
+      },
+      {
+        "level": 4,
+        "name": "Zuschauer",
+        "description": "Jemand zählt mit oder das Handy filmt."
+      },
+      {
+        "level": 5,
+        "name": "Nach Belastung",
+        "description": "Abschluss nach körperlicher Belastung."
+      }
+    ]
+  },
+  "progressionRule": {
+    "text": "Du gehst nur auf die nächste Stufe, wenn du in der Vorwoche alle Einheiten gemacht hast, der RPE im Zielbereich lag und die Leiste bei 0 von 10 war. Sonst wiederholst du die Woche.",
+    "requiredSessionType": "training",
+    "rpeCheck": "every",
+    "maxGroin": 0
+  },
+  "groinRule": {
+    "title": "Warnzeichen Leiste",
+    "warning": "Ziehen in der Leiste → Einheit beenden.",
+    "actions": [
+      "Einheit sofort beenden.",
+      "48 h keine Schüsse und keine Richtungswechsel."
+    ],
+    "lockHours": 48,
+    "doctorAfterDays": 3,
+    "doctorText": "Nach 3 Tagen noch Schmerz → Arzt oder Physiotherapeut."
+  },
+  "recovery": {
+    "rules": [
+      "Nie in zwei Bereichen gleichzeitig steigern (Last im Gym und Tempo auf dem Platz).",
+      "Schlaf 8–9 h.",
+      "3 Mahlzeiten + 2 Snacks mit Eiweiß und Kohlenhydraten."
+    ]
+  },
+  "tests": {
+    "notes": [
+      "Start: Do Woche 1. Ende: Do und Sa der Testwoche (Woche 6, bei 4 Wochen Woche 4).",
+      "Jeweils voller Einsatz nach komplettem Aufwärmen."
+    ],
+    "items": [
+      "Schusstest: 10 vom ruhenden Ball aus 16 m, 10 nach Dribbling, 10 direkt nach Zuspiel → Zielzonen-Treffer, Routine-Quote, Tore.",
+      "Schusstest mit Druck: 10 Direktschüsse bei Stufe 4 → Routine- und Zielzonen-Quote.",
+      "10-m-Sprint, 5-10-5, Standsprung (Reichhöhe in cm).",
+      "Wiederholsprints 6 × 30 m: Durchschnitt und Abfall vom ersten zum letzten Sprint."
+    ]
+  }
+}

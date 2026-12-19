@@ -1,0 +1,94 @@
+import { render, screen, within } from '@testing-library/react';
+import userEvent from '@testing-library/user-event';
+import { describe, expect, it } from 'vitest';
+import { App } from '../src/App';
+import { AppStoreProvider } from '../src/store/AppStore';
+import { STORAGE_KEY, emptyData } from '../src/store/storage';
+import { TimerProvider } from '../src/store/timer';
+import type { AppData } from '../src/logic/model';
+
+function renderApp(hash: string, data: AppData = emptyData()) {
+  window.location.hash = hash;
+  return render(
+    <AppStoreProvider initialData={data}>
+      <TimerProvider>
+        <App />
+      </TimerProvider>
+    </AppStoreProvider>,
+  );
+}
+
+function stored(): AppData {
+  return JSON.parse(localStorage.getItem(STORAGE_KEY) ?? '{}');
+}
+
+describe('App: eine Einheit komplett protokollieren', () => {
+  it('zeigt die Einheit, erfasst Sätze und Schüsse und speichert das Protokoll', async () => {
+    const user = userEvent.setup();
+    renderApp('#/tag/2026-12-21');
+
+    // Montag, Woche 1, Phase 1
+    expect(await screen.findByText('Technik und Dribbling + Abschluss-Block')).toBeTruthy();
+    expect(screen.getByText('Phase 1')).toBeTruthy();
+    expect(screen.getByText('Ziel-RPE 6–7')).toBeTruthy();
+    expect(screen.getByText('Annahme mit Schulterblick')).toBeTruthy();
+
+    // Satz abhaken → Pausen-Timer startet
+    await user.click(screen.getByRole('button', { name: 'Annahme mit Schulterblick Satz 1' }));
+    expect(screen.getByRole('timer')).toBeTruthy();
+    expect(stored().logs['2026-12-21'].doneSets.annahme).toBe(1);
+
+    // Schüsse erfassen
+    await user.click(screen.getByRole('link', { name: /Schüsse erfassen · 0\/12/ }));
+    await screen.findByText('Routine eingehalten?');
+    await user.click(screen.getByRole('button', { name: 'Routine eingehalten? Ja' }));
+    await user.click(screen.getByRole('button', { name: 'Zielzone getroffen? Ja' }));
+    await user.click(screen.getByRole('button', { name: 'Tor? Ja' }));
+    await user.click(screen.getByRole('button', { name: 'Routine eingehalten? Nein' }));
+    await user.click(screen.getByRole('button', { name: 'Zielzone getroffen? Nein' }));
+    await user.click(screen.getByRole('button', { name: 'Tor? Nein' }));
+    // Nach dem Fehlschuss kommt der Reset
+    const reset = await screen.findByRole('dialog', { name: 'Reset nach Fehlschuss' });
+    await user.click(reset);
+    const shots = stored().logs['2026-12-21'].shots;
+    expect(shots).toHaveLength(2);
+    expect(shots[0]).toMatchObject({ exerciseId: 'ruhend', pressureLevel: 1, routine: true, zone: true, goal: true });
+    expect(shots[1]).toMatchObject({ routine: false, zone: false, goal: false });
+
+    // Einheit abschließen
+    window.location.hash = '#/tag/2026-12-21/abschluss';
+    await screen.findByText('Lernjournal');
+    await user.click(screen.getByRole('radio', { name: 'RPE (Anstrengung) 7' }));
+    await user.click(screen.getByRole('radio', { name: 'Leiste (0–10) 0' }));
+    await user.type(screen.getByPlaceholderText(/z\. B\./), 'Erster Schuss nervös');
+    await user.type(screen.getByLabelText('Was lief gut?'), 'Routine');
+    await user.click(screen.getByRole('button', { name: 'Speichern' }));
+
+    expect(await screen.findByText('Einheit erledigt ✓')).toBeTruthy();
+    const log = stored().logs['2026-12-21'];
+    expect(log.finishedAt).toBeTruthy();
+    expect(log).toMatchObject({ rpe: 7, groin: 0, nervousNote: 'Erster Schuss nervös' });
+    expect(log.journal[0]).toBe('Routine');
+
+    // Wochenlog zeigt die Einheit
+    window.location.hash = '#/woche/1';
+    const montag = (await screen.findByText('Montag')).closest('li')!;
+    expect(within(montag).getByText('RPE 7')).toBeTruthy();
+    expect(within(montag).getByText('Routine 50 %')).toBeTruthy();
+  });
+
+  it('verlangt RPE und Leistenwert und zeigt bei Leiste über 0 die Warnzeichen-Regel', async () => {
+    const user = userEvent.setup();
+    renderApp('#/tag/2026-12-22/abschluss');
+    await screen.findByText('Lernjournal');
+    await user.click(screen.getByRole('button', { name: 'Speichern' }));
+    expect(screen.getByRole('alert').textContent).toContain('RPE');
+
+    await user.click(screen.getByRole('radio', { name: 'RPE (Anstrengung) 6' }));
+    await user.click(screen.getByRole('radio', { name: 'Leiste (0–10) 3' }));
+    expect(screen.getByText('48 h keine Schüsse und keine Richtungswechsel.')).toBeTruthy();
+    expect(screen.getByText(/Arzt oder Physiotherapeut/)).toBeTruthy();
+    await user.click(screen.getByRole('button', { name: 'Speichern' }));
+    expect(stored().logs['2026-12-22'].groin).toBe(3);
+  });
+});
