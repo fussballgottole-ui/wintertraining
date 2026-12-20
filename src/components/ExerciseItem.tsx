@@ -135,6 +135,11 @@ export function ExerciseItem({ plan, exercise: ex, date, doneSets, onSetsChange,
             🌬 Atemübung starten
           </a>
         )}
+        {ex.tool === 'visualizationTest' && (
+          <a className="btn btn--small btn--secondary" href="#/visualisierungstest">
+            📝 Test starten
+          </a>
+        )}
         {ex.tool === 'visualization' && (
           <a className="btn btn--small btn--secondary" href="#/timer/visualisierung">
             🧠 Visualisierung starten

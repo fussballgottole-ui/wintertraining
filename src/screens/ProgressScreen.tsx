@@ -5,6 +5,7 @@ import { isDone, logsOfWeek } from '../logic/progression';
 import { computeRates, formatPercent } from '../logic/quotes';
 import { calendarWeekOf, getPlanWeek, getSchedule, testDates, weekSequence } from '../logic/schedule';
 import { compareTests, formatNumber } from '../logic/testresults';
+import { compareVisualization, evaluateVisualization, sortResults, visualizationByWeek } from '../logic/visualization';
 import { useToday } from '../router';
 import { useStore } from '../store/AppStore';
 
@@ -43,6 +44,12 @@ export function ProgressScreen() {
   const startDate = testDates(plan, settings, 'start')[0];
   const endDates = testDates(plan, settings, 'end');
   const endWeekLabel = endDates[0] ? `Woche ${calendarWeekOf(settings, endDates[0]) + 1}` : 'Ende';
+
+  const vt = plan.mental.visualizationTest;
+  const visResults = sortResults(data.visualizationResults).filter((r) => vt && evaluateVisualization(vt, r).complete);
+  const visFirst = visResults[0];
+  const visLatest = visResults[visResults.length - 1];
+  const visWeeks = vt ? visualizationByWeek(vt, settings, visResults, total) : [];
 
   return (
     <>
@@ -145,6 +152,77 @@ export function ProgressScreen() {
         </div>
         <p className="muted small">▲ = besser (bei Zeiten: schneller), ▼ = schlechter.</p>
       </Card>
+
+      {vt && (
+        <Card title="🧠 Visualisierung" action={<a href="#/visualisierungstest">Test machen</a>}>
+          {visResults.length === 0 ? (
+            <p className="muted">
+              Noch kein Visualisierungs-Test. Mach ihn beim Starttest und danach z. B. jeden Sonntag, dann siehst du hier, wie klar deine Vorstellung wird.
+            </p>
+          ) : (
+            <>
+              <QuoteChart
+                points={visWeeks.map((v, i) => ({ label: `Wo ${i + 1}`, values: [v] }))}
+                series={[{ name: 'Gesamt', color: '--series-1' }]}
+                label="Ergebnis des Visualisierungs-Tests pro Woche in Prozent vom Höchstwert. Die Werte stehen auch in der Tabelle darunter."
+              />
+              <div className="table-wrap">
+                <table className="table">
+                  <thead>
+                    <tr>
+                      <th>Bereich</th>
+                      <th className="num">{visResults.length > 1 ? 'Erster' : formatDayShort(visFirst.date)}</th>
+                      {visResults.length > 1 && <th className="num">Letzter</th>}
+                      {visResults.length > 1 && <th className="num">Δ</th>}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {compareVisualization(vt, visFirst, visLatest).map((d) => (
+                      <tr key={d.id}>
+                        <td>{d.dimension}</td>
+                        <td className="num">{d.first ?? '–'}/{vt.scale.max}</td>
+                        {visResults.length > 1 && (
+                          <td className="num">
+                            {d.latest ?? '–'}/{vt.scale.max}
+                          </td>
+                        )}
+                        {visResults.length > 1 && (
+                          <td className={`num ${d.delta && d.delta > 0 ? 'text-good' : d.delta && d.delta < 0 ? 'text-danger' : ''}`}>
+                            {d.delta === null ? '–' : d.delta > 0 ? `+${d.delta}` : d.delta}
+                          </td>
+                        )}
+                      </tr>
+                    ))}
+                    <tr className="table__section">
+                      <th>Gesamt</th>
+                      <th className="num">
+                        {evaluateVisualization(vt, visFirst).total}/{evaluateVisualization(vt, visFirst).max}
+                      </th>
+                      {visResults.length > 1 && (
+                        <th className="num">
+                          {evaluateVisualization(vt, visLatest).total}/{evaluateVisualization(vt, visLatest).max}
+                        </th>
+                      )}
+                      {visResults.length > 1 && (
+                        <th className="num">
+                          {(() => {
+                            const d = evaluateVisualization(vt, visLatest).total - evaluateVisualization(vt, visFirst).total;
+                            return d > 0 ? `+${d}` : d;
+                          })()}
+                        </th>
+                      )}
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p className="muted small">
+                {visResults.length > 1 && `Erster Test: ${formatDayShort(visFirst.date)} · letzter: ${formatDayShort(visLatest.date)} · `}
+                {visResults.length} Test{visResults.length === 1 ? '' : 's'} bisher. Im Diagramm zählt der letzte Test jeder Woche.
+              </p>
+            </>
+          )}
+        </Card>
+      )}
     </>
   );
 }

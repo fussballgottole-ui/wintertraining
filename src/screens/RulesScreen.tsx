@@ -85,6 +85,13 @@ export function RulesScreen({ section }: { section?: string }) {
           <p className="small">
             <strong>Lernjournal nach jeder Einheit:</strong> {m.journal.join(' ')}
           </p>
+          {m.visualizationTest && (
+            <p className="small">
+              <strong>{m.visualizationTest.title}:</strong> {m.visualizationTest.items.map((i) => i.dimension).join(', ')} – je{' '}
+              {m.visualizationTest.scale.min}–{m.visualizationTest.scale.max} Punkte. Beim Start- und Endtest und freiwillig sonntags.{' '}
+              <a href="#/visualisierungstest">Zum Test ›</a>
+            </p>
+          )}
         </Card>
       </div>
 

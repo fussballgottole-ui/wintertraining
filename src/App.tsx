@@ -9,6 +9,7 @@ import { SettingsScreen } from './screens/SettingsScreen';
 import { ShotsScreen } from './screens/ShotsScreen';
 import { TestsScreen } from './screens/TestsScreen';
 import { TimerScreen } from './screens/TimerScreen';
+import { VisualizationTestScreen } from './screens/VisualizationTestScreen';
 import { WeekScreen } from './screens/WeekScreen';
 
 export function App() {
@@ -38,6 +39,9 @@ export function App() {
       break;
     case 'timer':
       screen = <TimerScreen key={route.tool ?? 'main'} tool={route.tool} />;
+      break;
+    case 'vistest':
+      screen = <VisualizationTestScreen />;
       break;
     case 'settings':
       screen = <SettingsScreen />;

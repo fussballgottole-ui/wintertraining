@@ -11,6 +11,7 @@ export type Route =
   | { name: 'progress' }
   | { name: 'tests'; slot: 'start' | 'end' }
   | { name: 'timer'; tool?: 'atmung' | 'visualisierung' }
+  | { name: 'vistest' }
   | { name: 'settings' }
   | { name: 'rules'; section?: string };
 
@@ -38,6 +39,8 @@ export function parseHash(hash: string): Route {
       return { name: 'tests', slot: b === 'end' ? 'end' : 'start' };
     case 'timer':
       return { name: 'timer', tool: b === 'atmung' || b === 'visualisierung' ? b : undefined };
+    case 'visualisierungstest':
+      return { name: 'vistest' };
     case 'mehr':
       return { name: 'settings' };
     case 'regeln':

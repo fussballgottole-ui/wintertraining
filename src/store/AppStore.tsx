@@ -1,5 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
-import type { AppData, SessionLog, Settings, TestResult } from '../logic/model';
+import type { AppData, SessionLog, Settings, TestResult, VisualizationResult } from '../logic/model';
 import { getPlanDay } from '../logic/schedule';
 import type { ISODate } from '../logic/dates';
 import { defaultPlan } from '../plan/plan';
@@ -14,6 +14,8 @@ interface Store {
   updateLog: (date: ISODate, change: (log: SessionLog) => SessionLog) => void;
   deleteLog: (date: ISODate) => void;
   setTest: (slot: TestSlot, result: TestResult) => void;
+  addVisualizationResult: (result: VisualizationResult) => void;
+  deleteVisualizationResult: (id: string) => void;
   replaceData: (data: AppData) => void;
   resetAll: () => void;
   setCustomPlan: (plan: Plan | undefined) => void;
@@ -72,6 +74,14 @@ export function AppStoreProvider({ children, initialData }: { children: ReactNod
     setData((d) => ({ ...d, tests: { ...d.tests, [slot]: result } }));
   }, []);
 
+  const addVisualizationResult = useCallback((result: VisualizationResult) => {
+    setData((d) => ({ ...d, visualizationResults: [...(d.visualizationResults ?? []), result] }));
+  }, []);
+
+  const deleteVisualizationResult = useCallback((id: string) => {
+    setData((d) => ({ ...d, visualizationResults: (d.visualizationResults ?? []).filter((r) => r.id !== id) }));
+  }, []);
+
   const replaceData = useCallback((next: AppData) => setData(next), []);
   const resetAll = useCallback(() => setData(emptyData()), []);
   const setCustomPlan = useCallback((p: Plan | undefined) => {
@@ -84,8 +94,20 @@ export function AppStoreProvider({ children, initialData }: { children: ReactNod
   }, []);
 
   const store = useMemo<Store>(
-    () => ({ data, plan, updateSettings, updateLog, deleteLog, setTest, replaceData, resetAll, setCustomPlan }),
-    [data, plan, updateSettings, updateLog, deleteLog, setTest, replaceData, resetAll, setCustomPlan],
+    () => ({
+      data,
+      plan,
+      updateSettings,
+      updateLog,
+      deleteLog,
+      setTest,
+      addVisualizationResult,
+      deleteVisualizationResult,
+      replaceData,
+      resetAll,
+      setCustomPlan,
+    }),
+    [data, plan, updateSettings, updateLog, deleteLog, setTest, addVisualizationResult, deleteVisualizationResult, replaceData, resetAll, setCustomPlan],
   );
 
   return <StoreContext.Provider value={store}>{children}</StoreContext.Provider>;

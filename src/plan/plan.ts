@@ -119,6 +119,26 @@ export function validatePlan(input: unknown): string[] {
     errors.push('"mental.breathing" braucht cycles, inhaleSec und exhaleSec.');
   }
   if (!isObj(mental) || !Array.isArray(mental.journal)) errors.push('"mental.journal" fehlt.');
+  const vt = isObj(mental) ? (mental.visualizationTest as Record<string, unknown> | undefined) : undefined;
+  if (vt !== undefined) {
+    const scale = vt.scale as Record<string, unknown> | undefined;
+    if (!isObj(scale) || !isNum(scale.min) || !isNum(scale.max) || scale.min >= scale.max) {
+      errors.push('"mental.visualizationTest.scale" braucht min < max.');
+    }
+    if (!isNum(vt.imagineSec) || vt.imagineSec <= 0) errors.push('"mental.visualizationTest.imagineSec" muss > 0 sein.');
+    const items = Array.isArray(vt.items) ? (vt.items as Record<string, unknown>[]) : [];
+    if (items.length === 0) errors.push('"mental.visualizationTest.items" fehlt oder ist leer.');
+    const itemIds = new Set<string>();
+    items.forEach((it, i) => {
+      if (!isStr(it.id)) errors.push(`mental.visualizationTest.items[${i}]: "id" fehlt.`);
+      else if (itemIds.has(it.id)) errors.push(`mental.visualizationTest: Szene "${it.id}" ist doppelt.`);
+      else itemIds.add(it.id);
+      for (const f of ['dimension', 'scene', 'question', 'tip'] as const) {
+        if (!isStr(it[f])) errors.push(`mental.visualizationTest.items[${i}]: "${f}" fehlt.`);
+      }
+    });
+    if (!Array.isArray(vt.levels) || vt.levels.length === 0) errors.push('"mental.visualizationTest.levels" fehlt.');
+  }
   if (!isObj(p.groinRule) || !isNum((p.groinRule as Record<string, unknown>).lockHours)) {
     errors.push('"groinRule.lockHours" fehlt.');
   }

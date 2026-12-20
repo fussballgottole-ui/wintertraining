@@ -91,4 +91,32 @@ describe('App: eine Einheit komplett protokollieren', () => {
     await user.click(screen.getByRole('button', { name: 'Speichern' }));
     expect(stored().logs['2026-12-22'].groin).toBe(3);
   });
+
+  it('führt durch den Visualisierungs-Test und speichert das Ergebnis mit Tipps', async () => {
+    const user = userEvent.setup();
+    renderApp('#/visualisierungstest');
+    await user.click(await screen.findByRole('button', { name: 'Test starten' }));
+
+    const ratings = [4, 2, 3, 2, 4, 3];
+    for (const value of ratings) {
+      const group = await screen.findByRole('radiogroup', { name: /\?$/ });
+      await user.click(within(group).getByRole('radio', { name: new RegExp(` ${value}$`) }));
+      await user.click(screen.getByRole('button', { name: 'Weiter' }));
+    }
+    await user.click(screen.getByRole('radio', { name: 'Aus meinen Augen (Innensicht)' }));
+    await user.click(screen.getByRole('button', { name: 'Auswerten' }));
+
+    expect(await screen.findByText('Dein Ergebnis')).toBeTruthy();
+    expect(screen.getByText('Ausbaufähig')).toBeTruthy();
+    expect(screen.getByText('So visualisierst du besser')).toBeTruthy();
+    const saved = stored().visualizationResults!;
+    expect(saved).toHaveLength(1);
+    expect(saved[0].scores).toEqual({ sehen: 4, fuehlen: 2, hoeren: 3, kontrolle: 2, ruhe: 4, reset: 3 });
+    expect(saved[0].perspective).toBe('Aus meinen Augen (Innensicht)');
+
+    // Fortschritt zeigt den Test
+    window.location.hash = '#/fortschritt';
+    expect(await screen.findByText('🧠 Visualisierung')).toBeTruthy();
+    expect(screen.getByText('18/30')).toBeTruthy();
+  });
 });

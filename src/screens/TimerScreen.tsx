@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Button, Card, PageHeader } from '../components/ui';
+import { evaluateVisualization, sortResults } from '../logic/visualization';
 import type { Plan } from '../plan/types';
 import { useStore } from '../store/AppStore';
 import { beep, formatClock, keepScreenOn, unlockAudio, useTimer, vibrate } from '../store/timer';
@@ -77,6 +78,15 @@ export function TimerScreen({ tool }: { tool?: 'atmung' | 'visualisierung' }) {
           Visualisierung öffnen
         </a>
       </Card>
+
+      {plan.mental.visualizationTest && (
+        <Card title={`📝 ${plan.mental.visualizationTest.title}`}>
+          <p>Wie klar ist deine Vorstellung? {plan.mental.visualizationTest.items.length} kurze Szenen bewerten, danach bekommst du Tipps für deine schwächsten Bereiche.</p>
+          <a className="btn btn--primary" href="#/visualisierungstest">
+            Test öffnen
+          </a>
+        </Card>
+      )}
     </>
   );
 }
@@ -175,7 +185,11 @@ export function Breathing({ plan }: { plan: Plan }) {
 }
 
 export function Visualization({ plan }: { plan: Plan }) {
+  const { data } = useStore();
   const { durationMin, steps } = plan.mental.visualization;
+  const vt = plan.mental.visualizationTest;
+  const latest = sortResults(data.visualizationResults).at(-1);
+  const focus = vt && latest ? evaluateVisualization(vt, latest).focus : [];
   const total = durationMin * 60;
   const per = total / steps.length;
   const [startedAt, setStartedAt] = useState<number | null>(null);
@@ -234,6 +248,16 @@ export function Visualization({ plan }: { plan: Plan }) {
           </li>
         ))}
       </ol>
+      {focus.length > 0 && (
+        <div className="vt-tip">
+          <strong>Dein Fokus aus dem letzten Test:</strong>
+          {focus.map((f) => (
+            <div key={f.id} className="small">
+              <strong>{f.dimension}:</strong> {f.tip}
+            </div>
+          ))}
+        </div>
+      )}
       <p className="muted small">Augen zu, ruhig atmen. Bei jedem neuen Abschnitt kommt ein Ton.</p>
       <div className="row row--center">
         {startedAt === null || finished ? (
@@ -242,6 +266,11 @@ export function Visualization({ plan }: { plan: Plan }) {
           </Button>
         ) : (
           <Button onClick={() => setStartedAt(null)}>Stopp</Button>
+        )}
+        {finished && vt && (
+          <a className="btn btn--secondary" href="#/visualisierungstest">
+            📝 Visualisierungs-Test
+          </a>
         )}
       </div>
     </Card>

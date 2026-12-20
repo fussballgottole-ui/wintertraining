@@ -23,7 +23,7 @@ export const DAY_SHORT: Record<DayKey, string> = {
 };
 
 /** Werkzeug, das die App direkt an der Übung anbietet. */
-export type Tool = 'breathing' | 'visualization' | 'warmup';
+export type Tool = 'breathing' | 'visualization' | 'warmup' | 'visualizationTest';
 /** Belastungsart. Bei Leistenwarnung sind diese Übungen 48 h gesperrt. */
 export type LoadTag = 'schuss' | 'richtungswechsel';
 export type TestSlot = 'start' | 'end';
@@ -117,6 +117,30 @@ export interface Phase {
   notes: string[];
 }
 
+export interface VisualizationTestItem {
+  id: string;
+  /** Bereich, z. B. "Sehen" */
+  dimension: string;
+  /** Szene, die man sich vorstellt */
+  scene: string;
+  /** Frage für die Bewertung */
+  question: string;
+  /** Tipp, wenn der Bereich schwach ist */
+  tip: string;
+}
+
+export interface VisualizationTest {
+  title: string;
+  intro: string;
+  /** Sekunden zum Vorstellen pro Szene */
+  imagineSec: number;
+  scale: { min: number; max: number; minLabel: string; maxLabel: string };
+  items: VisualizationTestItem[];
+  perspective?: { question: string; options: string[] };
+  /** Bewertung nach Anteil am Höchstwert (0–1), absteigend sortiert */
+  levels: { min: number; label: string; text: string }[];
+}
+
 export interface PressureLevel {
   level: number;
   name: string;
@@ -145,6 +169,8 @@ export interface Plan {
     reset: { withinSec: number; steps: string[] };
     breathing: { cycles: number; inhaleSec: number; exhaleSec: number; when: string };
     visualization: { durationMin: number; steps: { title: string; text: string }[] };
+    /** Optional: Selbsttest, wie klar die Vorstellung ist */
+    visualizationTest?: VisualizationTest;
     journal: string[];
     matchGoals: string[];
   };

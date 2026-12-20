@@ -482,6 +482,13 @@
                   "intensity": "alle 30 s",
                   "testKey": "repeatSprints",
                   "note": "Alle 6 Zeiten notieren (Durchschnitt und Abfall rechnet die App)"
+                },
+                {
+                  "id": "vistest",
+                  "name": "Visualisierungs-Test",
+                  "dose": "ca. 3 Min.",
+                  "tool": "visualizationTest",
+                  "note": "Am besten zum Schluss in Ruhe, z. B. nach dem Abwärmen."
                 }
               ]
             },
@@ -731,6 +738,13 @@
                   "durationSec": 300,
                   "tool": "visualization",
                   "note": "Erst ein erfolgreicher Abschluss, dann ein Fehlschuss mit Reset"
+                },
+                {
+                  "id": "vistest",
+                  "name": "Visualisierungs-Test (freiwillig)",
+                  "dose": "ca. 3 Min.",
+                  "tool": "visualizationTest",
+                  "note": "Direkt nach der Visualisierung. Zeigt dir, woran du beim Vorstellen arbeiten kannst."
                 }
               ]
             }
@@ -1275,6 +1289,13 @@
                   "durationSec": 300,
                   "tool": "visualization",
                   "note": "Erst ein erfolgreicher Abschluss, dann ein Fehlschuss mit Reset"
+                },
+                {
+                  "id": "vistest",
+                  "name": "Visualisierungs-Test (freiwillig)",
+                  "dose": "ca. 3 Min.",
+                  "tool": "visualizationTest",
+                  "note": "Direkt nach der Visualisierung. Zeigt dir, woran du beim Vorstellen arbeiten kannst."
                 }
               ]
             }
@@ -1845,6 +1866,13 @@
                   "durationSec": 300,
                   "tool": "visualization",
                   "note": "Erst ein erfolgreicher Abschluss, dann ein Fehlschuss mit Reset"
+                },
+                {
+                  "id": "vistest",
+                  "name": "Visualisierungs-Test (freiwillig)",
+                  "dose": "ca. 3 Min.",
+                  "tool": "visualizationTest",
+                  "note": "Direkt nach der Visualisierung. Zeigt dir, woran du beim Vorstellen arbeiten kannst."
                 }
               ]
             }
@@ -2415,6 +2443,13 @@
                   "durationSec": 300,
                   "tool": "visualization",
                   "note": "Erst ein erfolgreicher Abschluss, dann ein Fehlschuss mit Reset"
+                },
+                {
+                  "id": "vistest",
+                  "name": "Visualisierungs-Test (freiwillig)",
+                  "dose": "ca. 3 Min.",
+                  "tool": "visualizationTest",
+                  "note": "Direkt nach der Visualisierung. Zeigt dir, woran du beim Vorstellen arbeiten kannst."
                 }
               ]
             }
@@ -2920,6 +2955,13 @@
                   "durationSec": 300,
                   "tool": "visualization",
                   "note": "Erst ein erfolgreicher Abschluss, dann ein Fehlschuss mit Reset"
+                },
+                {
+                  "id": "vistest",
+                  "name": "Visualisierungs-Test (freiwillig)",
+                  "dose": "ca. 3 Min.",
+                  "tool": "visualizationTest",
+                  "note": "Direkt nach der Visualisierung. Zeigt dir, woran du beim Vorstellen arbeiten kannst."
                 }
               ]
             }
@@ -3314,6 +3356,19 @@
                   "testKey": "standingJump"
                 }
               ]
+            },
+            {
+              "title": "Endtest: Visualisierung",
+              "kind": "test",
+              "exercises": [
+                {
+                  "id": "vistest",
+                  "name": "Visualisierungs-Test",
+                  "dose": "ca. 3 Min.",
+                  "tool": "visualizationTest",
+                  "note": "Am besten zum Schluss in Ruhe. Unter „Fortschritt“ siehst du den Vergleich mit Woche 1."
+                }
+              ]
             }
           ]
         },
@@ -3430,6 +3485,13 @@
                   "durationSec": 300,
                   "tool": "visualization",
                   "note": "Erst ein erfolgreicher Abschluss, dann ein Fehlschuss mit Reset"
+                },
+                {
+                  "id": "vistest",
+                  "name": "Visualisierungs-Test (freiwillig)",
+                  "dose": "ca. 3 Min.",
+                  "tool": "visualizationTest",
+                  "note": "Direkt nach der Visualisierung. Zeigt dir, woran du beim Vorstellen arbeiten kannst."
                 }
               ]
             }
@@ -3492,6 +3554,91 @@
         {
           "title": "Fehlschuss mit Reset",
           "text": "Jetzt geht ein Schuss vorbei. Innerhalb von 5 s: ausatmen, am Trikot ziehen, „Nächster Ball“. Dann die nächste Chance mit voller Routine."
+        }
+      ]
+    },
+    "visualizationTest": {
+      "title": "Visualisierungs-Test",
+      "intro": "Prüft, wie klar und steuerbar deine Vorstellung ist, und zeigt dir, woran du arbeiten kannst. Stell dir jede Szene mit geschlossenen Augen vor und bewerte sie danach ehrlich. Es gibt kein Richtig oder Falsch – es geht um deinen Verlauf.",
+      "imagineSec": 20,
+      "scale": {
+        "min": 1,
+        "max": 5,
+        "minLabel": "gar nicht",
+        "maxLabel": "wie in echt"
+      },
+      "items": [
+        {
+          "id": "sehen",
+          "dimension": "Sehen",
+          "scene": "Du stehst 16 m vor dem Tor, der Ball liegt vor dir. Sieh das Tor, den Torwart und die Ecke, die du gleich ansagst.",
+          "question": "Wie klar und detailliert siehst du das Bild?",
+          "tip": "Bau Details ein: Farbe vom Torwart-Trikot, das Netz, die Linien, das Licht. Halte erst ein ruhiges Standbild, dann lass es laufen."
+        },
+        {
+          "id": "fuehlen",
+          "dimension": "Bewegung fühlen",
+          "scene": "Spür den Anlauf, den Standfuß neben dem Ball und den Kontakt mit dem Spann.",
+          "question": "Wie deutlich spürst du die Bewegung im Körper?",
+          "tip": "Mach die Bewegung beim Vorstellen ganz klein mit (Fuß anspannen, Gewicht verlagern) oder visualisiere direkt nach echten Schüssen, wenn das Gefühl noch frisch ist."
+        },
+        {
+          "id": "hoeren",
+          "dimension": "Hören",
+          "scene": "Hör den Ballkontakt, den Ball im Netz und deine eigene Ansage der Ecke.",
+          "question": "Wie deutlich hörst du die Geräusche?",
+          "tip": "Sag die Ecke in Gedanken deutlich an und stell dir das Geräusch vom Ballkontakt und vom Netz bewusst vor."
+        },
+        {
+          "id": "kontrolle",
+          "dimension": "Kontrolle",
+          "scene": "Lass den Schuss erst in Zeitlupe ablaufen, dann in echtem Tempo. Der Ball geht jedes Mal genau in die angesagte Ecke.",
+          "question": "Wie gut kannst du steuern, was in der Szene passiert?",
+          "tip": "Starte in Zeitlupe und werde erst schneller, wenn das Bild stabil bleibt. Rutscht der Ball weg: zurückspulen und neu starten."
+        },
+        {
+          "id": "ruhe",
+          "dimension": "Ruhe",
+          "scene": "Spiel in der Rückrunde, Zuschauer am Platz. Du bekommst den Ball frei vor dem Tor: atmen, Ecke ansagen, schießen ohne Umentscheiden.",
+          "question": "Wie ruhig bleibst du in der Szene (statt nervös)?",
+          "tip": "Mach vorher die Atemübung (4 s ein, 6 s aus) und bau den Atemzug in die Szene ein, bevor du schießt."
+        },
+        {
+          "id": "reset",
+          "dimension": "Reset",
+          "scene": "Der Schuss geht vorbei. Ausatmen, am Trikot ziehen, „Nächster Ball“ – und die nächste Chance mit voller Routine.",
+          "question": "Wie gut gelingt dir der Reset in der Vorstellung?",
+          "tip": "Spiel den Reset öfter durch als den Treffer, bis er automatisch abläuft. Sag „Nächster Ball“ dabei leise wirklich mit."
+        }
+      ],
+      "perspective": {
+        "question": "Aus welcher Sicht hast du die Szenen meistens gesehen?",
+        "options": [
+          "Aus meinen Augen (Innensicht)",
+          "Von außen wie im Video (Außensicht)",
+          "Gewechselt"
+        ]
+      },
+      "levels": [
+        {
+          "min": 0.83,
+          "label": "Sehr klar",
+          "text": "Deine Vorstellung ist klar und steuerbar. Nutze sie vor jedem Spiel."
+        },
+        {
+          "min": 0.63,
+          "label": "Gut",
+          "text": "Gute Basis. Arbeite gezielt an deinen schwächsten Bereichen."
+        },
+        {
+          "min": 0.43,
+          "label": "Ausbaufähig",
+          "text": "Mit den Tipps unten wird es von Woche zu Woche klarer. Regelmäßigkeit bringt am meisten."
+        },
+        {
+          "min": 0,
+          "label": "Am Anfang",
+          "text": "Ganz normal am Anfang. Starte mit kurzen, einfachen Szenen und nimm dir die Tipps unten vor."
         }
       ]
     },

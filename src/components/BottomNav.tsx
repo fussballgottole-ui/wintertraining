@@ -4,7 +4,7 @@ const ITEMS = [
   { href: '#/', label: 'Heute', icon: '⚽', match: ['today', 'day', 'shots', 'finish'] },
   { href: '#/woche', label: 'Woche', icon: '📅', match: ['week'] },
   { href: '#/fortschritt', label: 'Fortschritt', icon: '📈', match: ['progress', 'tests'] },
-  { href: '#/timer', label: 'Timer', icon: '⏱', match: ['timer'] },
+  { href: '#/timer', label: 'Timer', icon: '⏱', match: ['timer', 'vistest'] },
   { href: '#/mehr', label: 'Mehr', icon: '☰', match: ['settings', 'rules'] },
 ];
 

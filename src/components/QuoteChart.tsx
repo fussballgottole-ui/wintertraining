@@ -33,10 +33,13 @@ export function QuoteChart({
   points,
   series,
   reference,
+  label = 'Verlauf der Quoten pro Woche. Die Werte stehen auch in der Tabelle darunter.',
 }: {
   points: ChartPoint[];
   series: ChartSeries[];
   reference?: { value: number; label: string };
+  /** Beschreibung für Screenreader */
+  label?: string;
 }) {
   const { ref, width } = useWidth<HTMLDivElement>();
   const [hover, setHover] = useState<number | null>(null);
@@ -91,7 +94,7 @@ export function QuoteChart({
   return (
     <div className="chart" ref={ref}>
       <div className="chart__legend" aria-hidden="true">
-        {series.map((s) => (
+        {series.length > 1 && series.map((s) => (
           <span key={s.name} className="chart__legend-item">
             <span className="chart__swatch" style={{ background: `var(${s.color})` }} />
             {s.name}
@@ -104,7 +107,7 @@ export function QuoteChart({
           </span>
         )}
       </div>
-      <svg width={width} height={height} role="img" aria-label="Verlauf der Quoten pro Woche. Die Werte stehen auch in der Tabelle darunter.">
+      <svg width={width} height={height} role="img" aria-label={label}>
         {[0, 0.25, 0.5, 0.75, 1].map((t) => (
           <g key={t}>
             <line x1={m.left} x2={m.left + w} y1={y(t)} y2={y(t)} className={t === 0 ? 'chart__axis' : 'chart__grid'} />

@@ -71,11 +71,21 @@ export interface TestResult {
   note?: string;
 }
 
+export interface VisualizationResult {
+  id: string;
+  date: ISODate;
+  /** Bewertung je Szene (ID aus plan.mental.visualizationTest.items) */
+  scores: Record<string, number>;
+  perspective?: string;
+}
+
 export interface AppData {
   version: 1;
   settings: Settings;
   logs: Record<ISODate, SessionLog>;
   tests: Partial<Record<TestSlot, TestResult>>;
+  /** Ergebnisse des Visualisierungs-Tests (ältere Backups haben das Feld nicht) */
+  visualizationResults?: VisualizationResult[];
   /** Eigener Plan (überschreibt src/data/plan.json) */
   customPlan?: Plan;
 }

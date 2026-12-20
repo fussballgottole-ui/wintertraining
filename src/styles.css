@@ -1350,3 +1350,134 @@ textarea.input {
 .shot-card__level {
   margin-top: 6px;
 }
+
+/* ---------- Visualisierungs-Test ---------- */
+.vt-progress {
+  margin: 0 0 12px;
+}
+.vt-scene__text {
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.vt-anchors {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: -8px;
+}
+.vt-imagine {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 12px;
+  border-radius: 12px;
+  background: var(--accent-soft);
+  text-align: center;
+}
+.vt-imagine__count {
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+.vt-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.vt-option {
+  min-height: 48px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  font-weight: 650;
+  text-align: left;
+  cursor: pointer;
+}
+.vt-option--on {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+.vt-score {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+.vt-score__value {
+  font-size: 2.6rem;
+  font-weight: 800;
+  line-height: 1;
+}
+.vt-score__max {
+  font-size: 1.2rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+.vt-score__label {
+  font-size: 1.2rem;
+  font-weight: 750;
+}
+.vt-bars {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.vt-bars li {
+  display: grid;
+  grid-template-columns: 8.5em 1fr 4em;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+}
+.vt-bars li.is-focus .vt-bars__label {
+  font-weight: 750;
+}
+.vt-bars li.is-focus .vt-bars__label::after {
+  content: ' ◀ Fokus';
+  color: var(--warn);
+  font-size: 0.75rem;
+}
+.vt-bars__track {
+  height: 10px;
+  border-radius: 99px;
+  background: var(--surface-2);
+  overflow: hidden;
+}
+.vt-bars__fill {
+  display: block;
+  height: 100%;
+  border-radius: 0 4px 4px 0;
+  background: var(--series-1);
+}
+.vt-bars__value {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.vt-tip {
+  background: var(--surface-2);
+  border-radius: 12px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  font-size: 0.92rem;
+}
+.vt-history {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.vt-history li {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr auto;
+  gap: 10px;
+  align-items: center;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--border);
+}

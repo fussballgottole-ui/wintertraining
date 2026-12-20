@@ -52,6 +52,10 @@ z. B. beim Handywechsel.
   und Druck-Leiter (Stufe halten bei Routine-Quote unter 70 %).
 - **Fortschritt:** Quoten-Verlauf über die Wochen und Tests von Woche 1 und Woche 6 nebeneinander.
 - **Timer:** Pausen-Timer, Atemübung (4 s ein, 6 s aus) und 5-Minuten-Visualisierung.
+- **Visualisierungs-Test:** 6 Szenen (Sehen, Bewegung fühlen, Hören, Kontrolle, Ruhe, Reset), jede 20 s
+  mit geschlossenen Augen vorstellen und mit 1–5 bewerten. Danach gibt es den Gesamtwert, Balken pro Bereich
+  und Tipps für die schwächsten Bereiche. Diese Tipps zeigt auch die Visualisierung als „Dein Fokus“ an.
+  Der Test steht im Start- und Endtest und freiwillig jeden Sonntag im Plan, der Verlauf unter „Fortschritt“.
 - **Mehr:** Startdatum, Winterpause 4 oder 6 Wochen, Backup, eigener Plan, Regeln.
 
 Zum Ausprobieren eines anderen Tages: `?heute=2027-01-07` an die Adresse hängen,
@@ -68,6 +72,7 @@ steht in `src/plan/types.ts`. Die wichtigsten:
 - `weeks`: Woche → Tag (`mo` … `so`) → Blöcke → Übungen mit `sets`, `reps`, `durationSec`,
   `restSec`, `shots` (Schüsse pro Serie), `pressureLevel`, `intensity`, `note`
 - `mental`, `pressureLadder`, `progressionRule`, `groinRule`, `warmup`, `tests`: Regeln und Texte
+- `mental.visualizationTest`: Szenen, Fragen, Tipps, Skala und Bewertungsstufen des Visualisierungs-Tests
 
 Nach einer Änderung `npm test` ausführen. Ein Test prüft, ob der Plan gültig ist (z. B. doppelte
 Übungs-IDs, fehlende Tage, unbekannte Druckstufen). Alternativ geht es ohne Code: In der App unter
@@ -85,6 +90,9 @@ Wo der Plan keine genauen Mengen nennt, steht in der App ein Hinweis an der Einh
 - Für die Steigerungsregel zählen die Trainingstage (Mo, Di, Do, Sa) als „alle Einheiten“.
   RPE: jede Einheit muss im Zielbereich liegen (`progressionRule.rpeCheck`, alternativ `"average"`).
 - Pausen, die der Plan nicht nennt (z. B. Plank), sind leer gelassen.
+- Der Visualisierungs-Test ist eine Ergänzung (nicht im ursprünglichen Plan): eine Selbsteinschätzung,
+  angelehnt an übliche Bereiche der Vorstellungsfähigkeit (Sehen, Bewegungsgefühl, Hören, Kontrolle).
+  Er ist kein wissenschaftlich geprüfter Fragebogen. Am wichtigsten ist der eigene Verlauf.
 
 ## Logik und Tests
 
@@ -97,6 +105,7 @@ Die Logik steckt in reinen Funktionen unter `src/logic/`:
 | `progression.ts` | Steigerungsregel und Druck-Leiter |
 | `groin.ts` | Warnzeichen-Regel Leiste (48-h-Sperre, Arzt nach 3 Tagen) |
 | `testresults.ts` | Start-/End-Test, Wiederholsprints (Durchschnitt, Abfall) |
+| `visualization.ts` | Visualisierungs-Test: Punkte, Stufe, Fokus-Bereiche, Vergleich, Wochenverlauf |
 
 Tests liegen in `tests/` (Vitest). `tests/app.test.tsx` klickt außerdem eine komplette Einheit durch.
 

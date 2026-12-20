@@ -64,6 +64,7 @@ export function parseBackup(text: string): ParseResult {
       },
       logs: v.logs,
       tests: typeof v.tests === 'object' && v.tests !== null ? v.tests : {},
+      ...(Array.isArray(v.visualizationResults) ? { visualizationResults: v.visualizationResults } : {}),
       ...(v.customPlan ? { customPlan: v.customPlan as Plan } : {}),
     },
   };
