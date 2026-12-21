@@ -27,15 +27,7 @@ export function TimerBar() {
     <div className={`timerbar timerbar--${seg.kind}`} role="timer" aria-live="off">
       <div className="timerbar__progress" style={{ transform: `scaleX(${Math.min(1, Math.max(0, progress))})` }} />
       <div className="timerbar__main">
-        <div className="timerbar__label">
-          {seg.label}
-          {timer.segments.length > 1 && (
-            <span className="timerbar__count">
-              {' '}
-              · {timer.index + 1}/{timer.segments.length}
-            </span>
-          )}
-        </div>
+        <div className="timerbar__label">{seg.label}</div>
         <div className="timerbar__title">{timer.title}</div>
       </div>
       <div className="timerbar__clock" aria-label={`Noch ${Math.ceil(remaining)} Sekunden`}>

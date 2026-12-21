@@ -1,14 +1,22 @@
 import { useEffect, useRef, useState } from 'react';
-import { Button, Card, PageHeader } from '../components/ui';
+import { Button, Card, PageHeader, Segmented } from '../components/ui';
 import { evaluateVisualization, sortResults } from '../logic/visualization';
 import type { Plan } from '../plan/types';
 import { useStore } from '../store/AppStore';
-import { beep, formatClock, keepScreenOn, unlockAudio, useTimer, vibrate } from '../store/timer';
+import { acquireSound, playNow, releaseSound, vibrate } from '../store/sound';
+import { formatClock, useSoundHold, useTimer } from '../store/timer';
 
 const PRESETS = [30, 45, 60, 90, 120, 180];
 
+/** Für den Test-Ton kurz Ton reservieren (aktiviert den Lautlos-Modus-Trick). */
+function soundTest(on: boolean) {
+  if (on) acquireSound();
+  else releaseSound();
+}
+
 export function TimerScreen({ tool }: { tool?: 'atmung' | 'visualisierung' }) {
-  const { plan } = useStore();
+  const { plan, data, updateSettings } = useStore();
+  const soundMode = data.settings.soundMode ?? 'always';
   const timer = useTimer();
   const [custom, setCustom] = useState('');
 
@@ -60,6 +68,51 @@ export function TimerScreen({ tool }: { tool?: 'atmung' | 'visualisierung' }) {
         <p className="muted small">Der Timer läuft unten weiter, auch wenn du die Seite wechselst. Am Ende gibt es einen Ton und (auf Android) Vibration.</p>
       </Card>
 
+      <Card title="🔊 Ton">
+        <ul className="list small sound-legend">
+          <li>
+            <strong>piep · piep · piep</strong> (kurz) – noch 3, 2, 1 Sekunden
+          </li>
+          <li>
+            <strong>piep-piep</strong> – Satz fertig, Pause
+          </li>
+          <li>
+            <strong>piep-piep-PIEP</strong> (steigend) – Pause vorbei, los!
+          </li>
+          <li>
+            <strong>piep – piiiep</strong> – alles fertig
+          </li>
+        </ul>
+        <Segmented
+          label="Ton-Modus"
+          value={soundMode}
+          onChange={(v) => updateSettings({ soundMode: v })}
+          options={[
+            { value: 'always', label: 'Immer hörbar' },
+            { value: 'mix', label: 'Mit Musik' },
+          ]}
+        />
+        <p className="muted small">
+          {soundMode === 'always'
+            ? 'Piept auch, wenn das iPhone auf lautlos steht – ideal mit AirPods. Musik aus anderen Apps wird dabei pausiert.'
+            : 'Piept über deine Musik. Dafür darf das iPhone nicht auf lautlos stehen.'}
+        </p>
+        <div className="row">
+          <Button
+            onClick={() => {
+              soundTest(true);
+              playNow('test');
+              window.setTimeout(() => soundTest(false), 1500);
+            }}
+          >
+            🔊 Ton testen
+          </Button>
+        </div>
+        <p className="muted small">
+          Wichtig: Lass das Display an, solange ein Timer läuft (die App versucht, es anzulassen). Wenn das iPhone sperrt, kann die App nicht mehr piepen.
+        </p>
+      </Card>
+
       <Card title="🌬 Atemübung">
         <p>
           {plan.mental.breathing.cycles} Zyklen: {plan.mental.breathing.inhaleSec} s ein, {plan.mental.breathing.exhaleSec} s aus.{' '}
@@ -106,6 +159,7 @@ export function Breathing({ plan }: { plan: Plan }) {
   const [startedAt, setStartedAt] = useState<number | null>(null);
   const now = useTicker(startedAt !== null);
   const lastPhase = useRef<string>('');
+  const hold = useSoundHold();
   const cycleLen = inhaleSec + exhaleSec;
 
   const elapsed = startedAt ? (now - startedAt) / 1000 : 0;
@@ -120,17 +174,15 @@ export function Breathing({ plan }: { plan: Plan }) {
     lastPhase.current = phaseKey;
     if (phaseKey === 'idle') {
       if (finished) {
-        beep(990, 0.3);
+        playNow('done');
         vibrate([150, 80, 150]);
-        void keepScreenOn(false);
+        hold(false);
       }
       return;
     }
-    beep(inhale ? 520 : 390, 0.12);
+    playNow(inhale ? 'breathIn' : 'breathOut');
     vibrate(inhale ? 60 : 30);
-  }, [phaseKey, inhale, finished]);
-
-  useEffect(() => () => void keepScreenOn(false), []);
+  }, [phaseKey, inhale, finished, hold]);
 
   let scale = 0.55;
   let countdown = 0;
@@ -145,8 +197,7 @@ export function Breathing({ plan }: { plan: Plan }) {
   }
 
   function start() {
-    unlockAudio();
-    void keepScreenOn(true);
+    hold(true);
     lastPhase.current = '';
     setStartedAt(Date.now());
   }
@@ -177,7 +228,7 @@ export function Breathing({ plan }: { plan: Plan }) {
             {finished ? 'Nochmal' : 'Start'}
           </Button>
         ) : (
-          <Button onClick={() => setStartedAt(null)}>Stopp</Button>
+          <Button onClick={() => { setStartedAt(null); hold(false); }}>Stopp</Button>
         )}
       </div>
     </Card>
@@ -195,6 +246,7 @@ export function Visualization({ plan }: { plan: Plan }) {
   const [startedAt, setStartedAt] = useState<number | null>(null);
   const now = useTicker(startedAt !== null, 250);
   const lastStep = useRef(-1);
+  const hold = useSoundHold();
 
   const elapsed = startedAt ? (now - startedAt) / 1000 : 0;
   const finished = startedAt !== null && elapsed >= total;
@@ -205,27 +257,23 @@ export function Visualization({ plan }: { plan: Plan }) {
     if (finished) {
       if (lastStep.current !== steps.length) {
         lastStep.current = steps.length;
-        beep(990, 0.3);
-        beep(990, 0.3, 0.35);
+        playNow('done');
         vibrate([200, 100, 200]);
-        void keepScreenOn(false);
+        hold(false);
       }
       return;
     }
     if (stepIdx !== lastStep.current) {
       if (lastStep.current !== -1) {
-        beep(660, 0.2);
+        playNow('pause');
         vibrate(120);
       }
       lastStep.current = stepIdx;
     }
-  }, [stepIdx, finished, startedAt, steps.length]);
-
-  useEffect(() => () => void keepScreenOn(false), []);
+  }, [stepIdx, finished, startedAt, steps.length, hold]);
 
   function start() {
-    unlockAudio();
-    void keepScreenOn(true);
+    hold(true);
     lastStep.current = -1;
     setStartedAt(Date.now());
   }
@@ -265,7 +313,7 @@ export function Visualization({ plan }: { plan: Plan }) {
             {finished ? 'Nochmal' : 'Start'}
           </Button>
         ) : (
-          <Button onClick={() => setStartedAt(null)}>Stopp</Button>
+          <Button onClick={() => { setStartedAt(null); hold(false); }}>Stopp</Button>
         )}
         {finished && vt && (
           <a className="btn btn--secondary" href="#/visualisierungstest">

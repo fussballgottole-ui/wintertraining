@@ -1,6 +1,6 @@
-import { render, screen, within } from '@testing-library/react';
+import { act, render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { describe, expect, it } from 'vitest';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 import { App } from '../src/App';
 import { AppStoreProvider } from '../src/store/AppStore';
 import { STORAGE_KEY, emptyData } from '../src/store/storage';
@@ -118,5 +118,42 @@ describe('App: eine Einheit komplett protokollieren', () => {
     window.location.hash = '#/fortschritt';
     expect(await screen.findByText('🧠 Visualisierung')).toBeTruthy();
     expect(screen.getByText('18/30')).toBeTruthy();
+  });
+
+  describe('Zeitübung mit Timer', () => {
+    afterEach(() => {
+      vi.useRealTimers();
+    });
+
+    it('läuft nach Start alle Sätze mit Pausen von selbst durch und hakt sie ab', async () => {
+      renderApp('#/tag/2026-12-21');
+      await screen.findByText('Wandpässe rechts/links');
+      // Erst nach dem Laden auf die simulierte Uhr umschalten
+      vi.useFakeTimers({ toFake: ['setInterval', 'clearInterval', 'setTimeout', 'clearTimeout', 'Date'] });
+      vi.setSystemTime(new Date('2026-12-21T10:00:00'));
+
+      // Wandpässe: 4 × 45 s, Pause 30 s
+      // Direkter Klick (user-event verträgt sich nicht mit der simulierten Uhr)
+      act(() => {
+        screen.getByRole('button', { name: /Start · 4 × 45 s/ }).click();
+      });
+      const label = () => document.querySelector('.timerbar__label')?.textContent;
+      const doneSets = () => JSON.parse(localStorage.getItem(STORAGE_KEY)!).logs['2026-12-21']?.doneSets.wandpass ?? 0;
+      const advance = async (sec: number) => {
+        await act(async () => {
+          vi.advanceTimersByTime(sec * 1000);
+        });
+      };
+
+      expect(label()).toBe('Satz 1/4 · 45 s');
+      await advance(45.3);
+      expect(doneSets()).toBe(1);
+      expect(label()).toBe('Pause → Satz 2/4');
+      await advance(30);
+      expect(label()).toBe('Satz 2/4 · 45 s'); // geht ohne Tippen weiter
+      await advance(45 + 30 + 45 + 30 + 45);
+      expect(doneSets()).toBe(4);
+      expect(document.querySelector('.timerbar')?.textContent).toContain('Fertig');
+    });
   });
 });

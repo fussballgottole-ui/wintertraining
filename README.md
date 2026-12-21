@@ -42,7 +42,10 @@ z. B. beim Handywechsel.
 ## Bedienung in Kürze
 
 - **Heute:** Einheit des Tages mit allen Übungen, Sätzen, Wiederholungen und Pausen. Satz antippen,
-  dann startet die Pause automatisch. Bei Zeitübungen startet „▶ Satz“ erst die Belastung, dann die Pause.
+  dann startet die Pause automatisch und piept am Ende („Los!“). Bei Zeitübungen (z. B. 4 × 45 s)
+  läuft nach „▶ Start“ alles von selbst: Satz → Piep → Pause → Piep → nächster Satz, und die Sätze
+  werden abgehakt. Steht im Plan keine Pause (z. B. Plank), startet nur der nächste Satz.
+  Bei „pro Seite“ gibt es 5 s zum Seitenwechsel.
 - **Schüsse erfassen:** pro Schuss Routine, Zielzone und Tor jeweils mit Ja oder Nein beantworten.
   Nach der dritten Antwort wird der Schuss gespeichert. Nach einem Fehlschuss erscheint 5 s lang der Reset.
   Bei Druckstufe 3–4 sagt die App nach jeder Serie, ob die Challenge geschafft ist.
@@ -52,6 +55,11 @@ z. B. beim Handywechsel.
   und Druck-Leiter (Stufe halten bei Routine-Quote unter 70 %).
 - **Fortschritt:** Quoten-Verlauf über die Wochen und Tests von Woche 1 und Woche 6 nebeneinander.
 - **Timer:** Pausen-Timer, Atemübung (4 s ein, 6 s aus) und 5-Minuten-Visualisierung.
+- **Ton:** kurzer Countdown (3-2-1), „piep-piep“ = Pause, steigendes „piep-piep-PIEP“ = los,
+  langer Ton = fertig. Im Modus „Immer hörbar“ (Standard) piept es auch im Lautlos-Modus, z. B. über
+  AirPods. Musik aus anderen Apps pausiert dann. „Mit Musik“ mischt die Töne in die Musik, dann darf
+  das iPhone nicht lautlos sein. Unter **Timer → 🔊 Ton** lässt sich das umstellen und testen.
+  Das Display muss an bleiben: Ist das iPhone gesperrt, kann eine Web-App nicht piepen.
 - **Visualisierungs-Test:** 6 Szenen (Sehen, Bewegung fühlen, Hören, Kontrolle, Ruhe, Reset), jede 20 s
   mit geschlossenen Augen vorstellen und mit 1–5 bewerten. Danach gibt es den Gesamtwert, Balken pro Bereich
   und Tipps für die schwächsten Bereiche. Diese Tipps zeigt auch die Visualisierung als „Dein Fokus“ an.
@@ -105,6 +113,7 @@ Die Logik steckt in reinen Funktionen unter `src/logic/`:
 | `progression.ts` | Steigerungsregel und Druck-Leiter |
 | `groin.ts` | Warnzeichen-Regel Leiste (48-h-Sperre, Arzt nach 3 Tagen) |
 | `testresults.ts` | Start-/End-Test, Wiederholsprints (Durchschnitt, Abfall) |
+| `timerEngine.ts` | Timer-Ablauf: Sätze und Pausen nacheinander, Töne und ihre Zeitpunkte |
 | `visualization.ts` | Visualisierungs-Test: Punkte, Stufe, Fokus-Bereiche, Vergleich, Wochenverlauf |
 
 Tests liegen in `tests/` (Vitest). `tests/app.test.tsx` klickt außerdem eine komplette Einheit durch.

@@ -1,7 +1,8 @@
 import { useState } from 'react';
 import { formatDose, formatRest, formatSeconds, setCount, shotTarget } from '../plan/plan';
 import type { Exercise, Plan, TestSlot } from '../plan/types';
-import { useTimer, type Segment } from '../store/timer';
+import { restSegment, timedSetSegments } from '../logic/timerEngine';
+import { useTimer } from '../store/timer';
 import { Pill } from './ui';
 
 interface Props {
@@ -23,32 +24,28 @@ export function ExerciseItem({ plan, exercise: ex, date, doneSets, onSetsChange,
   const target = shotTarget(ex);
   const isShooting = ex.shots !== undefined;
   const complete = isShooting ? target > 0 && shotsLogged >= target : sets > 0 && doneSets >= sets;
-  const restSegment = (label: string): Segment | null =>
-    ex.restSec ? { label: `${ex.restNote ?? 'Pause'} → ${label}`, seconds: ex.restSec, kind: 'rest' } : null;
-
   function tickSet(index: number) {
     // Tippen auf einen erledigten letzten Satz nimmt ihn zurück
     const next = index + 1 === doneSets ? index : index + 1;
     onSetsChange(next);
-    if (next > doneSets && next < sets) {
-      const seg = restSegment(`Satz ${next + 1}/${sets}`);
+    // Pause startet automatisch und piept am Ende ("Los!")
+    if (next > doneSets && next < sets && !ex.durationSec) {
+      const seg = restSegment(ex, next + 1, sets);
       if (seg) timer.start(ex.name, [seg]);
     }
   }
 
-  function startTimedSet() {
-    if (!ex.durationSec) return;
-    const setNo = Math.min(doneSets + 1, sets);
-    const segments: Segment[] = [{ label: `Satz ${setNo}/${sets}`, seconds: ex.durationSec, kind: 'work' }];
-    const seg = setNo < sets ? restSegment(`Satz ${setNo + 1}/${sets}`) : null;
-    if (seg) segments.push(seg);
-    const base = doneSets;
+  /** Alle offenen Sätze am Stück: Satz → Piep → Pause → Piep → nächster Satz … */
+  function startTimedSets() {
+    const segments = timedSetSegments(ex, doneSets);
     timer.start(ex.name, segments, {
       onSegmentEnd: (s) => {
-        if (s.kind === 'work') onSetsChange(Math.min(sets, base + 1));
+        if (s.kind === 'work' && s.setNumber) onSetsChange(s.setNumber);
       },
     });
   }
+
+  const timerRunsHere = Boolean(timer.timer && !timer.timer.done && timer.timer.title === ex.name);
 
   const meta = [formatDose(ex), rest, ex.intensity].filter(Boolean) as string[];
 
@@ -116,16 +113,20 @@ export function ExerciseItem({ plan, exercise: ex, date, doneSets, onSetsChange,
             ))}
           </div>
         )}
-        {Boolean(ex.durationSec) && sets > 0 && !locked && doneSets < sets && (
-          <button type="button" className="btn btn--small btn--secondary" onClick={startTimedSet}>
-            ▶ Satz {doneSets + 1} ({formatSeconds(ex.durationSec ?? 0)})
+        {Boolean(ex.durationSec) && !ex.tool && sets > 0 && !locked && doneSets < sets && !timerRunsHere && (
+          <button type="button" className="btn btn--small btn--primary" onClick={startTimedSets}>
+            {ex.restSec && sets - doneSets > 1
+              ? `▶ ${doneSets === 0 ? 'Start' : `Weiter ab Satz ${doneSets + 1}`} · ${sets - doneSets} × ${formatSeconds(ex.durationSec ?? 0)}`
+              : `▶ Satz ${doneSets + 1} · ${formatSeconds(ex.durationSec ?? 0)}${ex.perSide ? ` ${ex.perSide}` : ''}`}
           </button>
         )}
+        {timerRunsHere && <span className="exercise__running">⏱ läuft …</span>}
         {Boolean(ex.restSec) && sets > 0 && !locked && !ex.durationSec && (
           <button
             type="button"
             className="btn btn--small btn--ghost"
             onClick={() => timer.start(ex.name, [{ label: 'Pause', seconds: ex.restSec!, kind: 'rest' }])}
+            aria-label={`Pause ${ex.name} starten`}
           >
             ⏱ Pause
           </button>

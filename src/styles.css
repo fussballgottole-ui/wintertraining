@@ -1182,9 +1182,11 @@ textarea.input {
 .timerbar__label {
   font-weight: 700;
   font-size: 0.88rem;
-  white-space: nowrap;
+  line-height: 1.25;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
   overflow: hidden;
-  text-overflow: ellipsis;
 }
 .timerbar__title {
   font-size: 0.78rem;
@@ -1480,4 +1482,14 @@ textarea.input {
   align-items: center;
   padding: 6px 0;
   border-bottom: 1px solid var(--border);
+}
+
+/* ---------- Ton / laufende Sätze ---------- */
+.sound-legend {
+  margin-bottom: 12px;
+}
+.exercise__running {
+  font-size: 0.88rem;
+  font-weight: 650;
+  color: var(--accent);
 }

@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import { BottomNav } from './components/BottomNav';
 import { TimerBar } from './components/TimerBar';
 import { useRoute } from './router';
@@ -11,9 +12,13 @@ import { TestsScreen } from './screens/TestsScreen';
 import { TimerScreen } from './screens/TimerScreen';
 import { VisualizationTestScreen } from './screens/VisualizationTestScreen';
 import { WeekScreen } from './screens/WeekScreen';
+import { useStore } from './store/AppStore';
+import { setSoundMode } from './store/sound';
 
 export function App() {
   const route = useRoute();
+  const soundMode = useStore().data.settings.soundMode ?? 'always';
+  useEffect(() => setSoundMode(soundMode), [soundMode]);
   let screen;
   switch (route.name) {
     case 'today':

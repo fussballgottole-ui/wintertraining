@@ -61,6 +61,7 @@ export function parseBackup(text: string): ParseResult {
         startDate: s.startDate,
         breakWeeks: s.breakWeeks,
         repeatWeeks: Array.isArray(s.repeatWeeks) ? s.repeatWeeks.filter((n) => typeof n === 'number') : [],
+        ...(s.soundMode === 'always' || s.soundMode === 'mix' ? { soundMode: s.soundMode } : {}),
       },
       logs: v.logs,
       tests: typeof v.tests === 'object' && v.tests !== null ? v.tests : {},

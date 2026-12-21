@@ -11,7 +11,8 @@ import { formatDose, shotTarget } from '../plan/plan';
 import type { Exercise, TestSlot } from '../plan/types';
 import { getNow, navigate, useToday } from '../router';
 import { useStore } from '../store/AppStore';
-import { useTimer, vibrate } from '../store/timer';
+import { vibrate } from '../store/sound';
+import { useTimer } from '../store/timer';
 
 type Answer = { routine?: boolean; zone?: boolean; goal?: boolean };
 const FREE = '__frei__';

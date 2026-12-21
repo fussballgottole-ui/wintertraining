@@ -12,6 +12,11 @@ export interface Settings {
    * folgenden Woche wiederholt wird.
    */
   repeatWeeks: number[];
+  /**
+   * always = Pieptöne immer hörbar, auch im Lautlos-Modus (Musik anderer Apps pausiert);
+   * mix = Töne über die Musik, iPhone darf nicht lautlos sein. Fehlt = always.
+   */
+  soundMode?: 'always' | 'mix';
 }
 
 export interface Shot {

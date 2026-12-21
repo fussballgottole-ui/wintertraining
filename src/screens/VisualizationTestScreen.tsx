@@ -6,7 +6,8 @@ import { evaluateVisualization, newResultId, sortResults, type VisualizationEval
 import type { VisualizationTest } from '../plan/types';
 import { getToday } from '../router';
 import { useStore } from '../store/AppStore';
-import { beep, keepScreenOn, unlockAudio, vibrate } from '../store/timer';
+import { playNow, vibrate } from '../store/sound';
+import { useSoundHold } from '../store/timer';
 
 type Step = 'intro' | number | 'perspective' | 'result';
 
@@ -31,7 +32,6 @@ export function VisualizationTestScreen() {
   const previous = history.filter((r) => r.id !== saved?.id);
 
   function start() {
-    unlockAudio();
     setScores({});
     setPerspective(undefined);
     setSaved(null);
@@ -304,6 +304,7 @@ function ImagineTimer({ seconds }: { seconds: number }) {
   const [startedAt, setStartedAt] = useState<number | null>(null);
   const [now, setNow] = useState(Date.now());
   const done = useRef(false);
+  const hold = useSoundHold();
   const left = startedAt === null ? seconds : Math.max(0, seconds - (now - startedAt) / 1000);
 
   useEffect(() => {
@@ -315,21 +316,18 @@ function ImagineTimer({ seconds }: { seconds: number }) {
   useEffect(() => {
     if (startedAt !== null && left <= 0 && !done.current) {
       done.current = true;
-      beep(880, 0.25);
+      playNow('done');
       vibrate([150, 80, 150]);
-      void keepScreenOn(false);
+      hold(false);
       setStartedAt(null);
     }
-  }, [left, startedAt]);
-
-  useEffect(() => () => void keepScreenOn(false), []);
+  }, [left, startedAt, hold]);
 
   if (startedAt === null) {
     return (
       <Button
         onClick={() => {
-          unlockAudio();
-          void keepScreenOn(true);
+          hold(true);
           done.current = false;
           const t = Date.now();
           setNow(t);
@@ -344,7 +342,14 @@ function ImagineTimer({ seconds }: { seconds: number }) {
     <div className="vt-imagine" role="timer" aria-label={`Noch ${Math.ceil(left)} Sekunden`}>
       <span className="vt-imagine__count">{Math.ceil(left)}</span>
       <span className="muted small">Augen zu – stell dir die Szene vor. Am Ende kommt ein Ton.</span>
-      <button type="button" className="linkish" onClick={() => setStartedAt(null)}>
+      <button
+        type="button"
+        className="linkish"
+        onClick={() => {
+          setStartedAt(null);
+          hold(false);
+        }}
+      >
         abbrechen
       </button>
     </div>
