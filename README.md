@@ -103,8 +103,9 @@ Wo der Plan keine genauen Mengen nennt, steht in der App ein Hinweis an der Einh
   RPE: jede Einheit muss im Zielbereich liegen (`progressionRule.rpeCheck`, alternativ `"average"`).
 - Pausen, die der Plan nicht nennt, sind leer gelassen.
 - Dienstag (Fitnessstudio): auf Wunsch andere Übungen als im ursprünglichen Plan, aber mit gleicher
-  Struktur und Steigerung (Beinpresse, Trap-Bar-Kreuzheben, Bulgarische Split-Kniebeuge, Nordic Curl,
-  Schrägbankdrücken, Latzug, Pallof-Press, Dead Bug; Sprünge nur in Woche 3–5). Der Copenhagen-Plank
+  Struktur und Steigerung (Beinpresse, Trap-Bar-Kreuzheben, Bulgarische Split-Kniebeuge, Ball Curl,
+  Schrägbankdrücken, Latzug, Pallof-Press, Stir the Pot auf dem Gymnastikball; Sprünge nur in Woche 3–5).
+  Ball Curl und Stir the Pot kamen auf Wunsch aus einem Video dazu (statt Nordic Curl und Dead Bug). Der Copenhagen-Plank
   bleibt. Die alten Übungen stehen in der Git-Historie.
 - Der Visualisierungs-Test ist eine Ergänzung (nicht im ursprünglichen Plan): eine Selbsteinschätzung,
   angelehnt an übliche Bereiche der Vorstellungsfähigkeit (Sehen, Bewegungsgefühl, Hören, Kontrolle).

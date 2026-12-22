@@ -304,12 +304,12 @@
                   "note": "Hinterer Fuß auf der Bank, vorderes Knie stabil über dem Fuß. Anfangs ohne Gewicht."
                 },
                 {
-                  "id": "nordic",
-                  "name": "Nordic Hamstring Curl",
-                  "sets": 2,
-                  "reps": 5,
-                  "restSec": 90,
-                  "note": "Beim ersten Mal nur 2 × 3 – Muskelkater in den ersten Tagen ist normal. Knie auf einer Matte, Füße fixiert (Partner oder Polster). Langsam nach vorn ablassen, mit den Händen abfangen. Ohne Partner: Beinbeuger-Maschine 3 × 10."
+                  "id": "ballcurl",
+                  "name": "Ball Curl (Beinbeuger mit Gymnastikball)",
+                  "sets": 3,
+                  "reps": 10,
+                  "restSec": 60,
+                  "note": "Rückenlage, Fersen auf dem Ball, Hüfte hochdrücken und oben lassen. Ball zum Po rollen, langsam zurück."
                 },
                 {
                   "id": "schraegbank",
@@ -342,12 +342,12 @@
                   "note": "Seitlich zum Kabel stehen, Griff vor der Brust nach vorn drücken, ohne dass der Oberkörper mitdreht. Alternative: mit Widerstandsband."
                 },
                 {
-                  "id": "deadbug",
-                  "name": "Dead Bug",
+                  "id": "stirpot",
+                  "name": "Core-Stabilität: Stir the Pot auf dem Gymnastikball",
                   "sets": 3,
-                  "reps": 8,
-                  "perSide": "pro Seite",
-                  "note": "Rücken bleibt am Boden, Arm und Gegenbein langsam strecken."
+                  "durationSec": 20,
+                  "restSec": 30,
+                  "note": "Unterarme auf dem Ball, Körper gerade wie beim Plank. Mit den Unterarmen kleine Kreise rühren, nach der Hälfte die Richtung wechseln. Ohne Ball: Plank mit Schulter-Tippen."
                 },
                 {
                   "id": "copenhagen",
@@ -958,12 +958,12 @@
                   "note": "Hinterer Fuß auf der Bank, vorderes Knie stabil über dem Fuß. Anfangs ohne Gewicht."
                 },
                 {
-                  "id": "nordic",
-                  "name": "Nordic Hamstring Curl",
-                  "sets": 2,
-                  "reps": 5,
-                  "restSec": 90,
-                  "note": "Beim ersten Mal nur 2 × 3 – Muskelkater in den ersten Tagen ist normal. Knie auf einer Matte, Füße fixiert (Partner oder Polster). Langsam nach vorn ablassen, mit den Händen abfangen. Ohne Partner: Beinbeuger-Maschine 3 × 10."
+                  "id": "ballcurl",
+                  "name": "Ball Curl (Beinbeuger mit Gymnastikball)",
+                  "sets": 3,
+                  "reps": 10,
+                  "restSec": 60,
+                  "note": "Rückenlage, Fersen auf dem Ball, Hüfte hochdrücken und oben lassen. Ball zum Po rollen, langsam zurück."
                 },
                 {
                   "id": "schraegbank",
@@ -996,12 +996,12 @@
                   "note": "Seitlich zum Kabel stehen, Griff vor der Brust nach vorn drücken, ohne dass der Oberkörper mitdreht. Alternative: mit Widerstandsband."
                 },
                 {
-                  "id": "deadbug",
-                  "name": "Dead Bug",
+                  "id": "stirpot",
+                  "name": "Core-Stabilität: Stir the Pot auf dem Gymnastikball",
                   "sets": 3,
-                  "reps": 8,
-                  "perSide": "pro Seite",
-                  "note": "Rücken bleibt am Boden, Arm und Gegenbein langsam strecken."
+                  "durationSec": 20,
+                  "restSec": 30,
+                  "note": "Unterarme auf dem Ball, Körper gerade wie beim Plank. Mit den Unterarmen kleine Kreise rühren, nach der Hälfte die Richtung wechseln. Ohne Ball: Plank mit Schulter-Tippen."
                 },
                 {
                   "id": "copenhagen",
@@ -1513,12 +1513,12 @@
                   "note": "Hinterer Fuß auf der Bank, vorderes Knie stabil über dem Fuß. Anfangs ohne Gewicht."
                 },
                 {
-                  "id": "nordic",
-                  "name": "Nordic Hamstring Curl",
+                  "id": "ballcurl",
+                  "name": "Ball Curl (Beinbeuger mit Gymnastikball)",
                   "sets": 3,
-                  "reps": 6,
-                  "restSec": 90,
-                  "note": "Knie auf einer Matte, Füße fixiert (Partner oder Polster). Langsam nach vorn ablassen, mit den Händen abfangen. Ohne Partner: Beinbeuger-Maschine 3 × 10."
+                  "reps": 12,
+                  "restSec": 60,
+                  "note": "Rückenlage, Fersen auf dem Ball, Hüfte hochdrücken und oben lassen. Ball zum Po rollen, langsam zurück. Wenn es leicht geht: einbeinig, dann halbe Wiederholungen pro Bein."
                 },
                 {
                   "id": "schraegbank",
@@ -1559,12 +1559,12 @@
                   "note": "Seitlich zum Kabel stehen, Griff vor der Brust nach vorn drücken, ohne dass der Oberkörper mitdreht. Alternative: mit Widerstandsband."
                 },
                 {
-                  "id": "deadbug",
-                  "name": "Dead Bug",
+                  "id": "stirpot",
+                  "name": "Core-Stabilität: Stir the Pot auf dem Gymnastikball",
                   "sets": 3,
-                  "reps": 8,
-                  "perSide": "pro Seite",
-                  "note": "Rücken bleibt am Boden, Arm und Gegenbein langsam strecken."
+                  "durationSec": 30,
+                  "restSec": 30,
+                  "note": "Unterarme auf dem Ball, Körper gerade wie beim Plank. Mit den Unterarmen kleine Kreise rühren, nach der Hälfte die Richtung wechseln. Ohne Ball: Plank mit Schulter-Tippen."
                 },
                 {
                   "id": "copenhagen",
@@ -2100,12 +2100,12 @@
                   "note": "Hinterer Fuß auf der Bank, vorderes Knie stabil über dem Fuß. Anfangs ohne Gewicht."
                 },
                 {
-                  "id": "nordic",
-                  "name": "Nordic Hamstring Curl",
+                  "id": "ballcurl",
+                  "name": "Ball Curl (Beinbeuger mit Gymnastikball)",
                   "sets": 3,
-                  "reps": 6,
-                  "restSec": 90,
-                  "note": "Knie auf einer Matte, Füße fixiert (Partner oder Polster). Langsam nach vorn ablassen, mit den Händen abfangen. Ohne Partner: Beinbeuger-Maschine 3 × 10."
+                  "reps": 12,
+                  "restSec": 60,
+                  "note": "Rückenlage, Fersen auf dem Ball, Hüfte hochdrücken und oben lassen. Ball zum Po rollen, langsam zurück. Wenn es leicht geht: einbeinig, dann halbe Wiederholungen pro Bein."
                 },
                 {
                   "id": "schraegbank",
@@ -2146,12 +2146,12 @@
                   "note": "Seitlich zum Kabel stehen, Griff vor der Brust nach vorn drücken, ohne dass der Oberkörper mitdreht. Alternative: mit Widerstandsband."
                 },
                 {
-                  "id": "deadbug",
-                  "name": "Dead Bug",
+                  "id": "stirpot",
+                  "name": "Core-Stabilität: Stir the Pot auf dem Gymnastikball",
                   "sets": 3,
-                  "reps": 8,
-                  "perSide": "pro Seite",
-                  "note": "Rücken bleibt am Boden, Arm und Gegenbein langsam strecken."
+                  "durationSec": 30,
+                  "restSec": 30,
+                  "note": "Unterarme auf dem Ball, Körper gerade wie beim Plank. Mit den Unterarmen kleine Kreise rühren, nach der Hälfte die Richtung wechseln. Ohne Ball: Plank mit Schulter-Tippen."
                 },
                 {
                   "id": "copenhagen",
@@ -2652,12 +2652,12 @@
                   "note": "Hinterer Fuß auf der Bank, vorderes Knie stabil über dem Fuß. Anfangs ohne Gewicht."
                 },
                 {
-                  "id": "nordic",
-                  "name": "Nordic Hamstring Curl",
+                  "id": "ballcurl",
+                  "name": "Ball Curl (Beinbeuger mit Gymnastikball)",
                   "sets": 2,
-                  "reps": 6,
-                  "restSec": 90,
-                  "note": "Knie auf einer Matte, Füße fixiert (Partner oder Polster). Langsam nach vorn ablassen, mit den Händen abfangen. Ohne Partner: Beinbeuger-Maschine 3 × 10."
+                  "reps": 12,
+                  "restSec": 60,
+                  "note": "Rückenlage, Fersen auf dem Ball, Hüfte hochdrücken und oben lassen. Ball zum Po rollen, langsam zurück. Wenn es leicht geht: einbeinig, dann halbe Wiederholungen pro Bein."
                 },
                 {
                   "id": "schraegbank",
@@ -2707,12 +2707,12 @@
                   "note": "Seitlich zum Kabel stehen, Griff vor der Brust nach vorn drücken, ohne dass der Oberkörper mitdreht. Alternative: mit Widerstandsband."
                 },
                 {
-                  "id": "deadbug",
-                  "name": "Dead Bug",
+                  "id": "stirpot",
+                  "name": "Core-Stabilität: Stir the Pot auf dem Gymnastikball",
                   "sets": 3,
-                  "reps": 8,
-                  "perSide": "pro Seite",
-                  "note": "Rücken bleibt am Boden, Arm und Gegenbein langsam strecken."
+                  "durationSec": 30,
+                  "restSec": 30,
+                  "note": "Unterarme auf dem Ball, Körper gerade wie beim Plank. Mit den Unterarmen kleine Kreise rühren, nach der Hälfte die Richtung wechseln. Ohne Ball: Plank mit Schulter-Tippen."
                 },
                 {
                   "id": "copenhagen",
@@ -3221,12 +3221,12 @@
                   "note": "Hinterer Fuß auf der Bank, vorderes Knie stabil über dem Fuß. Anfangs ohne Gewicht."
                 },
                 {
-                  "id": "nordic",
-                  "name": "Nordic Hamstring Curl",
+                  "id": "ballcurl",
+                  "name": "Ball Curl (Beinbeuger mit Gymnastikball)",
                   "sets": 2,
-                  "reps": 5,
-                  "restSec": 90,
-                  "note": "Knie auf einer Matte, Füße fixiert (Partner oder Polster). Langsam nach vorn ablassen, mit den Händen abfangen. Ohne Partner: Beinbeuger-Maschine 3 × 10."
+                  "reps": 10,
+                  "restSec": 60,
+                  "note": "Rückenlage, Fersen auf dem Ball, Hüfte hochdrücken und oben lassen. Ball zum Po rollen, langsam zurück."
                 },
                 {
                   "id": "schraegbank",
@@ -3259,12 +3259,12 @@
                   "note": "Seitlich zum Kabel stehen, Griff vor der Brust nach vorn drücken, ohne dass der Oberkörper mitdreht. Alternative: mit Widerstandsband."
                 },
                 {
-                  "id": "deadbug",
-                  "name": "Dead Bug",
+                  "id": "stirpot",
+                  "name": "Core-Stabilität: Stir the Pot auf dem Gymnastikball",
                   "sets": 2,
-                  "reps": 8,
-                  "perSide": "pro Seite",
-                  "note": "Rücken bleibt am Boden, Arm und Gegenbein langsam strecken."
+                  "durationSec": 30,
+                  "restSec": 30,
+                  "note": "Unterarme auf dem Ball, Körper gerade wie beim Plank. Mit den Unterarmen kleine Kreise rühren, nach der Hälfte die Richtung wechseln. Ohne Ball: Plank mit Schulter-Tippen."
                 },
                 {
                   "id": "copenhagen",
