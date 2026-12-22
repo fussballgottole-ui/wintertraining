@@ -120,6 +120,35 @@ describe('App: eine Einheit komplett protokollieren', () => {
     expect(screen.getByText('18/30')).toBeTruthy();
   });
 
+  it('ersetzt den Gym-Tag durch Mannschaftstraining und protokolliert ihn', async () => {
+    const user = userEvent.setup();
+    renderApp('#/tag/2026-12-22');
+    await screen.findByText('Fitnessstudio: Kraft, Rumpf, Leistenprävention');
+    await user.click(screen.getByRole('button', { name: /Einheit ersetzen/ }));
+    await user.click(screen.getByRole('radio', { name: 'Mannschaftstraining' }));
+    await user.type(screen.getByPlaceholderText('z. B. Halle'), 'Halle');
+    await user.click(screen.getByRole('button', { name: 'Ersetzen' }));
+
+    expect(await screen.findByText('🔁 Heute: Mannschaftstraining (Halle)')).toBeTruthy();
+    expect(screen.queryByText('Goblet-Kniebeuge')).toBeNull(); // geplante Übungen eingeklappt
+    await user.click(screen.getByRole('button', { name: 'Geplante Übungen trotzdem anzeigen' }));
+    expect(screen.getByText('Copenhagen-Plank Kurzhebel')).toBeTruthy();
+
+    await user.click(screen.getByRole('link', { name: 'Mannschaftstraining abschließen' }));
+    await screen.findByText('Lernjournal');
+    expect(screen.getByText(/zählt aber nicht für den RPE-Zielbereich/)).toBeTruthy();
+    await user.click(screen.getByRole('radio', { name: 'RPE (Anstrengung) 8' }));
+    expect(screen.queryByText(/außerhalb von 6–7/)).toBeNull();
+    await user.click(screen.getByRole('radio', { name: 'Leiste (0–10) 0' }));
+    await user.click(screen.getByRole('button', { name: 'Speichern' }));
+
+    expect(await screen.findByText('Einheit erledigt ✓')).toBeTruthy();
+    expect(stored().logs['2026-12-22']).toMatchObject({ replacement: { title: 'Mannschaftstraining', note: 'Halle' }, rpe: 8, groin: 0 });
+
+    window.location.hash = '#/woche/1';
+    expect(await screen.findByText(/🔁 Mannschaftstraining/)).toBeTruthy();
+  });
+
   describe('Zeitübung mit Timer', () => {
     afterEach(() => {
       vi.useRealTimers();

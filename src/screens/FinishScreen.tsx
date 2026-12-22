@@ -31,6 +31,7 @@ export function FinishScreen({ date, abort }: { date: string; abort: boolean }) 
 
   const { session, phase } = planDay;
   const training = session.type === 'training';
+  const replaced = log?.replacement;
   const rates = computeRates(log?.shots ?? []);
   const exercises = session.blocks.flatMap((b) => b.exercises).filter((e) => setCount(e) > 0);
   const setsTotal = exercises.reduce((a, e) => a + setCount(e), 0);
@@ -78,8 +79,8 @@ export function FinishScreen({ date, abort }: { date: string; abort: boolean }) 
   return (
     <>
       <PageHeader
-        title={abort ? 'Einheit beenden' : training ? 'Einheit abschließen' : 'Erholungstag abschließen'}
-        sub={`${formatDayShort(date)} · ${session.title}`}
+        title={abort ? 'Einheit beenden' : replaced ? `${replaced.title} abschließen` : training ? 'Einheit abschließen' : 'Erholungstag abschließen'}
+        sub={replaced ? `${formatDayShort(date)} · ${replaced.title} (statt „${session.title}“)` : `${formatDayShort(date)} · ${session.title}`}
         back={{ href: `#/tag/${date}`, label: 'Einheit' }}
       />
 
@@ -87,7 +88,7 @@ export function FinishScreen({ date, abort }: { date: string; abort: boolean }) 
 
       <Card title="Zusammenfassung">
         <div className="stats">
-          {setsTotal > 0 && <Stat label="Sätze" value={`${setsDone}/${setsTotal}`} />}
+          {setsTotal > 0 && !replaced && <Stat label="Sätze" value={`${setsDone}/${setsTotal}`} />}
           <Stat label="Schüsse" value={rates.count} />
           <Stat label="Routine" value={formatPercent(rates.routineRate)} />
           <Stat label="Zielzone" value={formatPercent(rates.zoneRate)} muted={!phase.zoneRateCounts} />
@@ -105,18 +106,22 @@ export function FinishScreen({ date, abort }: { date: string; abort: boolean }) 
           <ScaleInput
             label="RPE (Anstrengung)"
             hint={
-              <>
-                1 = sehr leicht, 10 = maximal. Ziel in {phase.name}: <strong>{phase.rpe.min}–{phase.rpe.max}</strong> (grün markiert).
-              </>
+              replaced ? (
+                <>1 = sehr leicht, 10 = maximal. {replaced.title} wird gespeichert, zählt aber nicht für den RPE-Zielbereich.</>
+              ) : (
+                <>
+                  1 = sehr leicht, 10 = maximal. Ziel in {phase.name}: <strong>{phase.rpe.min}–{phase.rpe.max}</strong> (grün markiert).
+                </>
+              )
             }
             min={1}
             max={10}
             value={rpe}
             onChange={setRpe}
-            highlight={phase.rpe}
+            highlight={replaced ? undefined : phase.rpe}
           />
         )}
-        {training && rpe !== undefined && (rpe < phase.rpe.min || rpe > phase.rpe.max) && (
+        {training && !replaced && rpe !== undefined && (rpe < phase.rpe.min || rpe > phase.rpe.max) && (
           <p className="toast toast--warn">
             RPE {rpe} liegt außerhalb von {phase.rpe.min}–{phase.rpe.max}. Laut Steigerungsregel wird die Woche dann wiederholt.
           </p>

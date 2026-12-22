@@ -81,12 +81,17 @@ export function evaluateWeek(
 
   // 2. RPE im Zielbereich?
   const { min, max } = info.phase.rpe;
-  const doneRequired = required
+  const doneWithRpe = required
     .map((r) => logs[r.date])
     .filter((l): l is SessionLog => isDone(l) && typeof l.rpe === 'number');
+  // Ersatz-Einheiten (z. B. Mannschaftstraining) zählen nicht für den Zielbereich
+  const doneRequired = doneWithRpe.filter((l) => !l.replacement);
+  const replacedCount = doneWithRpe.length - doneRequired.length;
   const rpeValues = doneRequired.map((l) => l.rpe as number);
   let rpe: Check;
-  if (rpeValues.length === 0) {
+  if (rpeValues.length === 0 && replacedCount > 0) {
+    rpe = { ok: true, detail: 'Nur Ersatz-Einheiten – kein RPE aus dem Plan zu prüfen' };
+  } else if (rpeValues.length === 0) {
     rpe = { ok: false, detail: `Noch kein RPE eingetragen (Ziel ${min}–${max})` };
   } else if (rule.rpeCheck === 'average') {
     const avg = rpeValues.reduce((a, b) => a + b, 0) / rpeValues.length;
@@ -106,6 +111,10 @@ export function evaluateWeek(
               .map((l) => `${DAY_NAMES[l.dayKey]} ${l.rpe}`)
               .join(', ')}`,
     };
+  }
+
+  if (replacedCount > 0 && rpeValues.length > 0) {
+    rpe = { ...rpe, detail: `${rpe.detail} (Ersatz-Einheiten wie Mannschaftstraining zählen hier nicht)` };
   }
 
   // 3. Leiste bei 0?

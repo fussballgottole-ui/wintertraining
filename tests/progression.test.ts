@@ -96,6 +96,34 @@ describe('Steigerungsregel', () => {
   });
 });
 
+describe('Einheit ersetzt (z. B. Mannschaftstraining)', () => {
+  it('zählt als erledigt, der RPE aber nicht für den Zielbereich', () => {
+    const logs = fullWeek([6, 9, 7, 6]);
+    logs[1] = { ...logs[1], replacement: { title: 'Mannschaftstraining', note: 'Halle' } };
+    const ev = evaluateWeek(plan, settings6, 0, toRecord(logs), AFTER_W1)!;
+    expect(ev.sessions.ok).toBe(true);
+    expect(ev.rpe.ok).toBe(true);
+    expect(ev.rpe.detail).toContain('Mannschaftstraining zählen hier nicht');
+    expect(ev.verdict).toBe('progress');
+  });
+
+  it('prüft die Leiste auch beim Ersatz', () => {
+    const logs = fullWeek();
+    logs[1] = { ...logs[1], replacement: { title: 'Mannschaftstraining' }, groin: 2 };
+    const ev = evaluateWeek(plan, settings6, 0, toRecord(logs), AFTER_W1)!;
+    expect(ev.groin.ok).toBe(false);
+    expect(ev.verdict).toBe('repeat');
+  });
+
+  it('gilt nur für den einen Tag – die nächste Woche ist wieder normal geplant', () => {
+    const logs = fullWeek();
+    logs[1] = { ...logs[1], replacement: { title: 'Mannschaftstraining' } };
+    const week2 = evaluateWeek(plan, settings6, 1, toRecord(logs), '2027-01-04')!;
+    expect(week2.required.map((r) => r.dayKey)).toEqual(['mo', 'di', 'do', 'sa']);
+    expect(week2.sessions.ok).toBe(false);
+  });
+});
+
 describe('Druck-Leiter', () => {
   it('hält eine Stufe, wenn die Routine-Quote unter 70 % liegt', () => {
     const shots = [

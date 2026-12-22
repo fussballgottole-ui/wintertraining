@@ -1,7 +1,8 @@
+import { useState } from 'react';
 import { ExerciseItem } from '../components/ExerciseItem';
 import { GroinWarning } from '../components/GroinWarning';
 import { RoutineCard } from '../components/RoutineCard';
-import { Card, LinkButton, PageHeader, Pill, Stat } from '../components/ui';
+import { Button, Card, LinkButton, PageHeader, Pill, Stat } from '../components/ui';
 import { addDays, formatDayShort, formatFull, formatLong } from '../logic/dates';
 import { groinStatus } from '../logic/groin';
 import { isDone } from '../logic/progression';
@@ -18,6 +19,7 @@ export function DayScreen({ date }: { date?: string }) {
   const day = date ?? today;
   const isToday = day === today;
   const planDay = getPlanDay(plan, data.settings, day);
+  const [showPlanned, setShowPlanned] = useState(false);
   const log = data.logs[day];
   const groin = groinStatus(plan, data.logs, getNow());
 
@@ -98,6 +100,8 @@ export function DayScreen({ date }: { date?: string }) {
       : (log?.doneSets[e.id] ?? 0) >= setCount(e),
   ).length;
   const hasShooting = session.blocks.some((b) => b.exercises.some((e) => e.shots !== undefined));
+  const replaced = log?.replacement;
+  const showBlocks = !replaced || showPlanned;
 
   return (
     <>
@@ -135,7 +139,7 @@ export function DayScreen({ date }: { date?: string }) {
             ℹ️ {n}
           </p>
         ))}
-        {countable.length > 0 && (
+        {countable.length > 0 && !replaced && (
           <div className="progressline" aria-label={`${completed} von ${countable.length} Übungen erledigt`}>
             <div className="progressline__bar">
               <div className="progressline__fill" style={{ width: `${(completed / countable.length) * 100}%` }} />
@@ -146,6 +150,27 @@ export function DayScreen({ date }: { date?: string }) {
           </div>
         )}
       </Card>
+
+      {training && replaced && (
+        <Card tone="accent" title={`🔁 Heute: ${replaced.title}${replaced.note ? ` (${replaced.note})` : ''}`}>
+          <p className="small">
+            Statt „{session.title}“ – gilt nur für diesen Tag. Zählt für die Steigerungsregel als erledigte Einheit, der RPE aber nicht
+            für den Zielbereich.
+          </p>
+          <div className="row">
+            <Button small variant="ghost" onClick={() => setShowPlanned((v) => !v)} aria-expanded={showPlanned}>
+              {showPlanned ? 'Geplante Übungen ausblenden' : 'Geplante Übungen trotzdem anzeigen'}
+            </Button>
+            {!done && (
+              <Button small variant="ghost" onClick={() => updateLog(day, ({ replacement: _r, ...rest }) => rest)}>
+                Rückgängig
+              </Button>
+            )}
+          </div>
+        </Card>
+      )}
+
+      {training && !replaced && !done && <ReplaceSession onReplace={(r) => updateLog(day, (l) => ({ ...l, replacement: r }))} />}
 
       {done && log && (
         <Card tone="good" title={log.aborted ? 'Einheit beendet (Leiste) ✓' : 'Einheit erledigt ✓'} action={<a href={`#/tag/${day}/abschluss`}>Bearbeiten</a>}>
@@ -158,7 +183,7 @@ export function DayScreen({ date }: { date?: string }) {
         </Card>
       )}
 
-      {session.blocks.map((block, bi) => (
+      {showBlocks && session.blocks.map((block, bi) => (
         <section key={bi} className={`block block--${block.kind ?? 'main'}`}>
           <h3 className="block__title">{block.title}</h3>
           {block.note && <p className="block__note">{block.note}</p>}
@@ -187,13 +212,13 @@ export function DayScreen({ date }: { date?: string }) {
       ))}
 
       <div className="footer-actions">
-        {hasShooting && (
+        {(hasShooting || replaced) && (
           <LinkButton href={`#/tag/${day}/schuesse`} block>
             🎯 Schüsse erfassen ({shots.length})
           </LinkButton>
         )}
         <LinkButton href={`#/tag/${day}/abschluss`} variant="primary" block>
-          {done ? 'Protokoll bearbeiten' : training ? 'Einheit abschließen' : 'Erholungstag abschließen'}
+          {done ? 'Protokoll bearbeiten' : replaced ? `${replaced.title} abschließen` : training ? 'Einheit abschließen' : 'Erholungstag abschließen'}
         </LinkButton>
         {training && !done && (
           <a className="danger-link" href={`#/tag/${day}/abschluss?abbruch`}>
@@ -202,5 +227,53 @@ export function DayScreen({ date }: { date?: string }) {
         )}
       </div>
     </>
+  );
+}
+
+const REPLACEMENTS = ['Mannschaftstraining', 'Spiel'];
+
+/** Einheit für diesen einen Tag durch etwas anderes ersetzen (z. B. Mannschaftstraining). */
+function ReplaceSession({ onReplace }: { onReplace: (r: { title: string; note?: string }) => void }) {
+  const [open, setOpen] = useState(false);
+  const [title, setTitle] = useState(REPLACEMENTS[0]);
+  const [note, setNote] = useState('');
+  if (!open) {
+    return (
+      <button type="button" className="linkish replace-link" onClick={() => setOpen(true)}>
+        Heute etwas anderes gemacht? Einheit ersetzen
+      </button>
+    );
+  }
+  return (
+    <Card title="Einheit ersetzen">
+      <p className="muted small">Nur für diesen Tag. Danach trägst du RPE, Leiste und Lernjournal wie gewohnt ein.</p>
+      <div className="chips" role="radiogroup" aria-label="Was hast du stattdessen gemacht?">
+        {REPLACEMENTS.map((r) => (
+          <button key={r} type="button" role="radio" aria-checked={title === r} className={`chip ${title === r ? 'chip--on' : ''}`} onClick={() => setTitle(r)}>
+            {r}
+          </button>
+        ))}
+      </div>
+      <label className="field">
+        <span className="field__label">Was?</span>
+        <input className="input" value={title} onChange={(e) => setTitle(e.target.value)} />
+      </label>
+      <label className="field">
+        <span className="field__label">Notiz (optional)</span>
+        <input className="input" value={note} onChange={(e) => setNote(e.target.value)} placeholder="z. B. Halle" />
+      </label>
+      <div className="row">
+        <Button
+          variant="primary"
+          disabled={!title.trim()}
+          onClick={() => onReplace({ title: title.trim(), ...(note.trim() ? { note: note.trim() } : {}) })}
+        >
+          Ersetzen
+        </Button>
+        <Button variant="ghost" onClick={() => setOpen(false)}>
+          Abbrechen
+        </Button>
+      </div>
+    </Card>
   );
 }

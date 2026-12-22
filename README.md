@@ -46,6 +46,10 @@ z. B. beim Handywechsel.
   läuft nach „▶ Start“ alles von selbst: Satz → Piep → Pause → Piep → nächster Satz, und die Sätze
   werden abgehakt. Steht im Plan keine Pause (z. B. Plank), startet nur der nächste Satz.
   Bei „pro Seite“ gibt es 5 s zum Seitenwechsel.
+- **Einheit ersetzen:** Wenn du an einem Trainingstag etwas anderes machst (z. B. Mannschaftstraining
+  oder ein Spiel), tippst du auf „Einheit ersetzen“. Das gilt nur für diesen Tag. Die Einheit zählt für die
+  Steigerungsregel als erledigt, ihr RPE aber nicht für den Zielbereich. Die Leiste zählt wie immer.
+  Die geplanten Übungen lassen sich trotzdem einblenden.
 - **Schüsse erfassen:** pro Schuss Routine, Zielzone und Tor jeweils mit Ja oder Nein beantworten.
   Nach der dritten Antwort wird der Schuss gespeichert. Nach einem Fehlschuss erscheint 5 s lang der Reset.
   Bei Druckstufe 3–4 sagt die App nach jeder Serie, ob die Challenge geschafft ist.

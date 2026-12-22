@@ -76,7 +76,15 @@ export function WeekScreen({ week }: { week?: number }) {
                       {done ? (log?.aborted ? '⚠️ beendet' : '✓') : status === 'missed' ? 'verpasst' : status === 'today' ? 'heute' : training ? '○' : '–'}
                     </span>
                   </div>
-                  <div className="weeklog__title">{session.title}</div>
+                  <div className="weeklog__title">
+                    {log?.replacement ? (
+                      <>
+                        🔁 {log.replacement.title} <span className="muted">(statt {session.title})</span>
+                      </>
+                    ) : (
+                      session.title
+                    )}
+                  </div>
                   {log && (done || rates.count > 0) && (
                     <div className="weeklog__stats">
                       {log.rpe !== undefined && <span>RPE {log.rpe}</span>}

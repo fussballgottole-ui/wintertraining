@@ -46,6 +46,11 @@ export interface SessionLog {
   finishedAt?: string;
   /** Einheit wegen Ziehen in der Leiste beendet */
   aborted?: boolean;
+  /**
+   * Statt der geplanten Einheit etwas anderes gemacht (z. B. Mannschaftstraining).
+   * Gilt nur für diesen Tag. Zählt als erledigt, der RPE aber nicht für den Zielbereich.
+   */
+  replacement?: { title: string; note?: string };
   /** Erledigte Sätze je Übungs-ID */
   doneSets: Record<string, number>;
   shots: Shot[];

@@ -38,10 +38,10 @@ export function ShotsScreen({ date, exerciseId }: { date: string; exerciseId?: s
 
   const items: ShootingItem[] = useMemo(
     () =>
-      planDay.status === 'active'
+      planDay.status === 'active' && !log?.replacement
         ? planDay.session.blocks.flatMap((b) => b.exercises.filter((e) => e.shots !== undefined).map((ex) => ({ ex, testSlot: b.testSlot })))
         : [],
-    [planDay],
+    [planDay, log?.replacement],
   );
 
   const countFor = (id: string) => shots.filter((s) => s.exerciseId === id).length;
