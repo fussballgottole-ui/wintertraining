@@ -102,11 +102,11 @@ Wo der Plan keine genauen Mengen nennt, steht in der App ein Hinweis an der Einh
 - Für die Steigerungsregel zählen die Trainingstage (Mo, Di, Do, Sa) als „alle Einheiten“.
   RPE: jede Einheit muss im Zielbereich liegen (`progressionRule.rpeCheck`, alternativ `"average"`).
 - Pausen, die der Plan nicht nennt, sind leer gelassen.
-- Dienstag (Fitnessstudio): auf Wunsch andere Übungen als im ursprünglichen Plan, aber mit gleicher
-  Struktur und Steigerung (Beinpresse, Trap-Bar-Kreuzheben, Bulgarische Split-Kniebeuge, Ball Curl,
-  Schrägbankdrücken, Latzug, Pallof-Press, Stir the Pot auf dem Gymnastikball; Sprünge nur in Woche 3–5).
-  Ball Curl und Stir the Pot kamen auf Wunsch aus einem Video dazu (statt Nordic Curl und Dead Bug). Der Copenhagen-Plank
-  bleibt. Die alten Übungen stehen in der Git-Historie.
+- Dienstag (Fitnessstudio): auf Wunsch ein Rumpf-Training mit 6 Übungen nach drei Core-Videos für
+  Fußballer (Kettlebell Pull-Through, Russian Twists, Swiss-Ball-Rollout, Thread the Needle,
+  Medizinball-Rotations-Slams) plus Copenhagen-Plank für die Leiste. Steigerung wie im Plan (Woche 3–4 mehr
+  Wiederholungen, Woche 5 weniger Sätze, Woche 6 2 Sätze). Die Kraftübungen für Beine und Oberkörper und die
+  Sprünge vom ursprünglichen Dienstag sind damit raus; sie stehen in der Git-Historie.
 - Der Visualisierungs-Test ist eine Ergänzung (nicht im ursprünglichen Plan): eine Selbsteinschätzung,
   angelehnt an übliche Bereiche der Vorstellungsfähigkeit (Sehen, Bewegungsgefühl, Hören, Kontrolle).
   Er ist kein wissenschaftlich geprüfter Fragebogen. Am wichtigsten ist der eigene Verlauf.

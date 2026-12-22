@@ -24,17 +24,20 @@ describe('plan.json', () => {
     }
   });
 
-  it('hält am Dienstag die Regeln des Plans ein (Copenhagen immer, Sprünge nur Woche 3–5, Woche 6 nur 2 Sätze)', () => {
-    const jumps = ['weitsprung', 'hops'];
+  it('hat am Dienstag 6 Übungen mit Copenhagen-Plank und hält die Steigerung ein', () => {
+    const main = (id: string) => plan.weeks.find((w) => w.id === id)!.days.di.blocks.filter((b) => b.kind === 'main').flatMap((b) => b.exercises);
     for (const week of plan.weeks) {
-      const exercises = week.days.di.blocks.flatMap((b) => b.exercises);
-      const ids = exercises.map((e) => e.id);
-      expect(ids).toContain('copenhagen');
-      expect(ids.some((id) => jumps.includes(id))).toBe(['W3', 'W4', 'W5'].includes(week.id));
+      const exercises = main(week.id);
+      expect(exercises).toHaveLength(6);
+      expect(exercises.map((e) => e.id)).toContain('copenhagen');
       if (week.id === 'W6') {
-        for (const e of exercises.filter((e) => e.sets !== undefined && e.id !== 'copenhagen')) expect(e.sets).toBeLessThanOrEqual(2);
+        for (const e of exercises.filter((e) => e.id !== 'copenhagen')) expect(e.sets).toBeLessThanOrEqual(2);
       }
     }
+    // Phase 2 mehr Wiederholungen als Phase 1, Woche 5 weniger Sätze als Phase 2
+    const reps = (id: string) => main(id).find((e) => e.id === 'pullthrough')!;
+    expect(Number(reps('W3').reps)).toBeGreaterThan(Number(reps('W1').reps));
+    expect(reps('W5').sets!).toBeLessThan(reps('W3').sets!);
   });
 
   it('findet Fehler in einem geänderten Plan', () => {

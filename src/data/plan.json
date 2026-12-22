@@ -24,7 +24,7 @@
   },
   "weekStructure": {
     "mo": "Technik und Dribbling + 15 Min. Abschluss-Block (60 Min.)",
-    "di": "Fitnessstudio: Kraft, Rumpf, Leistenprävention (50–60 Min.)",
+    "di": "Fitnessstudio: Rumpf-Training (6 Übungen) und Leistenprävention (40–45 Min.)",
     "mi": "Erholung + 5 Min. Visualisierung",
     "do": "Zehner- und Stürmertraining, Schwerpunkt Abschluss (70 Min.)",
     "fr": "Erholung + 5 Min. Atemübung und Visualisierung",
@@ -249,9 +249,12 @@
           ]
         },
         "di": {
-          "title": "Fitnessstudio: Kraft, Rumpf, Leistenprävention",
+          "title": "Fitnessstudio: Rumpf-Training und Leistenprävention",
           "type": "training",
-          "durationMin": "50–60",
+          "durationMin": "40–45",
+          "notes": [
+            "Rumpf-Training nach deinen Videos. Erst sauber, dann schnell."
+          ],
           "blocks": [
             {
               "title": "Vorbereitung",
@@ -274,80 +277,50 @@
               ]
             },
             {
-              "title": "Kraft",
-              "kind": "main",
-              "note": "Last so wählen, dass noch 3–4 Wiederholungen übrig wären.",
-              "exercises": [
-                {
-                  "id": "beinpresse",
-                  "name": "Beinpresse",
-                  "sets": 3,
-                  "reps": 8,
-                  "restSec": 90,
-                  "note": "Füße schulterbreit, Knie zeigen in Richtung Zehen. Ohne Beinpresse: Goblet-Kniebeuge."
-                },
-                {
-                  "id": "trapbar",
-                  "name": "Trap-Bar-Kreuzheben",
-                  "sets": 3,
-                  "reps": 8,
-                  "restSec": 90,
-                  "note": "Rücken gerade, aus den Beinen drücken. Ohne Trap-Bar: Kreuzheben mit zwei Kurzhanteln."
-                },
-                {
-                  "id": "bulgarisch",
-                  "name": "Bulgarische Split-Kniebeuge (Kurzhanteln)",
-                  "sets": 3,
-                  "reps": 8,
-                  "restSec": 60,
-                  "perSide": "pro Bein",
-                  "note": "Hinterer Fuß auf der Bank, vorderes Knie stabil über dem Fuß. Anfangs ohne Gewicht."
-                },
-                {
-                  "id": "ballcurl",
-                  "name": "Ball Curl (Beinbeuger mit Gymnastikball)",
-                  "sets": 3,
-                  "reps": 10,
-                  "restSec": 60,
-                  "note": "Rückenlage, Fersen auf dem Ball, Hüfte hochdrücken und oben lassen. Ball zum Po rollen, langsam zurück."
-                },
-                {
-                  "id": "schraegbank",
-                  "name": "Kurzhantel-Schrägbankdrücken",
-                  "sets": 3,
-                  "reps": "8–10",
-                  "restSec": 60,
-                  "note": "Bank auf ca. 30°. Alternative: Liegestütz mit erhöhten Füßen."
-                },
-                {
-                  "id": "latzug",
-                  "name": "Latzug zur Brust",
-                  "sets": 3,
-                  "reps": 10,
-                  "restSec": 60,
-                  "note": "Brust raus, Ellbogen nach unten ziehen. Alternative: Klimmzüge mit Band."
-                }
-              ]
-            },
-            {
               "title": "Rumpf und Leistenprävention",
               "kind": "main",
               "exercises": [
                 {
-                  "id": "pallof",
-                  "name": "Pallof-Press am Kabelzug",
+                  "id": "pullthrough",
+                  "name": "Kettlebell Pull-Through im Stütz",
                   "sets": 3,
-                  "reps": 10,
+                  "reps": 8,
+                  "restSec": 45,
                   "perSide": "pro Seite",
-                  "note": "Seitlich zum Kabel stehen, Griff vor der Brust nach vorn drücken, ohne dass der Oberkörper mitdreht. Alternative: mit Widerstandsband."
+                  "note": "Liegestützposition, Kettlebell neben dir. Mit der freien Hand unter dem Körper auf die andere Seite ziehen. Hüfte bleibt ruhig und tief. Füße breiter = leichter. Ohne Kettlebell: Kurzhantel."
                 },
                 {
-                  "id": "stirpot",
-                  "name": "Core-Stabilität: Stir the Pot auf dem Gymnastikball",
+                  "id": "russian",
+                  "name": "Russian Twists mit Medizinball",
                   "sets": 3,
-                  "durationSec": 20,
-                  "restSec": 30,
-                  "note": "Unterarme auf dem Ball, Körper gerade wie beim Plank. Mit den Unterarmen kleine Kreise rühren, nach der Hälfte die Richtung wechseln. Ohne Ball: Plank mit Schulter-Tippen."
+                  "reps": 10,
+                  "restSec": 45,
+                  "note": "Sitzen, Oberkörper leicht zurück, Rücken lang. Ball von Seite zu Seite, Drehung aus dem Oberkörper. Zählen: jede Seite = 1. Schwerer: Füße hoch. Ohne Medizinball: Hantelscheibe."
+                },
+                {
+                  "id": "rollout",
+                  "name": "Swiss-Ball-Rollout",
+                  "sets": 3,
+                  "reps": 5,
+                  "restSec": 60,
+                  "note": "Knie auf der Matte, Unterarme auf dem Gymnastikball. Ball nach vorn rollen, bis der Körper fast gestreckt ist, und zurück. Bauch fest, kein Hohlkreuz."
+                },
+                {
+                  "id": "threadneedle",
+                  "name": "Thread the Needle (Seitstütz mit Rotation)",
+                  "sets": 3,
+                  "reps": 8,
+                  "restSec": 45,
+                  "perSide": "pro Seite",
+                  "note": "Seitstütz auf Unterarm oder Hand, Hüfte oben. Oberen Arm unter dem Körper durchfädeln und wieder zur Decke strecken."
+                },
+                {
+                  "id": "rotslam",
+                  "name": "Medizinball-Rotations-Slams",
+                  "sets": 3,
+                  "reps": 10,
+                  "restSec": 45,
+                  "note": "Kniestand oder Stand. Ball über die Schulter diagonal neben dir auf den Boden werfen, Seiten abwechseln. Die Kraft kommt aus der Drehung – wie beim Schuss. Ohne Slamball: Holzhacker am Kabelzug."
                 },
                 {
                   "id": "copenhagen",
@@ -903,9 +876,12 @@
           ]
         },
         "di": {
-          "title": "Fitnessstudio: Kraft, Rumpf, Leistenprävention",
+          "title": "Fitnessstudio: Rumpf-Training und Leistenprävention",
           "type": "training",
-          "durationMin": "50–60",
+          "durationMin": "40–45",
+          "notes": [
+            "Rumpf-Training nach deinen Videos. Erst sauber, dann schnell."
+          ],
           "blocks": [
             {
               "title": "Vorbereitung",
@@ -928,80 +904,50 @@
               ]
             },
             {
-              "title": "Kraft",
-              "kind": "main",
-              "note": "Last so wählen, dass noch 3–4 Wiederholungen übrig wären.",
-              "exercises": [
-                {
-                  "id": "beinpresse",
-                  "name": "Beinpresse",
-                  "sets": 3,
-                  "reps": 8,
-                  "restSec": 90,
-                  "note": "Füße schulterbreit, Knie zeigen in Richtung Zehen. Ohne Beinpresse: Goblet-Kniebeuge."
-                },
-                {
-                  "id": "trapbar",
-                  "name": "Trap-Bar-Kreuzheben",
-                  "sets": 3,
-                  "reps": 8,
-                  "restSec": 90,
-                  "note": "Rücken gerade, aus den Beinen drücken. Ohne Trap-Bar: Kreuzheben mit zwei Kurzhanteln."
-                },
-                {
-                  "id": "bulgarisch",
-                  "name": "Bulgarische Split-Kniebeuge (Kurzhanteln)",
-                  "sets": 3,
-                  "reps": 8,
-                  "restSec": 60,
-                  "perSide": "pro Bein",
-                  "note": "Hinterer Fuß auf der Bank, vorderes Knie stabil über dem Fuß. Anfangs ohne Gewicht."
-                },
-                {
-                  "id": "ballcurl",
-                  "name": "Ball Curl (Beinbeuger mit Gymnastikball)",
-                  "sets": 3,
-                  "reps": 10,
-                  "restSec": 60,
-                  "note": "Rückenlage, Fersen auf dem Ball, Hüfte hochdrücken und oben lassen. Ball zum Po rollen, langsam zurück."
-                },
-                {
-                  "id": "schraegbank",
-                  "name": "Kurzhantel-Schrägbankdrücken",
-                  "sets": 3,
-                  "reps": "8–10",
-                  "restSec": 60,
-                  "note": "Bank auf ca. 30°. Alternative: Liegestütz mit erhöhten Füßen."
-                },
-                {
-                  "id": "latzug",
-                  "name": "Latzug zur Brust",
-                  "sets": 3,
-                  "reps": 10,
-                  "restSec": 60,
-                  "note": "Brust raus, Ellbogen nach unten ziehen. Alternative: Klimmzüge mit Band."
-                }
-              ]
-            },
-            {
               "title": "Rumpf und Leistenprävention",
               "kind": "main",
               "exercises": [
                 {
-                  "id": "pallof",
-                  "name": "Pallof-Press am Kabelzug",
+                  "id": "pullthrough",
+                  "name": "Kettlebell Pull-Through im Stütz",
                   "sets": 3,
-                  "reps": 10,
+                  "reps": 8,
+                  "restSec": 45,
                   "perSide": "pro Seite",
-                  "note": "Seitlich zum Kabel stehen, Griff vor der Brust nach vorn drücken, ohne dass der Oberkörper mitdreht. Alternative: mit Widerstandsband."
+                  "note": "Liegestützposition, Kettlebell neben dir. Mit der freien Hand unter dem Körper auf die andere Seite ziehen. Hüfte bleibt ruhig und tief. Füße breiter = leichter. Ohne Kettlebell: Kurzhantel."
                 },
                 {
-                  "id": "stirpot",
-                  "name": "Core-Stabilität: Stir the Pot auf dem Gymnastikball",
+                  "id": "russian",
+                  "name": "Russian Twists mit Medizinball",
                   "sets": 3,
-                  "durationSec": 20,
-                  "restSec": 30,
-                  "note": "Unterarme auf dem Ball, Körper gerade wie beim Plank. Mit den Unterarmen kleine Kreise rühren, nach der Hälfte die Richtung wechseln. Ohne Ball: Plank mit Schulter-Tippen."
+                  "reps": 10,
+                  "restSec": 45,
+                  "note": "Sitzen, Oberkörper leicht zurück, Rücken lang. Ball von Seite zu Seite, Drehung aus dem Oberkörper. Zählen: jede Seite = 1. Schwerer: Füße hoch. Ohne Medizinball: Hantelscheibe."
+                },
+                {
+                  "id": "rollout",
+                  "name": "Swiss-Ball-Rollout",
+                  "sets": 3,
+                  "reps": 5,
+                  "restSec": 60,
+                  "note": "Knie auf der Matte, Unterarme auf dem Gymnastikball. Ball nach vorn rollen, bis der Körper fast gestreckt ist, und zurück. Bauch fest, kein Hohlkreuz."
+                },
+                {
+                  "id": "threadneedle",
+                  "name": "Thread the Needle (Seitstütz mit Rotation)",
+                  "sets": 3,
+                  "reps": 8,
+                  "restSec": 45,
+                  "perSide": "pro Seite",
+                  "note": "Seitstütz auf Unterarm oder Hand, Hüfte oben. Oberen Arm unter dem Körper durchfädeln und wieder zur Decke strecken."
+                },
+                {
+                  "id": "rotslam",
+                  "name": "Medizinball-Rotations-Slams",
+                  "sets": 3,
+                  "reps": 10,
+                  "restSec": 45,
+                  "note": "Kniestand oder Stand. Ball über die Schulter diagonal neben dir auf den Boden werfen, Seiten abwechseln. Die Kraft kommt aus der Drehung – wie beim Schuss. Ohne Slamball: Holzhacker am Kabelzug."
                 },
                 {
                   "id": "copenhagen",
@@ -1458,9 +1404,12 @@
           ]
         },
         "di": {
-          "title": "Fitnessstudio: Kraft, Rumpf, Leistenprävention",
+          "title": "Fitnessstudio: Rumpf-Training und Leistenprävention",
           "type": "training",
-          "durationMin": "50–60",
+          "durationMin": "40–45",
+          "notes": [
+            "Mehr Wiederholungen als in Woche 1–2."
+          ],
           "blocks": [
             {
               "title": "Vorbereitung",
@@ -1483,88 +1432,50 @@
               ]
             },
             {
-              "title": "Kraft",
-              "kind": "main",
-              "note": "Last so wählen, dass noch 2–3 Wiederholungen übrig wären.",
-              "exercises": [
-                {
-                  "id": "beinpresse",
-                  "name": "Beinpresse",
-                  "sets": 4,
-                  "reps": 6,
-                  "restSec": 90,
-                  "note": "Füße schulterbreit, Knie zeigen in Richtung Zehen. Ohne Beinpresse: Goblet-Kniebeuge."
-                },
-                {
-                  "id": "trapbar",
-                  "name": "Trap-Bar-Kreuzheben",
-                  "sets": 4,
-                  "reps": 6,
-                  "restSec": 90,
-                  "note": "Rücken gerade, aus den Beinen drücken. Ohne Trap-Bar: Kreuzheben mit zwei Kurzhanteln."
-                },
-                {
-                  "id": "bulgarisch",
-                  "name": "Bulgarische Split-Kniebeuge (Kurzhanteln)",
-                  "sets": 3,
-                  "reps": 8,
-                  "restSec": 60,
-                  "perSide": "pro Bein",
-                  "note": "Hinterer Fuß auf der Bank, vorderes Knie stabil über dem Fuß. Anfangs ohne Gewicht."
-                },
-                {
-                  "id": "ballcurl",
-                  "name": "Ball Curl (Beinbeuger mit Gymnastikball)",
-                  "sets": 3,
-                  "reps": 12,
-                  "restSec": 60,
-                  "note": "Rückenlage, Fersen auf dem Ball, Hüfte hochdrücken und oben lassen. Ball zum Po rollen, langsam zurück. Wenn es leicht geht: einbeinig, dann halbe Wiederholungen pro Bein."
-                },
-                {
-                  "id": "schraegbank",
-                  "name": "Kurzhantel-Schrägbankdrücken",
-                  "sets": 3,
-                  "reps": 8,
-                  "restSec": 60,
-                  "note": "Bank auf ca. 30°. Alternative: Liegestütz mit erhöhten Füßen."
-                },
-                {
-                  "id": "latzug",
-                  "name": "Latzug zur Brust",
-                  "sets": 3,
-                  "reps": 8,
-                  "restSec": 60,
-                  "note": "Brust raus, Ellbogen nach unten ziehen. Alternative: Klimmzüge mit Band."
-                },
-                {
-                  "id": "weitsprung",
-                  "name": "Standweitsprung",
-                  "sets": 3,
-                  "reps": 5,
-                  "restSec": 90,
-                  "note": "Explosiv abspringen, weich und stabil landen. Erst nach den Kraftübungen."
-                }
-              ]
-            },
-            {
               "title": "Rumpf und Leistenprävention",
               "kind": "main",
               "exercises": [
                 {
-                  "id": "pallof",
-                  "name": "Pallof-Press am Kabelzug",
+                  "id": "pullthrough",
+                  "name": "Kettlebell Pull-Through im Stütz",
                   "sets": 3,
                   "reps": 10,
+                  "restSec": 45,
                   "perSide": "pro Seite",
-                  "note": "Seitlich zum Kabel stehen, Griff vor der Brust nach vorn drücken, ohne dass der Oberkörper mitdreht. Alternative: mit Widerstandsband."
+                  "note": "Liegestützposition, Kettlebell neben dir. Mit der freien Hand unter dem Körper auf die andere Seite ziehen. Hüfte bleibt ruhig und tief. Füße breiter = leichter. Ohne Kettlebell: Kurzhantel."
                 },
                 {
-                  "id": "stirpot",
-                  "name": "Core-Stabilität: Stir the Pot auf dem Gymnastikball",
+                  "id": "russian",
+                  "name": "Russian Twists mit Medizinball",
                   "sets": 3,
-                  "durationSec": 30,
-                  "restSec": 30,
-                  "note": "Unterarme auf dem Ball, Körper gerade wie beim Plank. Mit den Unterarmen kleine Kreise rühren, nach der Hälfte die Richtung wechseln. Ohne Ball: Plank mit Schulter-Tippen."
+                  "reps": 12,
+                  "restSec": 45,
+                  "note": "Sitzen, Oberkörper leicht zurück, Rücken lang. Ball von Seite zu Seite, Drehung aus dem Oberkörper. Zählen: jede Seite = 1. Schwerer: Füße hoch. Ohne Medizinball: Hantelscheibe."
+                },
+                {
+                  "id": "rollout",
+                  "name": "Swiss-Ball-Rollout",
+                  "sets": 3,
+                  "reps": 8,
+                  "restSec": 60,
+                  "note": "Knie auf der Matte, Unterarme auf dem Gymnastikball. Ball nach vorn rollen, bis der Körper fast gestreckt ist, und zurück. Bauch fest, kein Hohlkreuz."
+                },
+                {
+                  "id": "threadneedle",
+                  "name": "Thread the Needle (Seitstütz mit Rotation)",
+                  "sets": 3,
+                  "reps": 10,
+                  "restSec": 45,
+                  "perSide": "pro Seite",
+                  "note": "Seitstütz auf Unterarm oder Hand, Hüfte oben. Oberen Arm unter dem Körper durchfädeln und wieder zur Decke strecken."
+                },
+                {
+                  "id": "rotslam",
+                  "name": "Medizinball-Rotations-Slams",
+                  "sets": 3,
+                  "reps": 12,
+                  "restSec": 45,
+                  "note": "Kniestand oder Stand. Ball über die Schulter diagonal neben dir auf den Boden werfen, Seiten abwechseln. Die Kraft kommt aus der Drehung – wie beim Schuss. Ohne Slamball: Holzhacker am Kabelzug."
                 },
                 {
                   "id": "copenhagen",
@@ -2045,9 +1956,12 @@
           ]
         },
         "di": {
-          "title": "Fitnessstudio: Kraft, Rumpf, Leistenprävention",
+          "title": "Fitnessstudio: Rumpf-Training und Leistenprävention",
           "type": "training",
-          "durationMin": "50–60",
+          "durationMin": "40–45",
+          "notes": [
+            "Mehr Wiederholungen als in Woche 1–2."
+          ],
           "blocks": [
             {
               "title": "Vorbereitung",
@@ -2070,88 +1984,50 @@
               ]
             },
             {
-              "title": "Kraft",
-              "kind": "main",
-              "note": "Last so wählen, dass noch 2–3 Wiederholungen übrig wären.",
-              "exercises": [
-                {
-                  "id": "beinpresse",
-                  "name": "Beinpresse",
-                  "sets": 4,
-                  "reps": 6,
-                  "restSec": 90,
-                  "note": "Füße schulterbreit, Knie zeigen in Richtung Zehen. Ohne Beinpresse: Goblet-Kniebeuge."
-                },
-                {
-                  "id": "trapbar",
-                  "name": "Trap-Bar-Kreuzheben",
-                  "sets": 4,
-                  "reps": 6,
-                  "restSec": 90,
-                  "note": "Rücken gerade, aus den Beinen drücken. Ohne Trap-Bar: Kreuzheben mit zwei Kurzhanteln."
-                },
-                {
-                  "id": "bulgarisch",
-                  "name": "Bulgarische Split-Kniebeuge (Kurzhanteln)",
-                  "sets": 3,
-                  "reps": 8,
-                  "restSec": 60,
-                  "perSide": "pro Bein",
-                  "note": "Hinterer Fuß auf der Bank, vorderes Knie stabil über dem Fuß. Anfangs ohne Gewicht."
-                },
-                {
-                  "id": "ballcurl",
-                  "name": "Ball Curl (Beinbeuger mit Gymnastikball)",
-                  "sets": 3,
-                  "reps": 12,
-                  "restSec": 60,
-                  "note": "Rückenlage, Fersen auf dem Ball, Hüfte hochdrücken und oben lassen. Ball zum Po rollen, langsam zurück. Wenn es leicht geht: einbeinig, dann halbe Wiederholungen pro Bein."
-                },
-                {
-                  "id": "schraegbank",
-                  "name": "Kurzhantel-Schrägbankdrücken",
-                  "sets": 3,
-                  "reps": 8,
-                  "restSec": 60,
-                  "note": "Bank auf ca. 30°. Alternative: Liegestütz mit erhöhten Füßen."
-                },
-                {
-                  "id": "latzug",
-                  "name": "Latzug zur Brust",
-                  "sets": 3,
-                  "reps": 8,
-                  "restSec": 60,
-                  "note": "Brust raus, Ellbogen nach unten ziehen. Alternative: Klimmzüge mit Band."
-                },
-                {
-                  "id": "weitsprung",
-                  "name": "Standweitsprung",
-                  "sets": 3,
-                  "reps": 5,
-                  "restSec": 90,
-                  "note": "Explosiv abspringen, weich und stabil landen. Erst nach den Kraftübungen."
-                }
-              ]
-            },
-            {
               "title": "Rumpf und Leistenprävention",
               "kind": "main",
               "exercises": [
                 {
-                  "id": "pallof",
-                  "name": "Pallof-Press am Kabelzug",
+                  "id": "pullthrough",
+                  "name": "Kettlebell Pull-Through im Stütz",
                   "sets": 3,
                   "reps": 10,
+                  "restSec": 45,
                   "perSide": "pro Seite",
-                  "note": "Seitlich zum Kabel stehen, Griff vor der Brust nach vorn drücken, ohne dass der Oberkörper mitdreht. Alternative: mit Widerstandsband."
+                  "note": "Liegestützposition, Kettlebell neben dir. Mit der freien Hand unter dem Körper auf die andere Seite ziehen. Hüfte bleibt ruhig und tief. Füße breiter = leichter. Ohne Kettlebell: Kurzhantel."
                 },
                 {
-                  "id": "stirpot",
-                  "name": "Core-Stabilität: Stir the Pot auf dem Gymnastikball",
+                  "id": "russian",
+                  "name": "Russian Twists mit Medizinball",
                   "sets": 3,
-                  "durationSec": 30,
-                  "restSec": 30,
-                  "note": "Unterarme auf dem Ball, Körper gerade wie beim Plank. Mit den Unterarmen kleine Kreise rühren, nach der Hälfte die Richtung wechseln. Ohne Ball: Plank mit Schulter-Tippen."
+                  "reps": 12,
+                  "restSec": 45,
+                  "note": "Sitzen, Oberkörper leicht zurück, Rücken lang. Ball von Seite zu Seite, Drehung aus dem Oberkörper. Zählen: jede Seite = 1. Schwerer: Füße hoch. Ohne Medizinball: Hantelscheibe."
+                },
+                {
+                  "id": "rollout",
+                  "name": "Swiss-Ball-Rollout",
+                  "sets": 3,
+                  "reps": 8,
+                  "restSec": 60,
+                  "note": "Knie auf der Matte, Unterarme auf dem Gymnastikball. Ball nach vorn rollen, bis der Körper fast gestreckt ist, und zurück. Bauch fest, kein Hohlkreuz."
+                },
+                {
+                  "id": "threadneedle",
+                  "name": "Thread the Needle (Seitstütz mit Rotation)",
+                  "sets": 3,
+                  "reps": 10,
+                  "restSec": 45,
+                  "perSide": "pro Seite",
+                  "note": "Seitstütz auf Unterarm oder Hand, Hüfte oben. Oberen Arm unter dem Körper durchfädeln und wieder zur Decke strecken."
+                },
+                {
+                  "id": "rotslam",
+                  "name": "Medizinball-Rotations-Slams",
+                  "sets": 3,
+                  "reps": 12,
+                  "restSec": 45,
+                  "note": "Kniestand oder Stand. Ball über die Schulter diagonal neben dir auf den Boden werfen, Seiten abwechseln. Die Kraft kommt aus der Drehung – wie beim Schuss. Ohne Slamball: Holzhacker am Kabelzug."
                 },
                 {
                   "id": "copenhagen",
@@ -2594,11 +2470,11 @@
           ]
         },
         "di": {
-          "title": "Fitnessstudio: Kraft, Rumpf, Leistenprävention",
+          "title": "Fitnessstudio: Rumpf-Training und Leistenprävention",
           "type": "training",
-          "durationMin": "50–60",
+          "durationMin": "35",
           "notes": [
-            "Kraft mit ca. einem Drittel weniger Sätzen."
+            "Ca. ein Drittel weniger Sätze."
           ],
           "blocks": [
             {
@@ -2622,97 +2498,50 @@
               ]
             },
             {
-              "title": "Kraft",
-              "kind": "main",
-              "note": "Last so wählen, dass noch 2–3 Wiederholungen übrig wären.",
-              "exercises": [
-                {
-                  "id": "beinpresse",
-                  "name": "Beinpresse",
-                  "sets": 3,
-                  "reps": 6,
-                  "restSec": 90,
-                  "note": "Füße schulterbreit, Knie zeigen in Richtung Zehen. Ohne Beinpresse: Goblet-Kniebeuge."
-                },
-                {
-                  "id": "trapbar",
-                  "name": "Trap-Bar-Kreuzheben",
-                  "sets": 3,
-                  "reps": 6,
-                  "restSec": 90,
-                  "note": "Rücken gerade, aus den Beinen drücken. Ohne Trap-Bar: Kreuzheben mit zwei Kurzhanteln."
-                },
-                {
-                  "id": "bulgarisch",
-                  "name": "Bulgarische Split-Kniebeuge (Kurzhanteln)",
-                  "sets": 2,
-                  "reps": 8,
-                  "restSec": 60,
-                  "perSide": "pro Bein",
-                  "note": "Hinterer Fuß auf der Bank, vorderes Knie stabil über dem Fuß. Anfangs ohne Gewicht."
-                },
-                {
-                  "id": "ballcurl",
-                  "name": "Ball Curl (Beinbeuger mit Gymnastikball)",
-                  "sets": 2,
-                  "reps": 12,
-                  "restSec": 60,
-                  "note": "Rückenlage, Fersen auf dem Ball, Hüfte hochdrücken und oben lassen. Ball zum Po rollen, langsam zurück. Wenn es leicht geht: einbeinig, dann halbe Wiederholungen pro Bein."
-                },
-                {
-                  "id": "schraegbank",
-                  "name": "Kurzhantel-Schrägbankdrücken",
-                  "sets": 2,
-                  "reps": 8,
-                  "restSec": 60,
-                  "note": "Bank auf ca. 30°. Alternative: Liegestütz mit erhöhten Füßen."
-                },
-                {
-                  "id": "latzug",
-                  "name": "Latzug zur Brust",
-                  "sets": 2,
-                  "reps": 8,
-                  "restSec": 60,
-                  "note": "Brust raus, Ellbogen nach unten ziehen. Alternative: Klimmzüge mit Band."
-                },
-                {
-                  "id": "weitsprung",
-                  "name": "Standweitsprung",
-                  "sets": 3,
-                  "reps": 6,
-                  "restSec": 90,
-                  "note": "Explosiv abspringen, weich und stabil landen."
-                },
-                {
-                  "id": "hops",
-                  "name": "Einbeinige Hops vorwärts",
-                  "sets": 3,
-                  "reps": 4,
-                  "restSec": 60,
-                  "perSide": "pro Bein",
-                  "note": "Kurze Hops, jede Landung 2 s halten."
-                }
-              ]
-            },
-            {
               "title": "Rumpf und Leistenprävention",
               "kind": "main",
               "exercises": [
                 {
-                  "id": "pallof",
-                  "name": "Pallof-Press am Kabelzug",
-                  "sets": 3,
+                  "id": "pullthrough",
+                  "name": "Kettlebell Pull-Through im Stütz",
+                  "sets": 2,
                   "reps": 10,
+                  "restSec": 45,
                   "perSide": "pro Seite",
-                  "note": "Seitlich zum Kabel stehen, Griff vor der Brust nach vorn drücken, ohne dass der Oberkörper mitdreht. Alternative: mit Widerstandsband."
+                  "note": "Liegestützposition, Kettlebell neben dir. Mit der freien Hand unter dem Körper auf die andere Seite ziehen. Hüfte bleibt ruhig und tief. Füße breiter = leichter. Ohne Kettlebell: Kurzhantel."
                 },
                 {
-                  "id": "stirpot",
-                  "name": "Core-Stabilität: Stir the Pot auf dem Gymnastikball",
-                  "sets": 3,
-                  "durationSec": 30,
-                  "restSec": 30,
-                  "note": "Unterarme auf dem Ball, Körper gerade wie beim Plank. Mit den Unterarmen kleine Kreise rühren, nach der Hälfte die Richtung wechseln. Ohne Ball: Plank mit Schulter-Tippen."
+                  "id": "russian",
+                  "name": "Russian Twists mit Medizinball",
+                  "sets": 2,
+                  "reps": 12,
+                  "restSec": 45,
+                  "note": "Sitzen, Oberkörper leicht zurück, Rücken lang. Ball von Seite zu Seite, Drehung aus dem Oberkörper. Zählen: jede Seite = 1. Schwerer: Füße hoch. Ohne Medizinball: Hantelscheibe."
+                },
+                {
+                  "id": "rollout",
+                  "name": "Swiss-Ball-Rollout",
+                  "sets": 2,
+                  "reps": 8,
+                  "restSec": 60,
+                  "note": "Knie auf der Matte, Unterarme auf dem Gymnastikball. Ball nach vorn rollen, bis der Körper fast gestreckt ist, und zurück. Bauch fest, kein Hohlkreuz."
+                },
+                {
+                  "id": "threadneedle",
+                  "name": "Thread the Needle (Seitstütz mit Rotation)",
+                  "sets": 2,
+                  "reps": 10,
+                  "restSec": 45,
+                  "perSide": "pro Seite",
+                  "note": "Seitstütz auf Unterarm oder Hand, Hüfte oben. Oberen Arm unter dem Körper durchfädeln und wieder zur Decke strecken."
+                },
+                {
+                  "id": "rotslam",
+                  "name": "Medizinball-Rotations-Slams",
+                  "sets": 2,
+                  "reps": 12,
+                  "restSec": 45,
+                  "note": "Kniestand oder Stand. Ball über die Schulter diagonal neben dir auf den Boden werfen, Seiten abwechseln. Die Kraft kommt aus der Drehung – wie beim Schuss. Ohne Slamball: Holzhacker am Kabelzug."
                 },
                 {
                   "id": "copenhagen",
@@ -3165,10 +2994,11 @@
           ]
         },
         "di": {
-          "title": "Fitnessstudio: Kraft, Rumpf, Leistenprävention",
+          "title": "Fitnessstudio: Rumpf-Training und Leistenprävention",
           "type": "training",
+          "durationMin": "35",
           "notes": [
-            "2 Sätze pro Übung, keine Sprünge. Copenhagen-Plank bleibt."
+            "Testwoche: 2 Sätze pro Übung. Copenhagen-Plank bleibt."
           ],
           "blocks": [
             {
@@ -3192,79 +3022,50 @@
               ]
             },
             {
-              "title": "Kraft",
-              "kind": "main",
-              "exercises": [
-                {
-                  "id": "beinpresse",
-                  "name": "Beinpresse",
-                  "sets": 2,
-                  "reps": 6,
-                  "restSec": 90,
-                  "note": "Füße schulterbreit, Knie zeigen in Richtung Zehen. Ohne Beinpresse: Goblet-Kniebeuge."
-                },
-                {
-                  "id": "trapbar",
-                  "name": "Trap-Bar-Kreuzheben",
-                  "sets": 2,
-                  "reps": 6,
-                  "restSec": 90,
-                  "note": "Rücken gerade, aus den Beinen drücken. Ohne Trap-Bar: Kreuzheben mit zwei Kurzhanteln."
-                },
-                {
-                  "id": "bulgarisch",
-                  "name": "Bulgarische Split-Kniebeuge (Kurzhanteln)",
-                  "sets": 2,
-                  "reps": 8,
-                  "restSec": 60,
-                  "perSide": "pro Bein",
-                  "note": "Hinterer Fuß auf der Bank, vorderes Knie stabil über dem Fuß. Anfangs ohne Gewicht."
-                },
-                {
-                  "id": "ballcurl",
-                  "name": "Ball Curl (Beinbeuger mit Gymnastikball)",
-                  "sets": 2,
-                  "reps": 10,
-                  "restSec": 60,
-                  "note": "Rückenlage, Fersen auf dem Ball, Hüfte hochdrücken und oben lassen. Ball zum Po rollen, langsam zurück."
-                },
-                {
-                  "id": "schraegbank",
-                  "name": "Kurzhantel-Schrägbankdrücken",
-                  "sets": 2,
-                  "reps": 8,
-                  "restSec": 60,
-                  "note": "Bank auf ca. 30°. Alternative: Liegestütz mit erhöhten Füßen."
-                },
-                {
-                  "id": "latzug",
-                  "name": "Latzug zur Brust",
-                  "sets": 2,
-                  "reps": 8,
-                  "restSec": 60,
-                  "note": "Brust raus, Ellbogen nach unten ziehen. Alternative: Klimmzüge mit Band."
-                }
-              ]
-            },
-            {
               "title": "Rumpf und Leistenprävention",
               "kind": "main",
               "exercises": [
                 {
-                  "id": "pallof",
-                  "name": "Pallof-Press am Kabelzug",
+                  "id": "pullthrough",
+                  "name": "Kettlebell Pull-Through im Stütz",
                   "sets": 2,
-                  "reps": 10,
+                  "reps": 8,
+                  "restSec": 45,
                   "perSide": "pro Seite",
-                  "note": "Seitlich zum Kabel stehen, Griff vor der Brust nach vorn drücken, ohne dass der Oberkörper mitdreht. Alternative: mit Widerstandsband."
+                  "note": "Liegestützposition, Kettlebell neben dir. Mit der freien Hand unter dem Körper auf die andere Seite ziehen. Hüfte bleibt ruhig und tief. Füße breiter = leichter. Ohne Kettlebell: Kurzhantel."
                 },
                 {
-                  "id": "stirpot",
-                  "name": "Core-Stabilität: Stir the Pot auf dem Gymnastikball",
+                  "id": "russian",
+                  "name": "Russian Twists mit Medizinball",
                   "sets": 2,
-                  "durationSec": 30,
-                  "restSec": 30,
-                  "note": "Unterarme auf dem Ball, Körper gerade wie beim Plank. Mit den Unterarmen kleine Kreise rühren, nach der Hälfte die Richtung wechseln. Ohne Ball: Plank mit Schulter-Tippen."
+                  "reps": 10,
+                  "restSec": 45,
+                  "note": "Sitzen, Oberkörper leicht zurück, Rücken lang. Ball von Seite zu Seite, Drehung aus dem Oberkörper. Zählen: jede Seite = 1. Schwerer: Füße hoch. Ohne Medizinball: Hantelscheibe."
+                },
+                {
+                  "id": "rollout",
+                  "name": "Swiss-Ball-Rollout",
+                  "sets": 2,
+                  "reps": 5,
+                  "restSec": 60,
+                  "note": "Knie auf der Matte, Unterarme auf dem Gymnastikball. Ball nach vorn rollen, bis der Körper fast gestreckt ist, und zurück. Bauch fest, kein Hohlkreuz."
+                },
+                {
+                  "id": "threadneedle",
+                  "name": "Thread the Needle (Seitstütz mit Rotation)",
+                  "sets": 2,
+                  "reps": 8,
+                  "restSec": 45,
+                  "perSide": "pro Seite",
+                  "note": "Seitstütz auf Unterarm oder Hand, Hüfte oben. Oberen Arm unter dem Körper durchfädeln und wieder zur Decke strecken."
+                },
+                {
+                  "id": "rotslam",
+                  "name": "Medizinball-Rotations-Slams",
+                  "sets": 2,
+                  "reps": 10,
+                  "restSec": 45,
+                  "note": "Kniestand oder Stand. Ball über die Schulter diagonal neben dir auf den Boden werfen, Seiten abwechseln. Die Kraft kommt aus der Drehung – wie beim Schuss. Ohne Slamball: Holzhacker am Kabelzug."
                 },
                 {
                   "id": "copenhagen",

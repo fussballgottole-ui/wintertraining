@@ -123,14 +123,14 @@ describe('App: eine Einheit komplett protokollieren', () => {
   it('ersetzt den Gym-Tag durch Mannschaftstraining und protokolliert ihn', async () => {
     const user = userEvent.setup();
     renderApp('#/tag/2026-12-22');
-    await screen.findByText('Fitnessstudio: Kraft, Rumpf, Leistenprävention');
+    await screen.findByText('Fitnessstudio: Rumpf-Training und Leistenprävention');
     await user.click(screen.getByRole('button', { name: /Einheit ersetzen/ }));
     await user.click(screen.getByRole('radio', { name: 'Mannschaftstraining' }));
     await user.type(screen.getByPlaceholderText('z. B. Halle'), 'Halle');
     await user.click(screen.getByRole('button', { name: 'Ersetzen' }));
 
     expect(await screen.findByText('🔁 Heute: Mannschaftstraining (Halle)')).toBeTruthy();
-    expect(screen.queryByText('Beinpresse')).toBeNull(); // geplante Übungen eingeklappt
+    expect(screen.queryByText('Swiss-Ball-Rollout')).toBeNull(); // geplante Übungen eingeklappt
     await user.click(screen.getByRole('button', { name: 'Geplante Übungen trotzdem anzeigen' }));
     expect(screen.getByText('Copenhagen-Plank Kurzhebel')).toBeTruthy();
 
