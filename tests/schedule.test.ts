@@ -115,3 +115,24 @@ describe('Woche wiederholen', () => {
     expect(testDates(plan, settings, 'end')).toEqual(['2027-02-04', '2027-02-06']);
   });
 });
+
+describe('Einheit verschieben (Tage tauschen)', () => {
+  const swapped = { ...settings6, swaps: [['2026-12-24', '2026-12-23']] as [string, string][] };
+
+  it('legt die Donnerstag-Einheit (Starttest) auf Mittwoch und die Erholung auf Donnerstag', () => {
+    const mi = active('2026-12-23', swapped);
+    expect(mi.dayKey).toBe('mi');
+    expect(mi.sessionKey).toBe('do');
+    expect(mi.swappedWith).toBe('2026-12-24');
+    expect(mi.session.blocks.some((b) => b.testSlot === 'start')).toBe(true);
+    const doTag = active('2026-12-24', swapped);
+    expect(doTag.session.type).toBe('recovery');
+    expect(testDates(plan, swapped, 'start')).toEqual(['2026-12-23']);
+  });
+
+  it('ignoriert Tausch über Wochengrenzen', () => {
+    const cross = { ...settings6, swaps: [['2026-12-27', '2026-12-28']] as [string, string][] };
+    expect(active('2026-12-27', cross).session.title).toBe('Regeneration');
+    expect(active('2026-12-28', cross).swappedWith).toBeUndefined();
+  });
+});

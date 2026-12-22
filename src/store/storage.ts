@@ -62,6 +62,13 @@ export function parseBackup(text: string): ParseResult {
         breakWeeks: s.breakWeeks,
         repeatWeeks: Array.isArray(s.repeatWeeks) ? s.repeatWeeks.filter((n) => typeof n === 'number') : [],
         ...(s.soundMode === 'always' || s.soundMode === 'mix' ? { soundMode: s.soundMode } : {}),
+        ...(Array.isArray(s.swaps)
+          ? {
+              swaps: s.swaps.filter(
+                (p): p is [string, string] => Array.isArray(p) && p.length === 2 && p.every((d) => typeof d === 'string' && isValidISO(d)),
+              ),
+            }
+          : {}),
       },
       logs: v.logs,
       tests: typeof v.tests === 'object' && v.tests !== null ? v.tests : {},

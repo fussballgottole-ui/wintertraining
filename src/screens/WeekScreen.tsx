@@ -2,7 +2,7 @@ import { Button, Card, Check, PageHeader, Pill, Stat } from '../components/ui';
 import { addDays, formatFull, formatShort } from '../logic/dates';
 import { evaluateWeek, isDone, verdictText } from '../logic/progression';
 import { computeRates, formatPercent } from '../logic/quotes';
-import { calendarWeekOf, datesOfWeek, getPlanWeek, getSchedule, planEnd, shotTarget, weekSequence } from '../logic/schedule';
+import { calendarWeekOf, datesOfWeek, getPlanWeek, getSchedule, planEnd, sessionKeyOf, shotTarget, swapPartner, weekSequence } from '../logic/schedule';
 import { DAY_KEYS, DAY_NAMES } from '../plan/types';
 import { useToday } from '../router';
 import { useStore } from '../store/AppStore';
@@ -58,7 +58,7 @@ export function WeekScreen({ week }: { week?: number }) {
         <ul className="weeklog">
           {DAY_KEYS.map((key, i) => {
             const date = dates[i];
-            const session = info.week.days[key];
+            const session = info.week.days[sessionKeyOf(settings, date)];
             const log = data.logs[date];
             const done = isDone(log);
             const rates = computeRates(log?.shots ?? []);
@@ -94,6 +94,9 @@ export function WeekScreen({ week }: { week?: number }) {
                         <span className={log.groin > 0 ? 'text-danger' : ''}>Leiste {log.groin}/10</span>
                       )}
                     </div>
+                  )}
+                  {swapPartner(settings, date) && (
+                    <div className="weeklog__note">↔ getauscht mit {formatShort(swapPartner(settings, date)!)}</div>
                   )}
                   {log?.nervousNote && <div className="weeklog__note">„{log.nervousNote}“</div>}
                 </a>

@@ -53,6 +53,30 @@ export function dayKeyOf(date: ISODate): DayKey {
   return DAY_KEYS[weekdayIndex(date)];
 }
 
+/**
+ * Partnerdatum, wenn dieser Tag mit einem anderen Tag derselben Woche getauscht wurde.
+ * Tausch über Wochengrenzen hinweg wird ignoriert.
+ */
+export function swapPartner(settings: Settings, date: ISODate): ISODate | null {
+  for (const [a, b] of settings.swaps ?? []) {
+    if (a === b || calendarWeekOf(settings, a) !== calendarWeekOf(settings, b)) continue;
+    if (a === date) return b;
+    if (b === date) return a;
+  }
+  return null;
+}
+
+/** Welche Einheit (Wochentag im Plan) an diesem Datum dran ist. */
+export function sessionKeyOf(settings: Settings, date: ISODate): DayKey {
+  return dayKeyOf(swapPartner(settings, date) ?? date);
+}
+
+/** An welchem Datum die Einheit eines Plan-Wochentags in dieser Woche stattfindet. */
+export function sessionDate(settings: Settings, calendarWeek: number, key: DayKey): ISODate {
+  const base = addDays(weekStartDate(settings, calendarWeek), DAY_KEYS.indexOf(key));
+  return swapPartner(settings, base) ?? base;
+}
+
 export interface PlanWeek {
   calendarWeek: number;
   /** 1-basiert, so wie im Kalender gezählt (inkl. Wiederholungen) */
@@ -99,7 +123,17 @@ export function getPlanWeek(plan: Plan, settings: Settings, calendarWeek: number
 export type PlanDay =
   | { status: 'before'; date: ISODate; startDate: ISODate; daysUntilStart: number }
   | { status: 'after'; date: ISODate; endDate: ISODate }
-  | ({ status: 'active'; date: ISODate; dayKey: DayKey; session: Session } & PlanWeek);
+  | ({
+      status: 'active';
+      date: ISODate;
+      /** Echter Wochentag des Datums */
+      dayKey: DayKey;
+      /** Wochentag im Plan, dessen Einheit heute dran ist (anders bei getauschten Tagen) */
+      sessionKey: DayKey;
+      /** Getauscht mit diesem Datum */
+      swappedWith?: ISODate;
+      session: Session;
+    } & PlanWeek);
 
 export function getPlanDay(plan: Plan, settings: Settings, date: ISODate): PlanDay {
   const start = planStart(settings);
@@ -112,7 +146,17 @@ export function getPlanDay(plan: Plan, settings: Settings, date: ISODate): PlanD
     return { status: 'after', date, endDate: planEnd(plan, settings) };
   }
   const dayKey = dayKeyOf(date);
-  return { status: 'active', date, dayKey, session: info.week.days[dayKey], ...info };
+  const partner = swapPartner(settings, date);
+  const sessionKey = partner ? dayKeyOf(partner) : dayKey;
+  return {
+    status: 'active',
+    date,
+    dayKey,
+    sessionKey,
+    ...(partner ? { swappedWith: partner } : {}),
+    session: info.week.days[sessionKey],
+    ...info,
+  };
 }
 
 /** Letzter Tag des Plans (Sonntag der letzten Woche, inkl. Wiederholungen). */
@@ -146,11 +190,11 @@ export function testDates(plan: Plan, settings: Settings, slot: 'start' | 'end')
   const result: ISODate[] = [];
   seq.forEach((s, calendarWeek) => {
     const week = findWeek(plan, schedule[s]);
-    DAY_KEYS.forEach((key, i) => {
+    DAY_KEYS.forEach((key) => {
       if (week.days[key].blocks.some((b) => b.testSlot === slot)) {
-        result.push(addDays(weekStartDate(settings, calendarWeek), i));
+        result.push(sessionDate(settings, calendarWeek, key));
       }
     });
   });
-  return result;
+  return result.sort();
 }

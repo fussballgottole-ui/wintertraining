@@ -245,6 +245,21 @@
                   "note": "Zielecke vorher ansagen"
                 }
               ]
+            },
+            {
+              "title": "Leistenprävention",
+              "kind": "main",
+              "note": "Zusätzlich zum Dienstag – so ist der Copenhagen-Plank 2× pro Woche dran. Dauert ca. 3 Minuten.",
+              "exercises": [
+                {
+                  "id": "copenhagen",
+                  "name": "Copenhagen-Plank Kurzhebel",
+                  "sets": 2,
+                  "durationSec": 15,
+                  "perSide": "pro Seite",
+                  "restSec": 45
+                }
+              ]
             }
           ]
         },
@@ -871,6 +886,21 @@
                   "note": "Zielecke vorher ansagen"
                 }
               ]
+            },
+            {
+              "title": "Leistenprävention",
+              "kind": "main",
+              "note": "Zusätzlich zum Dienstag – so ist der Copenhagen-Plank 2× pro Woche dran. Dauert ca. 3 Minuten.",
+              "exercises": [
+                {
+                  "id": "copenhagen",
+                  "name": "Copenhagen-Plank Kurzhebel",
+                  "sets": 2,
+                  "durationSec": 15,
+                  "perSide": "pro Seite",
+                  "restSec": 45
+                }
+              ]
             }
           ]
         },
@@ -1396,6 +1426,21 @@
                   "load": [
                     "schuss"
                   ]
+                }
+              ]
+            },
+            {
+              "title": "Leistenprävention",
+              "kind": "main",
+              "note": "Zusätzlich zum Dienstag – so ist der Copenhagen-Plank 2× pro Woche dran. Dauert ca. 3 Minuten.",
+              "exercises": [
+                {
+                  "id": "copenhagen",
+                  "name": "Copenhagen-Plank Kurzhebel",
+                  "sets": 2,
+                  "durationSec": 20,
+                  "perSide": "pro Seite",
+                  "restSec": 45
                 }
               ]
             }
@@ -1949,6 +1994,21 @@
                   ]
                 }
               ]
+            },
+            {
+              "title": "Leistenprävention",
+              "kind": "main",
+              "note": "Zusätzlich zum Dienstag – so ist der Copenhagen-Plank 2× pro Woche dran. Dauert ca. 3 Minuten.",
+              "exercises": [
+                {
+                  "id": "copenhagen",
+                  "name": "Copenhagen-Plank Kurzhebel",
+                  "sets": 2,
+                  "durationSec": 20,
+                  "perSide": "pro Seite",
+                  "restSec": 45
+                }
+              ]
             }
           ]
         },
@@ -2460,6 +2520,21 @@
                   "load": [
                     "schuss"
                   ]
+                }
+              ]
+            },
+            {
+              "title": "Leistenprävention",
+              "kind": "main",
+              "note": "Zusätzlich zum Dienstag – so ist der Copenhagen-Plank 2× pro Woche dran. Dauert ca. 3 Minuten.",
+              "exercises": [
+                {
+                  "id": "copenhagen",
+                  "name": "Copenhagen-Plank Kurzhebel",
+                  "sets": 2,
+                  "durationSec": 20,
+                  "perSide": "pro Seite",
+                  "restSec": 45
                 }
               ]
             }
@@ -2983,6 +3058,21 @@
                   "load": [
                     "schuss"
                   ]
+                }
+              ]
+            },
+            {
+              "title": "Leistenprävention",
+              "kind": "main",
+              "note": "Zusätzlich zum Dienstag – so ist der Copenhagen-Plank 2× pro Woche dran. Dauert ca. 3 Minuten.",
+              "exercises": [
+                {
+                  "id": "copenhagen",
+                  "name": "Copenhagen-Plank Kurzhebel",
+                  "sets": 2,
+                  "durationSec": 20,
+                  "perSide": "pro Seite",
+                  "restSec": 45
                 }
               ]
             }

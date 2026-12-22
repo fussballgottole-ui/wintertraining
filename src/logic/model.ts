@@ -17,6 +17,11 @@ export interface Settings {
    * mix = Töne über die Musik, iPhone darf nicht lautlos sein. Fehlt = always.
    */
   soundMode?: 'always' | 'mix';
+  /**
+   * Getauschte Tage innerhalb einer Woche, z. B. ["2026-12-23", "2026-12-24"]:
+   * Die Einheit vom 24. findet am 23. statt und umgekehrt.
+   */
+  swaps?: [ISODate, ISODate][];
 }
 
 export interface Shot {

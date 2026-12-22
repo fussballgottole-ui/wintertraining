@@ -3,7 +3,7 @@ import { DAY_KEYS, DAY_NAMES, type DayKey, type Plan } from '../plan/types';
 import type { ISODate } from './dates';
 import type { SessionLog, Settings } from './model';
 import { computeRates, ratesByPressure, type LevelRates, type Rates } from './quotes';
-import { datesOfWeek, getPlanWeek, type PlanWeek } from './schedule';
+import { datesOfWeek, dayKeyOf, getPlanWeek, sessionDate, type PlanWeek } from './schedule';
 
 export interface Check {
   ok: boolean;
@@ -43,6 +43,12 @@ export function isDone(log: SessionLog | undefined): boolean {
   return Boolean(log?.finishedAt);
 }
 
+/** Wurde für den Tag schon etwas eingetragen (Häkchen, Schüsse, Abschluss, Ersatz)? */
+export function hasLogData(log: SessionLog | undefined): boolean {
+  if (!log) return false;
+  return Boolean(log.finishedAt || log.replacement || log.shots.length > 0 || Object.values(log.doneSets).some((n) => n > 0));
+}
+
 export function logsOfWeek(settings: Settings, calendarWeek: number, logs: Record<ISODate, SessionLog>): SessionLog[] {
   return datesOfWeek(settings, calendarWeek)
     .map((d) => logs[d])
@@ -63,11 +69,12 @@ export function evaluateWeek(
   const finished = today > info.end;
 
   // 1. Alle Einheiten gemacht?
-  const required: RequiredDay[] = DAY_KEYS.flatMap((dayKey, i) =>
-    info.week.days[dayKey].type === rule.requiredSessionType
-      ? [{ dayKey, date: dates[i], done: isDone(logs[dates[i]]) }]
-      : [],
-  );
+  // Getauschte Tage: Die Einheit zählt an dem Tag, an dem sie stattfindet
+  const required: RequiredDay[] = DAY_KEYS.flatMap((key) => {
+    if (info.week.days[key].type !== rule.requiredSessionType) return [];
+    const date = sessionDate(settings, calendarWeek, key);
+    return [{ dayKey: dayKeyOf(date), date, done: isDone(logs[date]) }];
+  });
   const missing = required.filter((r) => !r.done);
   const sessions: Check = {
     ok: missing.length === 0,

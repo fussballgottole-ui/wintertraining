@@ -41,6 +41,14 @@ describe('plan.json', () => {
     expect(reps('W5').sets!).toBeLessThan(reps('W3').sets!);
   });
 
+  it('hat den Copenhagen-Plank 2× pro Woche (Montag und Dienstag)', () => {
+    for (const week of plan.weeks) {
+      for (const day of ['mo', 'di'] as const) {
+        expect(week.days[day].blocks.flatMap((b) => b.exercises).some((e) => e.id === 'copenhagen')).toBe(true);
+      }
+    }
+  });
+
   it('findet Fehler in einem geänderten Plan', () => {
     const broken = clone();
     broken.schedules['6'][5] = 'W9';

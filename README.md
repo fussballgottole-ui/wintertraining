@@ -50,6 +50,9 @@ z. B. beim Handywechsel.
   oder ein Spiel), tippst du auf „Einheit ersetzen“. Das gilt nur für diesen Tag. Die Einheit zählt für die
   Steigerungsregel als erledigt, ihr RPE aber nicht für den Zielbereich. Die Leiste zählt wie immer.
   Die geplanten Übungen lassen sich trotzdem einblenden.
+- **Einheit verschieben:** Eine Einheit mit einem anderen Tag derselben Woche tauschen, z. B. wenn ein
+  Feiertag dazwischenkommt. Die Steigerungsregel und die Testtermine zählen die Einheit dann am neuen Tag.
+  „Tausch rückgängig“ geht, solange noch nichts eingetragen ist.
 - **Schüsse erfassen:** pro Schuss Routine, Zielzone und Tor jeweils mit Ja oder Nein beantworten.
   Nach der dritten Antwort wird der Schuss gespeichert. Nach einem Fehlschuss erscheint 5 s lang der Reset.
   Bei Druckstufe 3–4 sagt die App nach jeder Serie, ob die Challenge geschafft ist.
@@ -107,6 +110,7 @@ Wo der Plan keine genauen Mengen nennt, steht in der App ein Hinweis an der Einh
   Ball Curl (Oberschenkel-Rückseite, wegen der Sprints am Samstag) und Copenhagen-Plank (Leiste). Steigerung
   wie im Plan (Woche 3–4 mehr Wiederholungen, Woche 5 weniger Sätze, Woche 6 2 Sätze). Die früheren
   Kraftübungen und Sprünge am Dienstag stehen in der Git-Historie.
+- Montag: zusätzlich 2 Sätze Copenhagen-Plank am Ende, damit er 2× pro Woche dran ist (Leistenprävention).
 - Der Visualisierungs-Test ist eine Ergänzung (nicht im ursprünglichen Plan): eine Selbsteinschätzung,
   angelehnt an übliche Bereiche der Vorstellungsfähigkeit (Sehen, Bewegungsgefühl, Hören, Kontrolle).
   Er ist kein wissenschaftlich geprüfter Fragebogen. Am wichtigsten ist der eigene Verlauf.

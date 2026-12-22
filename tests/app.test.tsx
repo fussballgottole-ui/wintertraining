@@ -149,6 +149,24 @@ describe('App: eine Einheit komplett protokollieren', () => {
     expect(await screen.findByText(/🔁 Mannschaftstraining/)).toBeTruthy();
   });
 
+  it('verschiebt den Starttest von Heiligabend auf Mittwoch und kann es rückgängig machen', async () => {
+    const user = userEvent.setup();
+    renderApp('#/tag/2026-12-24');
+    await screen.findByText('Starttest');
+    await user.click(screen.getByRole('button', { name: 'Einheit auf einen anderen Tag verschieben' }));
+    await user.click(screen.getByRole('button', { name: /Mi, 23\.12\./ }));
+    await user.click(screen.getByRole('button', { name: 'Tauschen' }));
+
+    expect(await screen.findByText('↔ Einheit verschoben')).toBeTruthy();
+    expect(screen.getByText('Mittwoch, 23. Dezember 2026')).toBeTruthy();
+    expect(screen.getByText('Starttest')).toBeTruthy();
+    expect(stored().settings.swaps).toEqual([['2026-12-24', '2026-12-23']]);
+
+    await user.click(screen.getByRole('button', { name: 'Tausch rückgängig' }));
+    expect(stored().settings.swaps).toEqual([]);
+    expect(await screen.findByText('Erholung + Visualisierung')).toBeTruthy();
+  });
+
   describe('Zeitübung mit Timer', () => {
     afterEach(() => {
       vi.useRealTimers();

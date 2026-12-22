@@ -5,16 +5,18 @@ import { RoutineCard } from '../components/RoutineCard';
 import { Button, Card, LinkButton, PageHeader, Pill, Stat } from '../components/ui';
 import { addDays, formatDayShort, formatFull, formatLong } from '../logic/dates';
 import { groinStatus } from '../logic/groin';
-import { isDone } from '../logic/progression';
+import { hasLogData, isDone } from '../logic/progression';
 import { computeRates, formatPercent } from '../logic/quotes';
-import { getPlanDay } from '../logic/schedule';
+import { datesOfWeek, getPlanDay, sessionKeyOf, swapPartner } from '../logic/schedule';
 import { setCount, shotTarget } from '../plan/plan';
 import type { Exercise } from '../plan/types';
-import { getNow, useToday } from '../router';
+import type { Settings } from '../logic/model';
+import type { WeekTemplate } from '../plan/types';
+import { getNow, navigate, useToday } from '../router';
 import { useStore } from '../store/AppStore';
 
 export function DayScreen({ date }: { date?: string }) {
-  const { plan, data, updateLog } = useStore();
+  const { plan, data, updateLog, updateSettings } = useStore();
   const today = useToday();
   const day = date ?? today;
   const isToday = day === today;
@@ -170,7 +172,38 @@ export function DayScreen({ date }: { date?: string }) {
         </Card>
       )}
 
+      {planDay.swappedWith && (
+        <Card tone="accent" title="↔ Einheit verschoben">
+          <p className="small">
+            Diese Einheit war für {formatDayShort(planDay.swappedWith)} geplant. Dafür ist dort jetzt „{week.days[planDay.dayKey].title}“.
+          </p>
+          {!hasLogData(log) && !hasLogData(data.logs[planDay.swappedWith]) && (
+            <Button
+              small
+              variant="ghost"
+              onClick={() => updateSettings({ swaps: (data.settings.swaps ?? []).filter((p) => !p.includes(day)) })}
+            >
+              Tausch rückgängig
+            </Button>
+          )}
+        </Card>
+      )}
+
       {training && !replaced && !done && <ReplaceSession onReplace={(r) => updateLog(day, (l) => ({ ...l, replacement: r }))} />}
+      {!planDay.swappedWith && !hasLogData(log) && (
+        <MoveSession
+          day={day}
+          settings={data.settings}
+          week={week}
+          calendarWeek={planDay.calendarWeek}
+          blocked={(d) => swapPartner(data.settings, d) !== null || hasLogData(data.logs[d])}
+          onMove={(target) => {
+            const rest = (data.settings.swaps ?? []).filter((p) => !p.includes(day) && !p.includes(target));
+            updateSettings({ swaps: [...rest, [day, target]] });
+            navigate(`/tag/${target}`);
+          }}
+        />
+      )}
 
       {done && log && (
         <Card tone="good" title={log.aborted ? 'Einheit beendet (Leiste) ✓' : 'Einheit erledigt ✓'} action={<a href={`#/tag/${day}/abschluss`}>Bearbeiten</a>}>
@@ -271,6 +304,75 @@ function ReplaceSession({ onReplace }: { onReplace: (r: { title: string; note?: 
           Ersetzen
         </Button>
         <Button variant="ghost" onClick={() => setOpen(false)}>
+          Abbrechen
+        </Button>
+      </div>
+    </Card>
+  );
+}
+
+/** Einheit mit einem anderen Tag derselben Woche tauschen (z. B. wegen Feiertag). */
+function MoveSession({
+  day,
+  settings,
+  week,
+  calendarWeek,
+  blocked,
+  onMove,
+}: {
+  day: string;
+  settings: Settings;
+  week: WeekTemplate;
+  calendarWeek: number;
+  blocked: (date: string) => boolean;
+  onMove: (target: string) => void;
+}) {
+  const [open, setOpen] = useState(false);
+  const [target, setTarget] = useState<string | null>(null);
+  const title = (d: string) => week.days[sessionKeyOf(settings, d)].title;
+  if (!open) {
+    return (
+      <button type="button" className="linkish replace-link" onClick={() => setOpen(true)}>
+        Einheit auf einen anderen Tag verschieben
+      </button>
+    );
+  }
+  const options = datesOfWeek(settings, calendarWeek).filter((d) => d !== day);
+  return (
+    <Card title="Einheit verschieben">
+      <p className="muted small">Die Einheit tauscht mit einem anderen Tag dieser Woche. Die Steigerungsregel zählt sie dann an dem neuen Tag.</p>
+      <ul className="move-options">
+        {options.map((d) => (
+          <li key={d}>
+            <button
+              type="button"
+              className={`move-option ${target === d ? 'move-option--on' : ''}`}
+              disabled={blocked(d)}
+              aria-pressed={target === d}
+              onClick={() => setTarget(d)}
+            >
+              <strong>{formatDayShort(d)}</strong> <span className="muted small">{title(d)}</span>
+              {blocked(d) && <span className="muted small"> · schon eingetragen oder getauscht</span>}
+            </button>
+          </li>
+        ))}
+      </ul>
+      {target && (
+        <p className="small">
+          „{title(day)}“ kommt auf <strong>{formatDayShort(target)}</strong> – dafür ist am {formatDayShort(day)} „{title(target)}“.
+        </p>
+      )}
+      <div className="row">
+        <Button variant="primary" disabled={!target} onClick={() => target && onMove(target)}>
+          Tauschen
+        </Button>
+        <Button
+          variant="ghost"
+          onClick={() => {
+            setOpen(false);
+            setTarget(null);
+          }}
+        >
           Abbrechen
         </Button>
       </div>

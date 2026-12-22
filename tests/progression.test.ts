@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { evaluateWeek, verdictText } from '../src/logic/progression';
+import { evaluateWeek, hasLogData, verdictText } from '../src/logic/progression';
 import type { Plan } from '../src/plan/types';
 import { log, plan, settings6, shot, toRecord } from './helpers';
 
@@ -121,6 +121,28 @@ describe('Einheit ersetzt (z. B. Mannschaftstraining)', () => {
     const week2 = evaluateWeek(plan, settings6, 1, toRecord(logs), '2027-01-04')!;
     expect(week2.required.map((r) => r.dayKey)).toEqual(['mo', 'di', 'do', 'sa']);
     expect(week2.sessions.ok).toBe(false);
+  });
+});
+
+describe('Getauschte Tage', () => {
+  it('zählt die Einheit an dem Tag, an dem sie stattfindet', () => {
+    const swapped = { ...settings6, swaps: [['2026-12-24', '2026-12-23']] as [string, string][] };
+    const logs = ['2026-12-21', '2026-12-22', '2026-12-23', '2026-12-26'].map((d) => log(d, { rpe: 7 }, swapped));
+    const ev = evaluateWeek(plan, swapped, 0, toRecord(logs), AFTER_W1)!;
+    expect(ev.required.map((r) => [r.dayKey, r.date])).toEqual([
+      ['mo', '2026-12-21'],
+      ['di', '2026-12-22'],
+      ['mi', '2026-12-23'],
+      ['sa', '2026-12-26'],
+    ]);
+    expect(ev.verdict).toBe('progress');
+  });
+
+  it('erkennt, ob für einen Tag schon etwas eingetragen ist', () => {
+    expect(hasLogData(undefined)).toBe(false);
+    expect(hasLogData(log('2026-12-21', { finishedAt: undefined, doneSets: { a: 0 } }))).toBe(false);
+    expect(hasLogData(log('2026-12-21', { finishedAt: undefined, doneSets: { a: 1 } }))).toBe(true);
+    expect(hasLogData(log('2026-12-21'))).toBe(true);
   });
 });
 
