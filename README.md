@@ -101,7 +101,11 @@ Wo der Plan keine genauen Mengen nennt, steht in der App ein Hinweis an der Einh
 - Der Starttest liegt am Donnerstag von Woche 1 vor dem normalen Programm.
 - Für die Steigerungsregel zählen die Trainingstage (Mo, Di, Do, Sa) als „alle Einheiten“.
   RPE: jede Einheit muss im Zielbereich liegen (`progressionRule.rpeCheck`, alternativ `"average"`).
-- Pausen, die der Plan nicht nennt (z. B. Plank), sind leer gelassen.
+- Pausen, die der Plan nicht nennt, sind leer gelassen.
+- Dienstag (Fitnessstudio): auf Wunsch andere Übungen als im ursprünglichen Plan, aber mit gleicher
+  Struktur und Steigerung (Beinpresse, Trap-Bar-Kreuzheben, Bulgarische Split-Kniebeuge, Nordic Curl,
+  Schrägbankdrücken, Latzug, Pallof-Press, Dead Bug; Sprünge nur in Woche 3–5). Der Copenhagen-Plank
+  bleibt. Die alten Übungen stehen in der Git-Historie.
 - Der Visualisierungs-Test ist eine Ergänzung (nicht im ursprünglichen Plan): eine Selbsteinschätzung,
   angelehnt an übliche Bereiche der Vorstellungsfähigkeit (Sehen, Bewegungsgefühl, Hören, Kontrolle).
   Er ist kein wissenschaftlich geprüfter Fragebogen. Am wichtigsten ist der eigene Verlauf.

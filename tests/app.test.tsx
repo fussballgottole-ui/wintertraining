@@ -130,7 +130,7 @@ describe('App: eine Einheit komplett protokollieren', () => {
     await user.click(screen.getByRole('button', { name: 'Ersetzen' }));
 
     expect(await screen.findByText('🔁 Heute: Mannschaftstraining (Halle)')).toBeTruthy();
-    expect(screen.queryByText('Goblet-Kniebeuge')).toBeNull(); // geplante Übungen eingeklappt
+    expect(screen.queryByText('Beinpresse')).toBeNull(); // geplante Übungen eingeklappt
     await user.click(screen.getByRole('button', { name: 'Geplante Übungen trotzdem anzeigen' }));
     expect(screen.getByText('Copenhagen-Plank Kurzhebel')).toBeTruthy();
 

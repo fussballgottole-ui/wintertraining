@@ -24,6 +24,19 @@ describe('plan.json', () => {
     }
   });
 
+  it('hält am Dienstag die Regeln des Plans ein (Copenhagen immer, Sprünge nur Woche 3–5, Woche 6 nur 2 Sätze)', () => {
+    const jumps = ['weitsprung', 'hops'];
+    for (const week of plan.weeks) {
+      const exercises = week.days.di.blocks.flatMap((b) => b.exercises);
+      const ids = exercises.map((e) => e.id);
+      expect(ids).toContain('copenhagen');
+      expect(ids.some((id) => jumps.includes(id))).toBe(['W3', 'W4', 'W5'].includes(week.id));
+      if (week.id === 'W6') {
+        for (const e of exercises.filter((e) => e.sets !== undefined && e.id !== 'copenhagen')) expect(e.sets).toBeLessThanOrEqual(2);
+      }
+    }
+  });
+
   it('findet Fehler in einem geänderten Plan', () => {
     const broken = clone();
     broken.schedules['6'][5] = 'W9';

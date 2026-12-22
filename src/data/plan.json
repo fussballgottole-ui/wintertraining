@@ -279,48 +279,53 @@
               "note": "Last so wählen, dass noch 3–4 Wiederholungen übrig wären.",
               "exercises": [
                 {
-                  "id": "kniebeuge",
-                  "name": "Goblet-Kniebeuge",
+                  "id": "beinpresse",
+                  "name": "Beinpresse",
                   "sets": 3,
                   "reps": 8,
-                  "restSec": 90
+                  "restSec": 90,
+                  "note": "Füße schulterbreit, Knie zeigen in Richtung Zehen. Ohne Beinpresse: Goblet-Kniebeuge."
                 },
                 {
-                  "id": "rdl",
-                  "name": "Rumänisches Kreuzheben mit Kurzhanteln",
+                  "id": "trapbar",
+                  "name": "Trap-Bar-Kreuzheben",
                   "sets": 3,
                   "reps": 8,
-                  "restSec": 90
+                  "restSec": 90,
+                  "note": "Rücken gerade, aus den Beinen drücken. Ohne Trap-Bar: Kreuzheben mit zwei Kurzhanteln."
                 },
                 {
-                  "id": "ausfallschritt",
-                  "name": "Ausfallschritt rückwärts",
+                  "id": "bulgarisch",
+                  "name": "Bulgarische Split-Kniebeuge (Kurzhanteln)",
                   "sets": 3,
                   "reps": 8,
+                  "restSec": 60,
                   "perSide": "pro Bein",
-                  "restSec": 60
+                  "note": "Hinterer Fuß auf der Bank, vorderes Knie stabil über dem Fuß. Anfangs ohne Gewicht."
                 },
                 {
-                  "id": "hipthrust",
-                  "name": "Hip Thrust",
-                  "sets": 3,
-                  "reps": 10,
-                  "restSec": 60
+                  "id": "nordic",
+                  "name": "Nordic Hamstring Curl",
+                  "sets": 2,
+                  "reps": 5,
+                  "restSec": 90,
+                  "note": "Beim ersten Mal nur 2 × 3 – Muskelkater in den ersten Tagen ist normal. Knie auf einer Matte, Füße fixiert (Partner oder Polster). Langsam nach vorn ablassen, mit den Händen abfangen. Ohne Partner: Beinbeuger-Maschine 3 × 10."
                 },
                 {
-                  "id": "bank",
-                  "name": "Kurzhantel-Bankdrücken oder Liegestütz",
+                  "id": "schraegbank",
+                  "name": "Kurzhantel-Schrägbankdrücken",
                   "sets": 3,
                   "reps": "8–10",
-                  "restSec": 60
+                  "restSec": 60,
+                  "note": "Bank auf ca. 30°. Alternative: Liegestütz mit erhöhten Füßen."
                 },
                 {
-                  "id": "rudern",
-                  "name": "Einarmiges Rudern",
+                  "id": "latzug",
+                  "name": "Latzug zur Brust",
                   "sets": 3,
                   "reps": 10,
-                  "perSide": "pro Seite",
-                  "restSec": 60
+                  "restSec": 60,
+                  "note": "Brust raus, Ellbogen nach unten ziehen. Alternative: Klimmzüge mit Band."
                 }
               ]
             },
@@ -329,17 +334,20 @@
               "kind": "main",
               "exercises": [
                 {
-                  "id": "plank",
-                  "name": "Plank",
+                  "id": "pallof",
+                  "name": "Pallof-Press am Kabelzug",
                   "sets": 3,
-                  "durationSec": 30
+                  "reps": 10,
+                  "perSide": "pro Seite",
+                  "note": "Seitlich zum Kabel stehen, Griff vor der Brust nach vorn drücken, ohne dass der Oberkörper mitdreht. Alternative: mit Widerstandsband."
                 },
                 {
-                  "id": "seitstuetz",
-                  "name": "Seitstütz",
+                  "id": "deadbug",
+                  "name": "Dead Bug",
                   "sets": 3,
-                  "durationSec": 20,
-                  "perSide": "pro Seite"
+                  "reps": 8,
+                  "perSide": "pro Seite",
+                  "note": "Rücken bleibt am Boden, Arm und Gegenbein langsam strecken."
                 },
                 {
                   "id": "copenhagen",
@@ -347,7 +355,8 @@
                   "sets": 3,
                   "durationSec": 15,
                   "perSide": "pro Seite",
-                  "restSec": 45
+                  "restSec": 45,
+                  "note": "Leistenprävention – bleibt fester Teil des Plans."
                 }
               ]
             }
@@ -924,48 +933,53 @@
               "note": "Last so wählen, dass noch 3–4 Wiederholungen übrig wären.",
               "exercises": [
                 {
-                  "id": "kniebeuge",
-                  "name": "Goblet-Kniebeuge",
+                  "id": "beinpresse",
+                  "name": "Beinpresse",
                   "sets": 3,
                   "reps": 8,
-                  "restSec": 90
+                  "restSec": 90,
+                  "note": "Füße schulterbreit, Knie zeigen in Richtung Zehen. Ohne Beinpresse: Goblet-Kniebeuge."
                 },
                 {
-                  "id": "rdl",
-                  "name": "Rumänisches Kreuzheben mit Kurzhanteln",
+                  "id": "trapbar",
+                  "name": "Trap-Bar-Kreuzheben",
                   "sets": 3,
                   "reps": 8,
-                  "restSec": 90
+                  "restSec": 90,
+                  "note": "Rücken gerade, aus den Beinen drücken. Ohne Trap-Bar: Kreuzheben mit zwei Kurzhanteln."
                 },
                 {
-                  "id": "ausfallschritt",
-                  "name": "Ausfallschritt rückwärts",
+                  "id": "bulgarisch",
+                  "name": "Bulgarische Split-Kniebeuge (Kurzhanteln)",
                   "sets": 3,
                   "reps": 8,
+                  "restSec": 60,
                   "perSide": "pro Bein",
-                  "restSec": 60
+                  "note": "Hinterer Fuß auf der Bank, vorderes Knie stabil über dem Fuß. Anfangs ohne Gewicht."
                 },
                 {
-                  "id": "hipthrust",
-                  "name": "Hip Thrust",
-                  "sets": 3,
-                  "reps": 10,
-                  "restSec": 60
+                  "id": "nordic",
+                  "name": "Nordic Hamstring Curl",
+                  "sets": 2,
+                  "reps": 5,
+                  "restSec": 90,
+                  "note": "Beim ersten Mal nur 2 × 3 – Muskelkater in den ersten Tagen ist normal. Knie auf einer Matte, Füße fixiert (Partner oder Polster). Langsam nach vorn ablassen, mit den Händen abfangen. Ohne Partner: Beinbeuger-Maschine 3 × 10."
                 },
                 {
-                  "id": "bank",
-                  "name": "Kurzhantel-Bankdrücken oder Liegestütz",
+                  "id": "schraegbank",
+                  "name": "Kurzhantel-Schrägbankdrücken",
                   "sets": 3,
                   "reps": "8–10",
-                  "restSec": 60
+                  "restSec": 60,
+                  "note": "Bank auf ca. 30°. Alternative: Liegestütz mit erhöhten Füßen."
                 },
                 {
-                  "id": "rudern",
-                  "name": "Einarmiges Rudern",
+                  "id": "latzug",
+                  "name": "Latzug zur Brust",
                   "sets": 3,
                   "reps": 10,
-                  "perSide": "pro Seite",
-                  "restSec": 60
+                  "restSec": 60,
+                  "note": "Brust raus, Ellbogen nach unten ziehen. Alternative: Klimmzüge mit Band."
                 }
               ]
             },
@@ -974,17 +988,20 @@
               "kind": "main",
               "exercises": [
                 {
-                  "id": "plank",
-                  "name": "Plank",
+                  "id": "pallof",
+                  "name": "Pallof-Press am Kabelzug",
                   "sets": 3,
-                  "durationSec": 30
+                  "reps": 10,
+                  "perSide": "pro Seite",
+                  "note": "Seitlich zum Kabel stehen, Griff vor der Brust nach vorn drücken, ohne dass der Oberkörper mitdreht. Alternative: mit Widerstandsband."
                 },
                 {
-                  "id": "seitstuetz",
-                  "name": "Seitstütz",
+                  "id": "deadbug",
+                  "name": "Dead Bug",
                   "sets": 3,
-                  "durationSec": 20,
-                  "perSide": "pro Seite"
+                  "reps": 8,
+                  "perSide": "pro Seite",
+                  "note": "Rücken bleibt am Boden, Arm und Gegenbein langsam strecken."
                 },
                 {
                   "id": "copenhagen",
@@ -992,7 +1009,8 @@
                   "sets": 3,
                   "durationSec": 15,
                   "perSide": "pro Seite",
-                  "restSec": 45
+                  "restSec": 45,
+                  "note": "Leistenprävention – bleibt fester Teil des Plans."
                 }
               ]
             }
@@ -1470,55 +1488,61 @@
               "note": "Last so wählen, dass noch 2–3 Wiederholungen übrig wären.",
               "exercises": [
                 {
-                  "id": "kniebeuge",
-                  "name": "Goblet-Kniebeuge",
+                  "id": "beinpresse",
+                  "name": "Beinpresse",
                   "sets": 4,
                   "reps": 6,
-                  "restSec": 90
+                  "restSec": 90,
+                  "note": "Füße schulterbreit, Knie zeigen in Richtung Zehen. Ohne Beinpresse: Goblet-Kniebeuge."
                 },
                 {
-                  "id": "rdl",
-                  "name": "Rumänisches Kreuzheben mit Kurzhanteln",
+                  "id": "trapbar",
+                  "name": "Trap-Bar-Kreuzheben",
                   "sets": 4,
                   "reps": 6,
-                  "restSec": 90
+                  "restSec": 90,
+                  "note": "Rücken gerade, aus den Beinen drücken. Ohne Trap-Bar: Kreuzheben mit zwei Kurzhanteln."
                 },
                 {
-                  "id": "ausfallschritt",
-                  "name": "Ausfallschritt rückwärts",
+                  "id": "bulgarisch",
+                  "name": "Bulgarische Split-Kniebeuge (Kurzhanteln)",
                   "sets": 3,
                   "reps": 8,
+                  "restSec": 60,
                   "perSide": "pro Bein",
-                  "restSec": 60
+                  "note": "Hinterer Fuß auf der Bank, vorderes Knie stabil über dem Fuß. Anfangs ohne Gewicht."
                 },
                 {
-                  "id": "hipthrust",
-                  "name": "Hip Thrust",
+                  "id": "nordic",
+                  "name": "Nordic Hamstring Curl",
+                  "sets": 3,
+                  "reps": 6,
+                  "restSec": 90,
+                  "note": "Knie auf einer Matte, Füße fixiert (Partner oder Polster). Langsam nach vorn ablassen, mit den Händen abfangen. Ohne Partner: Beinbeuger-Maschine 3 × 10."
+                },
+                {
+                  "id": "schraegbank",
+                  "name": "Kurzhantel-Schrägbankdrücken",
                   "sets": 3,
                   "reps": 8,
-                  "restSec": 60
+                  "restSec": 60,
+                  "note": "Bank auf ca. 30°. Alternative: Liegestütz mit erhöhten Füßen."
                 },
                 {
-                  "id": "bank",
-                  "name": "Kurzhantel-Bankdrücken oder Liegestütz",
+                  "id": "latzug",
+                  "name": "Latzug zur Brust",
                   "sets": 3,
                   "reps": 8,
-                  "restSec": 60
+                  "restSec": 60,
+                  "note": "Brust raus, Ellbogen nach unten ziehen. Alternative: Klimmzüge mit Band."
                 },
                 {
-                  "id": "rudern",
-                  "name": "Einarmiges Rudern",
-                  "sets": 3,
-                  "reps": 8,
-                  "perSide": "pro Seite",
-                  "restSec": 60
-                },
-                {
-                  "id": "boxsprung",
-                  "name": "Boxsprünge auf 30–40 cm",
+                  "id": "weitsprung",
+                  "name": "Standweitsprung",
                   "sets": 3,
                   "reps": 5,
-                  "restSec": 90
+                  "restSec": 90,
+                  "note": "Explosiv abspringen, weich und stabil landen. Erst nach den Kraftübungen."
                 }
               ]
             },
@@ -1527,17 +1551,20 @@
               "kind": "main",
               "exercises": [
                 {
-                  "id": "plank",
-                  "name": "Plank",
+                  "id": "pallof",
+                  "name": "Pallof-Press am Kabelzug",
                   "sets": 3,
-                  "durationSec": 30
+                  "reps": 10,
+                  "perSide": "pro Seite",
+                  "note": "Seitlich zum Kabel stehen, Griff vor der Brust nach vorn drücken, ohne dass der Oberkörper mitdreht. Alternative: mit Widerstandsband."
                 },
                 {
-                  "id": "seitstuetz",
-                  "name": "Seitstütz",
+                  "id": "deadbug",
+                  "name": "Dead Bug",
                   "sets": 3,
-                  "durationSec": 20,
-                  "perSide": "pro Seite"
+                  "reps": 8,
+                  "perSide": "pro Seite",
+                  "note": "Rücken bleibt am Boden, Arm und Gegenbein langsam strecken."
                 },
                 {
                   "id": "copenhagen",
@@ -1545,7 +1572,8 @@
                   "sets": 3,
                   "durationSec": 20,
                   "perSide": "pro Seite",
-                  "restSec": 45
+                  "restSec": 45,
+                  "note": "Leistenprävention – bleibt fester Teil des Plans."
                 }
               ]
             }
@@ -2047,55 +2075,61 @@
               "note": "Last so wählen, dass noch 2–3 Wiederholungen übrig wären.",
               "exercises": [
                 {
-                  "id": "kniebeuge",
-                  "name": "Goblet-Kniebeuge",
+                  "id": "beinpresse",
+                  "name": "Beinpresse",
                   "sets": 4,
                   "reps": 6,
-                  "restSec": 90
+                  "restSec": 90,
+                  "note": "Füße schulterbreit, Knie zeigen in Richtung Zehen. Ohne Beinpresse: Goblet-Kniebeuge."
                 },
                 {
-                  "id": "rdl",
-                  "name": "Rumänisches Kreuzheben mit Kurzhanteln",
+                  "id": "trapbar",
+                  "name": "Trap-Bar-Kreuzheben",
                   "sets": 4,
                   "reps": 6,
-                  "restSec": 90
+                  "restSec": 90,
+                  "note": "Rücken gerade, aus den Beinen drücken. Ohne Trap-Bar: Kreuzheben mit zwei Kurzhanteln."
                 },
                 {
-                  "id": "ausfallschritt",
-                  "name": "Ausfallschritt rückwärts",
+                  "id": "bulgarisch",
+                  "name": "Bulgarische Split-Kniebeuge (Kurzhanteln)",
                   "sets": 3,
                   "reps": 8,
+                  "restSec": 60,
                   "perSide": "pro Bein",
-                  "restSec": 60
+                  "note": "Hinterer Fuß auf der Bank, vorderes Knie stabil über dem Fuß. Anfangs ohne Gewicht."
                 },
                 {
-                  "id": "hipthrust",
-                  "name": "Hip Thrust",
+                  "id": "nordic",
+                  "name": "Nordic Hamstring Curl",
+                  "sets": 3,
+                  "reps": 6,
+                  "restSec": 90,
+                  "note": "Knie auf einer Matte, Füße fixiert (Partner oder Polster). Langsam nach vorn ablassen, mit den Händen abfangen. Ohne Partner: Beinbeuger-Maschine 3 × 10."
+                },
+                {
+                  "id": "schraegbank",
+                  "name": "Kurzhantel-Schrägbankdrücken",
                   "sets": 3,
                   "reps": 8,
-                  "restSec": 60
+                  "restSec": 60,
+                  "note": "Bank auf ca. 30°. Alternative: Liegestütz mit erhöhten Füßen."
                 },
                 {
-                  "id": "bank",
-                  "name": "Kurzhantel-Bankdrücken oder Liegestütz",
+                  "id": "latzug",
+                  "name": "Latzug zur Brust",
                   "sets": 3,
                   "reps": 8,
-                  "restSec": 60
+                  "restSec": 60,
+                  "note": "Brust raus, Ellbogen nach unten ziehen. Alternative: Klimmzüge mit Band."
                 },
                 {
-                  "id": "rudern",
-                  "name": "Einarmiges Rudern",
-                  "sets": 3,
-                  "reps": 8,
-                  "perSide": "pro Seite",
-                  "restSec": 60
-                },
-                {
-                  "id": "boxsprung",
-                  "name": "Boxsprünge auf 30–40 cm",
+                  "id": "weitsprung",
+                  "name": "Standweitsprung",
                   "sets": 3,
                   "reps": 5,
-                  "restSec": 90
+                  "restSec": 90,
+                  "note": "Explosiv abspringen, weich und stabil landen. Erst nach den Kraftübungen."
                 }
               ]
             },
@@ -2104,17 +2138,20 @@
               "kind": "main",
               "exercises": [
                 {
-                  "id": "plank",
-                  "name": "Plank",
+                  "id": "pallof",
+                  "name": "Pallof-Press am Kabelzug",
                   "sets": 3,
-                  "durationSec": 30
+                  "reps": 10,
+                  "perSide": "pro Seite",
+                  "note": "Seitlich zum Kabel stehen, Griff vor der Brust nach vorn drücken, ohne dass der Oberkörper mitdreht. Alternative: mit Widerstandsband."
                 },
                 {
-                  "id": "seitstuetz",
-                  "name": "Seitstütz",
+                  "id": "deadbug",
+                  "name": "Dead Bug",
                   "sets": 3,
-                  "durationSec": 20,
-                  "perSide": "pro Seite"
+                  "reps": 8,
+                  "perSide": "pro Seite",
+                  "note": "Rücken bleibt am Boden, Arm und Gegenbein langsam strecken."
                 },
                 {
                   "id": "copenhagen",
@@ -2122,7 +2159,8 @@
                   "sets": 3,
                   "durationSec": 20,
                   "perSide": "pro Seite",
-                  "restSec": 45
+                  "restSec": 45,
+                  "note": "Leistenprävention – bleibt fester Teil des Plans."
                 }
               ]
             }
@@ -2560,7 +2598,7 @@
           "type": "training",
           "durationMin": "50–60",
           "notes": [
-            "Kraft wie Phase 2 mit ca. einem Drittel weniger Sätzen."
+            "Kraft mit ca. einem Drittel weniger Sätzen."
           ],
           "blocks": [
             {
@@ -2589,61 +2627,70 @@
               "note": "Last so wählen, dass noch 2–3 Wiederholungen übrig wären.",
               "exercises": [
                 {
-                  "id": "kniebeuge",
-                  "name": "Goblet-Kniebeuge",
+                  "id": "beinpresse",
+                  "name": "Beinpresse",
                   "sets": 3,
                   "reps": 6,
-                  "restSec": 90
+                  "restSec": 90,
+                  "note": "Füße schulterbreit, Knie zeigen in Richtung Zehen. Ohne Beinpresse: Goblet-Kniebeuge."
                 },
                 {
-                  "id": "rdl",
-                  "name": "Rumänisches Kreuzheben mit Kurzhanteln",
+                  "id": "trapbar",
+                  "name": "Trap-Bar-Kreuzheben",
                   "sets": 3,
                   "reps": 6,
-                  "restSec": 90
+                  "restSec": 90,
+                  "note": "Rücken gerade, aus den Beinen drücken. Ohne Trap-Bar: Kreuzheben mit zwei Kurzhanteln."
                 },
                 {
-                  "id": "ausfallschritt",
-                  "name": "Ausfallschritt rückwärts",
+                  "id": "bulgarisch",
+                  "name": "Bulgarische Split-Kniebeuge (Kurzhanteln)",
                   "sets": 2,
                   "reps": 8,
+                  "restSec": 60,
                   "perSide": "pro Bein",
-                  "restSec": 60
+                  "note": "Hinterer Fuß auf der Bank, vorderes Knie stabil über dem Fuß. Anfangs ohne Gewicht."
                 },
                 {
-                  "id": "hipthrust",
-                  "name": "Hip Thrust",
+                  "id": "nordic",
+                  "name": "Nordic Hamstring Curl",
+                  "sets": 2,
+                  "reps": 6,
+                  "restSec": 90,
+                  "note": "Knie auf einer Matte, Füße fixiert (Partner oder Polster). Langsam nach vorn ablassen, mit den Händen abfangen. Ohne Partner: Beinbeuger-Maschine 3 × 10."
+                },
+                {
+                  "id": "schraegbank",
+                  "name": "Kurzhantel-Schrägbankdrücken",
                   "sets": 2,
                   "reps": 8,
-                  "restSec": 60
+                  "restSec": 60,
+                  "note": "Bank auf ca. 30°. Alternative: Liegestütz mit erhöhten Füßen."
                 },
                 {
-                  "id": "bank",
-                  "name": "Kurzhantel-Bankdrücken oder Liegestütz",
+                  "id": "latzug",
+                  "name": "Latzug zur Brust",
                   "sets": 2,
                   "reps": 8,
-                  "restSec": 60
+                  "restSec": 60,
+                  "note": "Brust raus, Ellbogen nach unten ziehen. Alternative: Klimmzüge mit Band."
                 },
                 {
-                  "id": "rudern",
-                  "name": "Einarmiges Rudern",
-                  "sets": 2,
-                  "reps": 8,
-                  "perSide": "pro Seite",
-                  "restSec": 60
-                },
-                {
-                  "id": "boxsprung",
-                  "name": "Boxsprünge auf 30–40 cm",
+                  "id": "weitsprung",
+                  "name": "Standweitsprung",
                   "sets": 3,
                   "reps": 6,
-                  "restSec": 90
+                  "restSec": 90,
+                  "note": "Explosiv abspringen, weich und stabil landen."
                 },
                 {
-                  "id": "hocksprung",
-                  "name": "Hocksprung",
+                  "id": "hops",
+                  "name": "Einbeinige Hops vorwärts",
                   "sets": 3,
-                  "reps": 5
+                  "reps": 4,
+                  "restSec": 60,
+                  "perSide": "pro Bein",
+                  "note": "Kurze Hops, jede Landung 2 s halten."
                 }
               ]
             },
@@ -2652,17 +2699,20 @@
               "kind": "main",
               "exercises": [
                 {
-                  "id": "plank",
-                  "name": "Plank",
+                  "id": "pallof",
+                  "name": "Pallof-Press am Kabelzug",
                   "sets": 3,
-                  "durationSec": 30
+                  "reps": 10,
+                  "perSide": "pro Seite",
+                  "note": "Seitlich zum Kabel stehen, Griff vor der Brust nach vorn drücken, ohne dass der Oberkörper mitdreht. Alternative: mit Widerstandsband."
                 },
                 {
-                  "id": "seitstuetz",
-                  "name": "Seitstütz",
+                  "id": "deadbug",
+                  "name": "Dead Bug",
                   "sets": 3,
-                  "durationSec": 20,
-                  "perSide": "pro Seite"
+                  "reps": 8,
+                  "perSide": "pro Seite",
+                  "note": "Rücken bleibt am Boden, Arm und Gegenbein langsam strecken."
                 },
                 {
                   "id": "copenhagen",
@@ -2670,7 +2720,8 @@
                   "sets": 3,
                   "durationSec": 20,
                   "perSide": "pro Seite",
-                  "restSec": 45
+                  "restSec": 45,
+                  "note": "Leistenprävention – bleibt fester Teil des Plans."
                 }
               ]
             }
@@ -3145,48 +3196,53 @@
               "kind": "main",
               "exercises": [
                 {
-                  "id": "kniebeuge",
-                  "name": "Goblet-Kniebeuge",
+                  "id": "beinpresse",
+                  "name": "Beinpresse",
                   "sets": 2,
                   "reps": 6,
-                  "restSec": 90
+                  "restSec": 90,
+                  "note": "Füße schulterbreit, Knie zeigen in Richtung Zehen. Ohne Beinpresse: Goblet-Kniebeuge."
                 },
                 {
-                  "id": "rdl",
-                  "name": "Rumänisches Kreuzheben mit Kurzhanteln",
+                  "id": "trapbar",
+                  "name": "Trap-Bar-Kreuzheben",
                   "sets": 2,
                   "reps": 6,
-                  "restSec": 90
+                  "restSec": 90,
+                  "note": "Rücken gerade, aus den Beinen drücken. Ohne Trap-Bar: Kreuzheben mit zwei Kurzhanteln."
                 },
                 {
-                  "id": "ausfallschritt",
-                  "name": "Ausfallschritt rückwärts",
+                  "id": "bulgarisch",
+                  "name": "Bulgarische Split-Kniebeuge (Kurzhanteln)",
                   "sets": 2,
                   "reps": 8,
+                  "restSec": 60,
                   "perSide": "pro Bein",
-                  "restSec": 60
+                  "note": "Hinterer Fuß auf der Bank, vorderes Knie stabil über dem Fuß. Anfangs ohne Gewicht."
                 },
                 {
-                  "id": "hipthrust",
-                  "name": "Hip Thrust",
+                  "id": "nordic",
+                  "name": "Nordic Hamstring Curl",
                   "sets": 2,
-                  "reps": 8,
-                  "restSec": 60
+                  "reps": 5,
+                  "restSec": 90,
+                  "note": "Knie auf einer Matte, Füße fixiert (Partner oder Polster). Langsam nach vorn ablassen, mit den Händen abfangen. Ohne Partner: Beinbeuger-Maschine 3 × 10."
                 },
                 {
-                  "id": "bank",
-                  "name": "Kurzhantel-Bankdrücken oder Liegestütz",
+                  "id": "schraegbank",
+                  "name": "Kurzhantel-Schrägbankdrücken",
                   "sets": 2,
                   "reps": 8,
-                  "restSec": 60
+                  "restSec": 60,
+                  "note": "Bank auf ca. 30°. Alternative: Liegestütz mit erhöhten Füßen."
                 },
                 {
-                  "id": "rudern",
-                  "name": "Einarmiges Rudern",
+                  "id": "latzug",
+                  "name": "Latzug zur Brust",
                   "sets": 2,
                   "reps": 8,
-                  "perSide": "pro Seite",
-                  "restSec": 60
+                  "restSec": 60,
+                  "note": "Brust raus, Ellbogen nach unten ziehen. Alternative: Klimmzüge mit Band."
                 }
               ]
             },
@@ -3195,17 +3251,20 @@
               "kind": "main",
               "exercises": [
                 {
-                  "id": "plank",
-                  "name": "Plank",
+                  "id": "pallof",
+                  "name": "Pallof-Press am Kabelzug",
                   "sets": 2,
-                  "durationSec": 30
+                  "reps": 10,
+                  "perSide": "pro Seite",
+                  "note": "Seitlich zum Kabel stehen, Griff vor der Brust nach vorn drücken, ohne dass der Oberkörper mitdreht. Alternative: mit Widerstandsband."
                 },
                 {
-                  "id": "seitstuetz",
-                  "name": "Seitstütz",
+                  "id": "deadbug",
+                  "name": "Dead Bug",
                   "sets": 2,
-                  "durationSec": 20,
-                  "perSide": "pro Seite"
+                  "reps": 8,
+                  "perSide": "pro Seite",
+                  "note": "Rücken bleibt am Boden, Arm und Gegenbein langsam strecken."
                 },
                 {
                   "id": "copenhagen",
@@ -3213,7 +3272,8 @@
                   "sets": 3,
                   "durationSec": 20,
                   "perSide": "pro Seite",
-                  "restSec": 45
+                  "restSec": 45,
+                  "note": "Leistenprävention – bleibt fester Teil des Plans."
                 }
               ]
             }
