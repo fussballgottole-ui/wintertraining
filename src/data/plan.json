@@ -253,7 +253,7 @@
           "type": "training",
           "durationMin": "40–45",
           "notes": [
-            "Rumpf-Training nach deinen Videos. Erst sauber, dann schnell."
+            "4 Übungen aus deinen Videos + Ball Curl und Copenhagen-Plank. Erst sauber, dann schnell."
           ],
           "blocks": [
             {
@@ -281,6 +281,22 @@
               "kind": "main",
               "exercises": [
                 {
+                  "id": "rotslam",
+                  "name": "Medizinball-Rotations-Slams",
+                  "sets": 3,
+                  "reps": 10,
+                  "restSec": 45,
+                  "note": "Kniestand oder Stand. Ball über die Schulter diagonal neben dir auf den Boden werfen, Seiten abwechseln. Die Kraft kommt aus der Drehung – wie beim Schuss. Ohne Slamball: Holzhacker am Kabelzug."
+                },
+                {
+                  "id": "ballcurl",
+                  "name": "Ball Curl (Beinbeuger mit Gymnastikball)",
+                  "sets": 3,
+                  "reps": 10,
+                  "restSec": 60,
+                  "note": "Rückenlage, Fersen auf dem Ball, Hüfte hochdrücken und oben lassen. Ball zum Po rollen, langsam zurück. Schützt die Oberschenkel-Rückseite bei Sprints."
+                },
+                {
                   "id": "pullthrough",
                   "name": "Kettlebell Pull-Through im Stütz",
                   "sets": 3,
@@ -288,14 +304,6 @@
                   "restSec": 45,
                   "perSide": "pro Seite",
                   "note": "Liegestützposition, Kettlebell neben dir. Mit der freien Hand unter dem Körper auf die andere Seite ziehen. Hüfte bleibt ruhig und tief. Füße breiter = leichter. Ohne Kettlebell: Kurzhantel."
-                },
-                {
-                  "id": "russian",
-                  "name": "Russian Twists mit Medizinball",
-                  "sets": 3,
-                  "reps": 10,
-                  "restSec": 45,
-                  "note": "Sitzen, Oberkörper leicht zurück, Rücken lang. Ball von Seite zu Seite, Drehung aus dem Oberkörper. Zählen: jede Seite = 1. Schwerer: Füße hoch. Ohne Medizinball: Hantelscheibe."
                 },
                 {
                   "id": "rollout",
@@ -306,21 +314,12 @@
                   "note": "Knie auf der Matte, Unterarme auf dem Gymnastikball. Ball nach vorn rollen, bis der Körper fast gestreckt ist, und zurück. Bauch fest, kein Hohlkreuz."
                 },
                 {
-                  "id": "threadneedle",
-                  "name": "Thread the Needle (Seitstütz mit Rotation)",
-                  "sets": 3,
-                  "reps": 8,
-                  "restSec": 45,
-                  "perSide": "pro Seite",
-                  "note": "Seitstütz auf Unterarm oder Hand, Hüfte oben. Oberen Arm unter dem Körper durchfädeln und wieder zur Decke strecken."
-                },
-                {
-                  "id": "rotslam",
-                  "name": "Medizinball-Rotations-Slams",
+                  "id": "russian",
+                  "name": "Russian Twists mit Medizinball",
                   "sets": 3,
                   "reps": 10,
                   "restSec": 45,
-                  "note": "Kniestand oder Stand. Ball über die Schulter diagonal neben dir auf den Boden werfen, Seiten abwechseln. Die Kraft kommt aus der Drehung – wie beim Schuss. Ohne Slamball: Holzhacker am Kabelzug."
+                  "note": "Sitzen, Oberkörper leicht zurück, Rücken lang. Ball von Seite zu Seite, Drehung aus dem Oberkörper. Zählen: jede Seite = 1. Schwerer: Füße hoch. Ohne Medizinball: Hantelscheibe."
                 },
                 {
                   "id": "copenhagen",
@@ -880,7 +879,7 @@
           "type": "training",
           "durationMin": "40–45",
           "notes": [
-            "Rumpf-Training nach deinen Videos. Erst sauber, dann schnell."
+            "4 Übungen aus deinen Videos + Ball Curl und Copenhagen-Plank. Erst sauber, dann schnell."
           ],
           "blocks": [
             {
@@ -908,6 +907,22 @@
               "kind": "main",
               "exercises": [
                 {
+                  "id": "rotslam",
+                  "name": "Medizinball-Rotations-Slams",
+                  "sets": 3,
+                  "reps": 10,
+                  "restSec": 45,
+                  "note": "Kniestand oder Stand. Ball über die Schulter diagonal neben dir auf den Boden werfen, Seiten abwechseln. Die Kraft kommt aus der Drehung – wie beim Schuss. Ohne Slamball: Holzhacker am Kabelzug."
+                },
+                {
+                  "id": "ballcurl",
+                  "name": "Ball Curl (Beinbeuger mit Gymnastikball)",
+                  "sets": 3,
+                  "reps": 10,
+                  "restSec": 60,
+                  "note": "Rückenlage, Fersen auf dem Ball, Hüfte hochdrücken und oben lassen. Ball zum Po rollen, langsam zurück. Schützt die Oberschenkel-Rückseite bei Sprints."
+                },
+                {
                   "id": "pullthrough",
                   "name": "Kettlebell Pull-Through im Stütz",
                   "sets": 3,
@@ -915,14 +930,6 @@
                   "restSec": 45,
                   "perSide": "pro Seite",
                   "note": "Liegestützposition, Kettlebell neben dir. Mit der freien Hand unter dem Körper auf die andere Seite ziehen. Hüfte bleibt ruhig und tief. Füße breiter = leichter. Ohne Kettlebell: Kurzhantel."
-                },
-                {
-                  "id": "russian",
-                  "name": "Russian Twists mit Medizinball",
-                  "sets": 3,
-                  "reps": 10,
-                  "restSec": 45,
-                  "note": "Sitzen, Oberkörper leicht zurück, Rücken lang. Ball von Seite zu Seite, Drehung aus dem Oberkörper. Zählen: jede Seite = 1. Schwerer: Füße hoch. Ohne Medizinball: Hantelscheibe."
                 },
                 {
                   "id": "rollout",
@@ -933,21 +940,12 @@
                   "note": "Knie auf der Matte, Unterarme auf dem Gymnastikball. Ball nach vorn rollen, bis der Körper fast gestreckt ist, und zurück. Bauch fest, kein Hohlkreuz."
                 },
                 {
-                  "id": "threadneedle",
-                  "name": "Thread the Needle (Seitstütz mit Rotation)",
-                  "sets": 3,
-                  "reps": 8,
-                  "restSec": 45,
-                  "perSide": "pro Seite",
-                  "note": "Seitstütz auf Unterarm oder Hand, Hüfte oben. Oberen Arm unter dem Körper durchfädeln und wieder zur Decke strecken."
-                },
-                {
-                  "id": "rotslam",
-                  "name": "Medizinball-Rotations-Slams",
+                  "id": "russian",
+                  "name": "Russian Twists mit Medizinball",
                   "sets": 3,
                   "reps": 10,
                   "restSec": 45,
-                  "note": "Kniestand oder Stand. Ball über die Schulter diagonal neben dir auf den Boden werfen, Seiten abwechseln. Die Kraft kommt aus der Drehung – wie beim Schuss. Ohne Slamball: Holzhacker am Kabelzug."
+                  "note": "Sitzen, Oberkörper leicht zurück, Rücken lang. Ball von Seite zu Seite, Drehung aus dem Oberkörper. Zählen: jede Seite = 1. Schwerer: Füße hoch. Ohne Medizinball: Hantelscheibe."
                 },
                 {
                   "id": "copenhagen",
@@ -1436,6 +1434,22 @@
               "kind": "main",
               "exercises": [
                 {
+                  "id": "rotslam",
+                  "name": "Medizinball-Rotations-Slams",
+                  "sets": 3,
+                  "reps": 12,
+                  "restSec": 45,
+                  "note": "Kniestand oder Stand. Ball über die Schulter diagonal neben dir auf den Boden werfen, Seiten abwechseln. Die Kraft kommt aus der Drehung – wie beim Schuss. Ohne Slamball: Holzhacker am Kabelzug."
+                },
+                {
+                  "id": "ballcurl",
+                  "name": "Ball Curl (Beinbeuger mit Gymnastikball)",
+                  "sets": 3,
+                  "reps": 12,
+                  "restSec": 60,
+                  "note": "Rückenlage, Fersen auf dem Ball, Hüfte hochdrücken und oben lassen. Ball zum Po rollen, langsam zurück. Schützt die Oberschenkel-Rückseite bei Sprints. Wenn es leicht geht: einbeinig, dann halbe Wiederholungen pro Bein."
+                },
+                {
                   "id": "pullthrough",
                   "name": "Kettlebell Pull-Through im Stütz",
                   "sets": 3,
@@ -1443,14 +1457,6 @@
                   "restSec": 45,
                   "perSide": "pro Seite",
                   "note": "Liegestützposition, Kettlebell neben dir. Mit der freien Hand unter dem Körper auf die andere Seite ziehen. Hüfte bleibt ruhig und tief. Füße breiter = leichter. Ohne Kettlebell: Kurzhantel."
-                },
-                {
-                  "id": "russian",
-                  "name": "Russian Twists mit Medizinball",
-                  "sets": 3,
-                  "reps": 12,
-                  "restSec": 45,
-                  "note": "Sitzen, Oberkörper leicht zurück, Rücken lang. Ball von Seite zu Seite, Drehung aus dem Oberkörper. Zählen: jede Seite = 1. Schwerer: Füße hoch. Ohne Medizinball: Hantelscheibe."
                 },
                 {
                   "id": "rollout",
@@ -1461,21 +1467,12 @@
                   "note": "Knie auf der Matte, Unterarme auf dem Gymnastikball. Ball nach vorn rollen, bis der Körper fast gestreckt ist, und zurück. Bauch fest, kein Hohlkreuz."
                 },
                 {
-                  "id": "threadneedle",
-                  "name": "Thread the Needle (Seitstütz mit Rotation)",
-                  "sets": 3,
-                  "reps": 10,
-                  "restSec": 45,
-                  "perSide": "pro Seite",
-                  "note": "Seitstütz auf Unterarm oder Hand, Hüfte oben. Oberen Arm unter dem Körper durchfädeln und wieder zur Decke strecken."
-                },
-                {
-                  "id": "rotslam",
-                  "name": "Medizinball-Rotations-Slams",
+                  "id": "russian",
+                  "name": "Russian Twists mit Medizinball",
                   "sets": 3,
                   "reps": 12,
                   "restSec": 45,
-                  "note": "Kniestand oder Stand. Ball über die Schulter diagonal neben dir auf den Boden werfen, Seiten abwechseln. Die Kraft kommt aus der Drehung – wie beim Schuss. Ohne Slamball: Holzhacker am Kabelzug."
+                  "note": "Sitzen, Oberkörper leicht zurück, Rücken lang. Ball von Seite zu Seite, Drehung aus dem Oberkörper. Zählen: jede Seite = 1. Schwerer: Füße hoch. Ohne Medizinball: Hantelscheibe."
                 },
                 {
                   "id": "copenhagen",
@@ -1988,6 +1985,22 @@
               "kind": "main",
               "exercises": [
                 {
+                  "id": "rotslam",
+                  "name": "Medizinball-Rotations-Slams",
+                  "sets": 3,
+                  "reps": 12,
+                  "restSec": 45,
+                  "note": "Kniestand oder Stand. Ball über die Schulter diagonal neben dir auf den Boden werfen, Seiten abwechseln. Die Kraft kommt aus der Drehung – wie beim Schuss. Ohne Slamball: Holzhacker am Kabelzug."
+                },
+                {
+                  "id": "ballcurl",
+                  "name": "Ball Curl (Beinbeuger mit Gymnastikball)",
+                  "sets": 3,
+                  "reps": 12,
+                  "restSec": 60,
+                  "note": "Rückenlage, Fersen auf dem Ball, Hüfte hochdrücken und oben lassen. Ball zum Po rollen, langsam zurück. Schützt die Oberschenkel-Rückseite bei Sprints. Wenn es leicht geht: einbeinig, dann halbe Wiederholungen pro Bein."
+                },
+                {
                   "id": "pullthrough",
                   "name": "Kettlebell Pull-Through im Stütz",
                   "sets": 3,
@@ -1995,14 +2008,6 @@
                   "restSec": 45,
                   "perSide": "pro Seite",
                   "note": "Liegestützposition, Kettlebell neben dir. Mit der freien Hand unter dem Körper auf die andere Seite ziehen. Hüfte bleibt ruhig und tief. Füße breiter = leichter. Ohne Kettlebell: Kurzhantel."
-                },
-                {
-                  "id": "russian",
-                  "name": "Russian Twists mit Medizinball",
-                  "sets": 3,
-                  "reps": 12,
-                  "restSec": 45,
-                  "note": "Sitzen, Oberkörper leicht zurück, Rücken lang. Ball von Seite zu Seite, Drehung aus dem Oberkörper. Zählen: jede Seite = 1. Schwerer: Füße hoch. Ohne Medizinball: Hantelscheibe."
                 },
                 {
                   "id": "rollout",
@@ -2013,21 +2018,12 @@
                   "note": "Knie auf der Matte, Unterarme auf dem Gymnastikball. Ball nach vorn rollen, bis der Körper fast gestreckt ist, und zurück. Bauch fest, kein Hohlkreuz."
                 },
                 {
-                  "id": "threadneedle",
-                  "name": "Thread the Needle (Seitstütz mit Rotation)",
-                  "sets": 3,
-                  "reps": 10,
-                  "restSec": 45,
-                  "perSide": "pro Seite",
-                  "note": "Seitstütz auf Unterarm oder Hand, Hüfte oben. Oberen Arm unter dem Körper durchfädeln und wieder zur Decke strecken."
-                },
-                {
-                  "id": "rotslam",
-                  "name": "Medizinball-Rotations-Slams",
+                  "id": "russian",
+                  "name": "Russian Twists mit Medizinball",
                   "sets": 3,
                   "reps": 12,
                   "restSec": 45,
-                  "note": "Kniestand oder Stand. Ball über die Schulter diagonal neben dir auf den Boden werfen, Seiten abwechseln. Die Kraft kommt aus der Drehung – wie beim Schuss. Ohne Slamball: Holzhacker am Kabelzug."
+                  "note": "Sitzen, Oberkörper leicht zurück, Rücken lang. Ball von Seite zu Seite, Drehung aus dem Oberkörper. Zählen: jede Seite = 1. Schwerer: Füße hoch. Ohne Medizinball: Hantelscheibe."
                 },
                 {
                   "id": "copenhagen",
@@ -2502,6 +2498,22 @@
               "kind": "main",
               "exercises": [
                 {
+                  "id": "rotslam",
+                  "name": "Medizinball-Rotations-Slams",
+                  "sets": 2,
+                  "reps": 12,
+                  "restSec": 45,
+                  "note": "Kniestand oder Stand. Ball über die Schulter diagonal neben dir auf den Boden werfen, Seiten abwechseln. Die Kraft kommt aus der Drehung – wie beim Schuss. Ohne Slamball: Holzhacker am Kabelzug."
+                },
+                {
+                  "id": "ballcurl",
+                  "name": "Ball Curl (Beinbeuger mit Gymnastikball)",
+                  "sets": 2,
+                  "reps": 12,
+                  "restSec": 60,
+                  "note": "Rückenlage, Fersen auf dem Ball, Hüfte hochdrücken und oben lassen. Ball zum Po rollen, langsam zurück. Schützt die Oberschenkel-Rückseite bei Sprints. Wenn es leicht geht: einbeinig, dann halbe Wiederholungen pro Bein."
+                },
+                {
                   "id": "pullthrough",
                   "name": "Kettlebell Pull-Through im Stütz",
                   "sets": 2,
@@ -2509,14 +2521,6 @@
                   "restSec": 45,
                   "perSide": "pro Seite",
                   "note": "Liegestützposition, Kettlebell neben dir. Mit der freien Hand unter dem Körper auf die andere Seite ziehen. Hüfte bleibt ruhig und tief. Füße breiter = leichter. Ohne Kettlebell: Kurzhantel."
-                },
-                {
-                  "id": "russian",
-                  "name": "Russian Twists mit Medizinball",
-                  "sets": 2,
-                  "reps": 12,
-                  "restSec": 45,
-                  "note": "Sitzen, Oberkörper leicht zurück, Rücken lang. Ball von Seite zu Seite, Drehung aus dem Oberkörper. Zählen: jede Seite = 1. Schwerer: Füße hoch. Ohne Medizinball: Hantelscheibe."
                 },
                 {
                   "id": "rollout",
@@ -2527,21 +2531,12 @@
                   "note": "Knie auf der Matte, Unterarme auf dem Gymnastikball. Ball nach vorn rollen, bis der Körper fast gestreckt ist, und zurück. Bauch fest, kein Hohlkreuz."
                 },
                 {
-                  "id": "threadneedle",
-                  "name": "Thread the Needle (Seitstütz mit Rotation)",
-                  "sets": 2,
-                  "reps": 10,
-                  "restSec": 45,
-                  "perSide": "pro Seite",
-                  "note": "Seitstütz auf Unterarm oder Hand, Hüfte oben. Oberen Arm unter dem Körper durchfädeln und wieder zur Decke strecken."
-                },
-                {
-                  "id": "rotslam",
-                  "name": "Medizinball-Rotations-Slams",
+                  "id": "russian",
+                  "name": "Russian Twists mit Medizinball",
                   "sets": 2,
                   "reps": 12,
                   "restSec": 45,
-                  "note": "Kniestand oder Stand. Ball über die Schulter diagonal neben dir auf den Boden werfen, Seiten abwechseln. Die Kraft kommt aus der Drehung – wie beim Schuss. Ohne Slamball: Holzhacker am Kabelzug."
+                  "note": "Sitzen, Oberkörper leicht zurück, Rücken lang. Ball von Seite zu Seite, Drehung aus dem Oberkörper. Zählen: jede Seite = 1. Schwerer: Füße hoch. Ohne Medizinball: Hantelscheibe."
                 },
                 {
                   "id": "copenhagen",
@@ -3026,6 +3021,22 @@
               "kind": "main",
               "exercises": [
                 {
+                  "id": "rotslam",
+                  "name": "Medizinball-Rotations-Slams",
+                  "sets": 2,
+                  "reps": 10,
+                  "restSec": 45,
+                  "note": "Kniestand oder Stand. Ball über die Schulter diagonal neben dir auf den Boden werfen, Seiten abwechseln. Die Kraft kommt aus der Drehung – wie beim Schuss. Ohne Slamball: Holzhacker am Kabelzug."
+                },
+                {
+                  "id": "ballcurl",
+                  "name": "Ball Curl (Beinbeuger mit Gymnastikball)",
+                  "sets": 2,
+                  "reps": 10,
+                  "restSec": 60,
+                  "note": "Rückenlage, Fersen auf dem Ball, Hüfte hochdrücken und oben lassen. Ball zum Po rollen, langsam zurück. Schützt die Oberschenkel-Rückseite bei Sprints."
+                },
+                {
                   "id": "pullthrough",
                   "name": "Kettlebell Pull-Through im Stütz",
                   "sets": 2,
@@ -3033,14 +3044,6 @@
                   "restSec": 45,
                   "perSide": "pro Seite",
                   "note": "Liegestützposition, Kettlebell neben dir. Mit der freien Hand unter dem Körper auf die andere Seite ziehen. Hüfte bleibt ruhig und tief. Füße breiter = leichter. Ohne Kettlebell: Kurzhantel."
-                },
-                {
-                  "id": "russian",
-                  "name": "Russian Twists mit Medizinball",
-                  "sets": 2,
-                  "reps": 10,
-                  "restSec": 45,
-                  "note": "Sitzen, Oberkörper leicht zurück, Rücken lang. Ball von Seite zu Seite, Drehung aus dem Oberkörper. Zählen: jede Seite = 1. Schwerer: Füße hoch. Ohne Medizinball: Hantelscheibe."
                 },
                 {
                   "id": "rollout",
@@ -3051,21 +3054,12 @@
                   "note": "Knie auf der Matte, Unterarme auf dem Gymnastikball. Ball nach vorn rollen, bis der Körper fast gestreckt ist, und zurück. Bauch fest, kein Hohlkreuz."
                 },
                 {
-                  "id": "threadneedle",
-                  "name": "Thread the Needle (Seitstütz mit Rotation)",
-                  "sets": 2,
-                  "reps": 8,
-                  "restSec": 45,
-                  "perSide": "pro Seite",
-                  "note": "Seitstütz auf Unterarm oder Hand, Hüfte oben. Oberen Arm unter dem Körper durchfädeln und wieder zur Decke strecken."
-                },
-                {
-                  "id": "rotslam",
-                  "name": "Medizinball-Rotations-Slams",
+                  "id": "russian",
+                  "name": "Russian Twists mit Medizinball",
                   "sets": 2,
                   "reps": 10,
                   "restSec": 45,
-                  "note": "Kniestand oder Stand. Ball über die Schulter diagonal neben dir auf den Boden werfen, Seiten abwechseln. Die Kraft kommt aus der Drehung – wie beim Schuss. Ohne Slamball: Holzhacker am Kabelzug."
+                  "note": "Sitzen, Oberkörper leicht zurück, Rücken lang. Ball von Seite zu Seite, Drehung aus dem Oberkörper. Zählen: jede Seite = 1. Schwerer: Füße hoch. Ohne Medizinball: Hantelscheibe."
                 },
                 {
                   "id": "copenhagen",

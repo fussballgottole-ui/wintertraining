@@ -24,12 +24,13 @@ describe('plan.json', () => {
     }
   });
 
-  it('hat am Dienstag 6 Übungen mit Copenhagen-Plank und hält die Steigerung ein', () => {
+  it('hat am Dienstag 6 Übungen mit Copenhagen-Plank und Ball Curl und hält die Steigerung ein', () => {
     const main = (id: string) => plan.weeks.find((w) => w.id === id)!.days.di.blocks.filter((b) => b.kind === 'main').flatMap((b) => b.exercises);
     for (const week of plan.weeks) {
       const exercises = main(week.id);
       expect(exercises).toHaveLength(6);
-      expect(exercises.map((e) => e.id)).toContain('copenhagen');
+      expect(exercises.map((e) => e.id)).toContain('copenhagen'); // Leiste
+      expect(exercises.map((e) => e.id)).toContain('ballcurl'); // Oberschenkel-Rückseite für die Sprints
       if (week.id === 'W6') {
         for (const e of exercises.filter((e) => e.id !== 'copenhagen')) expect(e.sets).toBeLessThanOrEqual(2);
       }
