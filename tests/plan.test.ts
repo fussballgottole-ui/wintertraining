@@ -49,6 +49,24 @@ describe('plan.json', () => {
     }
   });
 
+  it('hat für jede Übung eine Anleitung „So geht\'s“ (außer Werkzeugen wie Atemübung)', () => {
+    const missing = new Set<string>();
+    for (const week of plan.weeks) {
+      for (const day of DAY_KEYS) {
+        for (const ex of week.days[day].blocks.flatMap((b) => b.exercises)) {
+          if (!ex.tool && !plan.guides?.[ex.guideId ?? ex.id]) missing.add(ex.id);
+        }
+      }
+    }
+    expect([...missing]).toEqual([]);
+  });
+
+  it('findet kaputte Anleitungen', () => {
+    const broken = clone();
+    broken.guides = { ...broken.guides, slalom: { steps: [] } };
+    expect(validatePlan(broken)).toContain('guides.slalom: "steps" braucht mindestens einen Schritt (Text).');
+  });
+
   it('findet Fehler in einem geänderten Plan', () => {
     const broken = clone();
     broken.schedules['6'][5] = 'W9';

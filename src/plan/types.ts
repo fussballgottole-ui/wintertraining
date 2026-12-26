@@ -37,6 +37,16 @@ export type TestKey =
   | 'standingJump'
   | 'repeatSprints';
 
+/** Anleitung „So geht's“ zu einer Übung */
+export interface ExerciseGuide {
+  /** Aufbau: was du brauchst, wie du es aufstellst */
+  setup?: string;
+  /** Ablauf Schritt für Schritt */
+  steps: string[];
+  /** Worauf du achten solltest */
+  tips?: string[];
+}
+
 export interface Exercise {
   /** Eindeutig innerhalb einer Einheit. Wird zum Speichern der Häkchen genutzt. */
   id: string;
@@ -65,6 +75,8 @@ export interface Exercise {
   load?: LoadTag[];
   testKey?: TestKey;
   note?: string;
+  /** Andere Anleitung als die zur Übungs-ID (Schlüssel in plan.guides) */
+  guideId?: string;
 }
 
 export type BlockKind = 'prep' | 'main' | 'shooting' | 'cooldown' | 'mental' | 'test';
@@ -198,4 +210,6 @@ export interface Plan {
   };
   recovery: { rules: string[] };
   tests: { notes: string[]; items: string[] };
+  /** Anleitungen „So geht's“, Schlüssel = Übungs-ID */
+  guides?: Record<string, ExerciseGuide>;
 }

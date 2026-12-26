@@ -301,7 +301,7 @@
                   "sets": 3,
                   "reps": 10,
                   "restSec": 45,
-                  "note": "Kniestand oder Stand. Ball über die Schulter diagonal neben dir auf den Boden werfen, Seiten abwechseln. Die Kraft kommt aus der Drehung – wie beim Schuss. Ohne Slamball: Holzhacker am Kabelzug."
+                  "note": "Ohne Slamball: Holzhacker am Kabelzug."
                 },
                 {
                   "id": "ballcurl",
@@ -309,7 +309,7 @@
                   "sets": 3,
                   "reps": 10,
                   "restSec": 60,
-                  "note": "Rückenlage, Fersen auf dem Ball, Hüfte hochdrücken und oben lassen. Ball zum Po rollen, langsam zurück. Schützt die Oberschenkel-Rückseite bei Sprints."
+                  "note": "Schützt die Oberschenkel-Rückseite bei Sprints."
                 },
                 {
                   "id": "pullthrough",
@@ -318,7 +318,7 @@
                   "reps": 8,
                   "restSec": 45,
                   "perSide": "pro Seite",
-                  "note": "Liegestützposition, Kettlebell neben dir. Mit der freien Hand unter dem Körper auf die andere Seite ziehen. Hüfte bleibt ruhig und tief. Füße breiter = leichter. Ohne Kettlebell: Kurzhantel."
+                  "note": "Ohne Kettlebell: Kurzhantel."
                 },
                 {
                   "id": "rollout",
@@ -326,7 +326,7 @@
                   "sets": 3,
                   "reps": 5,
                   "restSec": 60,
-                  "note": "Knie auf der Matte, Unterarme auf dem Gymnastikball. Ball nach vorn rollen, bis der Körper fast gestreckt ist, und zurück. Bauch fest, kein Hohlkreuz."
+                  "note": "Kein Hohlkreuz – lieber weniger weit rollen."
                 },
                 {
                   "id": "russian",
@@ -334,7 +334,7 @@
                   "sets": 3,
                   "reps": 10,
                   "restSec": 45,
-                  "note": "Sitzen, Oberkörper leicht zurück, Rücken lang. Ball von Seite zu Seite, Drehung aus dem Oberkörper. Zählen: jede Seite = 1. Schwerer: Füße hoch. Ohne Medizinball: Hantelscheibe."
+                  "note": "Ohne Medizinball: Hantelscheibe."
                 },
                 {
                   "id": "copenhagen",
@@ -942,7 +942,7 @@
                   "sets": 3,
                   "reps": 10,
                   "restSec": 45,
-                  "note": "Kniestand oder Stand. Ball über die Schulter diagonal neben dir auf den Boden werfen, Seiten abwechseln. Die Kraft kommt aus der Drehung – wie beim Schuss. Ohne Slamball: Holzhacker am Kabelzug."
+                  "note": "Ohne Slamball: Holzhacker am Kabelzug."
                 },
                 {
                   "id": "ballcurl",
@@ -950,7 +950,7 @@
                   "sets": 3,
                   "reps": 10,
                   "restSec": 60,
-                  "note": "Rückenlage, Fersen auf dem Ball, Hüfte hochdrücken und oben lassen. Ball zum Po rollen, langsam zurück. Schützt die Oberschenkel-Rückseite bei Sprints."
+                  "note": "Schützt die Oberschenkel-Rückseite bei Sprints."
                 },
                 {
                   "id": "pullthrough",
@@ -959,7 +959,7 @@
                   "reps": 8,
                   "restSec": 45,
                   "perSide": "pro Seite",
-                  "note": "Liegestützposition, Kettlebell neben dir. Mit der freien Hand unter dem Körper auf die andere Seite ziehen. Hüfte bleibt ruhig und tief. Füße breiter = leichter. Ohne Kettlebell: Kurzhantel."
+                  "note": "Ohne Kettlebell: Kurzhantel."
                 },
                 {
                   "id": "rollout",
@@ -967,7 +967,7 @@
                   "sets": 3,
                   "reps": 5,
                   "restSec": 60,
-                  "note": "Knie auf der Matte, Unterarme auf dem Gymnastikball. Ball nach vorn rollen, bis der Körper fast gestreckt ist, und zurück. Bauch fest, kein Hohlkreuz."
+                  "note": "Kein Hohlkreuz – lieber weniger weit rollen."
                 },
                 {
                   "id": "russian",
@@ -975,7 +975,7 @@
                   "sets": 3,
                   "reps": 10,
                   "restSec": 45,
-                  "note": "Sitzen, Oberkörper leicht zurück, Rücken lang. Ball von Seite zu Seite, Drehung aus dem Oberkörper. Zählen: jede Seite = 1. Schwerer: Füße hoch. Ohne Medizinball: Hantelscheibe."
+                  "note": "Ohne Medizinball: Hantelscheibe."
                 },
                 {
                   "id": "copenhagen",
@@ -1484,7 +1484,7 @@
                   "sets": 3,
                   "reps": 12,
                   "restSec": 45,
-                  "note": "Kniestand oder Stand. Ball über die Schulter diagonal neben dir auf den Boden werfen, Seiten abwechseln. Die Kraft kommt aus der Drehung – wie beim Schuss. Ohne Slamball: Holzhacker am Kabelzug."
+                  "note": "Ohne Slamball: Holzhacker am Kabelzug."
                 },
                 {
                   "id": "ballcurl",
@@ -1492,7 +1492,7 @@
                   "sets": 3,
                   "reps": 12,
                   "restSec": 60,
-                  "note": "Rückenlage, Fersen auf dem Ball, Hüfte hochdrücken und oben lassen. Ball zum Po rollen, langsam zurück. Schützt die Oberschenkel-Rückseite bei Sprints. Wenn es leicht geht: einbeinig, dann halbe Wiederholungen pro Bein."
+                  "note": "Schützt die Oberschenkel-Rückseite bei Sprints. Wenn es leicht geht: einbeinig, dann halbe Wiederholungen pro Bein."
                 },
                 {
                   "id": "pullthrough",
@@ -1501,7 +1501,7 @@
                   "reps": 10,
                   "restSec": 45,
                   "perSide": "pro Seite",
-                  "note": "Liegestützposition, Kettlebell neben dir. Mit der freien Hand unter dem Körper auf die andere Seite ziehen. Hüfte bleibt ruhig und tief. Füße breiter = leichter. Ohne Kettlebell: Kurzhantel."
+                  "note": "Ohne Kettlebell: Kurzhantel."
                 },
                 {
                   "id": "rollout",
@@ -1509,7 +1509,7 @@
                   "sets": 3,
                   "reps": 8,
                   "restSec": 60,
-                  "note": "Knie auf der Matte, Unterarme auf dem Gymnastikball. Ball nach vorn rollen, bis der Körper fast gestreckt ist, und zurück. Bauch fest, kein Hohlkreuz."
+                  "note": "Kein Hohlkreuz – lieber weniger weit rollen."
                 },
                 {
                   "id": "russian",
@@ -1517,7 +1517,7 @@
                   "sets": 3,
                   "reps": 12,
                   "restSec": 45,
-                  "note": "Sitzen, Oberkörper leicht zurück, Rücken lang. Ball von Seite zu Seite, Drehung aus dem Oberkörper. Zählen: jede Seite = 1. Schwerer: Füße hoch. Ohne Medizinball: Hantelscheibe."
+                  "note": "Ohne Medizinball: Hantelscheibe."
                 },
                 {
                   "id": "copenhagen",
@@ -2050,7 +2050,7 @@
                   "sets": 3,
                   "reps": 12,
                   "restSec": 45,
-                  "note": "Kniestand oder Stand. Ball über die Schulter diagonal neben dir auf den Boden werfen, Seiten abwechseln. Die Kraft kommt aus der Drehung – wie beim Schuss. Ohne Slamball: Holzhacker am Kabelzug."
+                  "note": "Ohne Slamball: Holzhacker am Kabelzug."
                 },
                 {
                   "id": "ballcurl",
@@ -2058,7 +2058,7 @@
                   "sets": 3,
                   "reps": 12,
                   "restSec": 60,
-                  "note": "Rückenlage, Fersen auf dem Ball, Hüfte hochdrücken und oben lassen. Ball zum Po rollen, langsam zurück. Schützt die Oberschenkel-Rückseite bei Sprints. Wenn es leicht geht: einbeinig, dann halbe Wiederholungen pro Bein."
+                  "note": "Schützt die Oberschenkel-Rückseite bei Sprints. Wenn es leicht geht: einbeinig, dann halbe Wiederholungen pro Bein."
                 },
                 {
                   "id": "pullthrough",
@@ -2067,7 +2067,7 @@
                   "reps": 10,
                   "restSec": 45,
                   "perSide": "pro Seite",
-                  "note": "Liegestützposition, Kettlebell neben dir. Mit der freien Hand unter dem Körper auf die andere Seite ziehen. Hüfte bleibt ruhig und tief. Füße breiter = leichter. Ohne Kettlebell: Kurzhantel."
+                  "note": "Ohne Kettlebell: Kurzhantel."
                 },
                 {
                   "id": "rollout",
@@ -2075,7 +2075,7 @@
                   "sets": 3,
                   "reps": 8,
                   "restSec": 60,
-                  "note": "Knie auf der Matte, Unterarme auf dem Gymnastikball. Ball nach vorn rollen, bis der Körper fast gestreckt ist, und zurück. Bauch fest, kein Hohlkreuz."
+                  "note": "Kein Hohlkreuz – lieber weniger weit rollen."
                 },
                 {
                   "id": "russian",
@@ -2083,7 +2083,7 @@
                   "sets": 3,
                   "reps": 12,
                   "restSec": 45,
-                  "note": "Sitzen, Oberkörper leicht zurück, Rücken lang. Ball von Seite zu Seite, Drehung aus dem Oberkörper. Zählen: jede Seite = 1. Schwerer: Füße hoch. Ohne Medizinball: Hantelscheibe."
+                  "note": "Ohne Medizinball: Hantelscheibe."
                 },
                 {
                   "id": "copenhagen",
@@ -2578,7 +2578,7 @@
                   "sets": 2,
                   "reps": 12,
                   "restSec": 45,
-                  "note": "Kniestand oder Stand. Ball über die Schulter diagonal neben dir auf den Boden werfen, Seiten abwechseln. Die Kraft kommt aus der Drehung – wie beim Schuss. Ohne Slamball: Holzhacker am Kabelzug."
+                  "note": "Ohne Slamball: Holzhacker am Kabelzug."
                 },
                 {
                   "id": "ballcurl",
@@ -2586,7 +2586,7 @@
                   "sets": 2,
                   "reps": 12,
                   "restSec": 60,
-                  "note": "Rückenlage, Fersen auf dem Ball, Hüfte hochdrücken und oben lassen. Ball zum Po rollen, langsam zurück. Schützt die Oberschenkel-Rückseite bei Sprints. Wenn es leicht geht: einbeinig, dann halbe Wiederholungen pro Bein."
+                  "note": "Schützt die Oberschenkel-Rückseite bei Sprints. Wenn es leicht geht: einbeinig, dann halbe Wiederholungen pro Bein."
                 },
                 {
                   "id": "pullthrough",
@@ -2595,7 +2595,7 @@
                   "reps": 10,
                   "restSec": 45,
                   "perSide": "pro Seite",
-                  "note": "Liegestützposition, Kettlebell neben dir. Mit der freien Hand unter dem Körper auf die andere Seite ziehen. Hüfte bleibt ruhig und tief. Füße breiter = leichter. Ohne Kettlebell: Kurzhantel."
+                  "note": "Ohne Kettlebell: Kurzhantel."
                 },
                 {
                   "id": "rollout",
@@ -2603,7 +2603,7 @@
                   "sets": 2,
                   "reps": 8,
                   "restSec": 60,
-                  "note": "Knie auf der Matte, Unterarme auf dem Gymnastikball. Ball nach vorn rollen, bis der Körper fast gestreckt ist, und zurück. Bauch fest, kein Hohlkreuz."
+                  "note": "Kein Hohlkreuz – lieber weniger weit rollen."
                 },
                 {
                   "id": "russian",
@@ -2611,7 +2611,7 @@
                   "sets": 2,
                   "reps": 12,
                   "restSec": 45,
-                  "note": "Sitzen, Oberkörper leicht zurück, Rücken lang. Ball von Seite zu Seite, Drehung aus dem Oberkörper. Zählen: jede Seite = 1. Schwerer: Füße hoch. Ohne Medizinball: Hantelscheibe."
+                  "note": "Ohne Medizinball: Hantelscheibe."
                 },
                 {
                   "id": "copenhagen",
@@ -3116,7 +3116,7 @@
                   "sets": 2,
                   "reps": 10,
                   "restSec": 45,
-                  "note": "Kniestand oder Stand. Ball über die Schulter diagonal neben dir auf den Boden werfen, Seiten abwechseln. Die Kraft kommt aus der Drehung – wie beim Schuss. Ohne Slamball: Holzhacker am Kabelzug."
+                  "note": "Ohne Slamball: Holzhacker am Kabelzug."
                 },
                 {
                   "id": "ballcurl",
@@ -3124,7 +3124,7 @@
                   "sets": 2,
                   "reps": 10,
                   "restSec": 60,
-                  "note": "Rückenlage, Fersen auf dem Ball, Hüfte hochdrücken und oben lassen. Ball zum Po rollen, langsam zurück. Schützt die Oberschenkel-Rückseite bei Sprints."
+                  "note": "Schützt die Oberschenkel-Rückseite bei Sprints."
                 },
                 {
                   "id": "pullthrough",
@@ -3133,7 +3133,7 @@
                   "reps": 8,
                   "restSec": 45,
                   "perSide": "pro Seite",
-                  "note": "Liegestützposition, Kettlebell neben dir. Mit der freien Hand unter dem Körper auf die andere Seite ziehen. Hüfte bleibt ruhig und tief. Füße breiter = leichter. Ohne Kettlebell: Kurzhantel."
+                  "note": "Ohne Kettlebell: Kurzhantel."
                 },
                 {
                   "id": "rollout",
@@ -3141,7 +3141,7 @@
                   "sets": 2,
                   "reps": 5,
                   "restSec": 60,
-                  "note": "Knie auf der Matte, Unterarme auf dem Gymnastikball. Ball nach vorn rollen, bis der Körper fast gestreckt ist, und zurück. Bauch fest, kein Hohlkreuz."
+                  "note": "Kein Hohlkreuz – lieber weniger weit rollen."
                 },
                 {
                   "id": "russian",
@@ -3149,7 +3149,7 @@
                   "sets": 2,
                   "reps": 10,
                   "restSec": 45,
-                  "note": "Sitzen, Oberkörper leicht zurück, Rücken lang. Ball von Seite zu Seite, Drehung aus dem Oberkörper. Zählen: jede Seite = 1. Schwerer: Füße hoch. Ohne Medizinball: Hantelscheibe."
+                  "note": "Ohne Medizinball: Hantelscheibe."
                 },
                 {
                   "id": "copenhagen",
@@ -3672,5 +3672,467 @@
       "10-m-Sprint, 5-10-5, Standsprung (Reichhöhe in cm).",
       "Wiederholsprints 6 × 30 m: Durchschnitt und Abfall vom ersten zum letzten Sprint."
     ]
+  },
+  "guides": {
+    "5105": {
+      "setup": "3 Hütchen in einer Reihe, je 5 m Abstand.",
+      "steps": [
+        "Start am mittleren Hütchen.",
+        "5 m zur einen Seite sprinten und die Linie mit der Hand berühren.",
+        "10 m zur anderen Seite sprinten, berühren.",
+        "5 m zurück durch die Mitte – fertig ist ein Lauf."
+      ],
+      "tips": [
+        "Startrichtung abwechseln, damit beide Seiten der Leiste gleich belastet werden.",
+        "Vor dem Wenden tief gehen und kurze Schritte machen.",
+        "Tempo wie angegeben, nicht volles Tempo."
+      ]
+    },
+    "wandpass": {
+      "setup": "Ball und eine feste Wand (Halle, Garage, Bande), 2–4 m Abstand.",
+      "steps": [
+        "Ball mit der Innenseite flach gegen die Wand passen.",
+        "Den Abpraller direkt mit dem anderen Fuß zurückspielen – rechts, links, rechts …",
+        "Die ganze Zeit im Rhythmus bleiben."
+      ],
+      "tips": [
+        "Auf den Fußballen stehen, kleine Schritte zum Ball.",
+        "Vor jedem Pass kurz aufschauen."
+      ]
+    },
+    "wandpass-schwach": {
+      "setup": "Wie bei den Wandpässen, 2–4 m vor der Wand.",
+      "steps": [
+        "Nur mit dem schwachen Fuß passen und annehmen.",
+        "Erst mit der Innenseite, wenn es sicher klappt auch direkt."
+      ],
+      "tips": [
+        "Lieber langsamer und sauber als schnell und ungenau."
+      ]
+    },
+    "annahme": {
+      "setup": "Wand oder Partner, ca. 5–8 m Abstand.",
+      "steps": [
+        "Bevor der Ball zurückkommt: Schulterblick – wer steht hinter dir?",
+        "Ball mit dem Fuß annehmen, der weiter weg vom „Gegner“ ist, und gleich in eine Richtung mitnehmen.",
+        "Nach 2–3 Schritten wieder passen."
+      ],
+      "tips": [
+        "Abwechselnd nach links und rechts aufdrehen.",
+        "Der Schulterblick kommt immer vor der Annahme, nicht danach."
+      ]
+    },
+    "slalom": {
+      "setup": "6 Hütchen in einer Reihe, ca. 1 m Abstand (größer = leichter).",
+      "steps": [
+        "Mit Ball im Zickzack durch alle Hütchen dribbeln – das ist ein Durchgang.",
+        "Bei der Hälfte der Durchgänge ersten Kontakt mit links, bei der anderen Hälfte mit rechts.",
+        "Mit Zeitlimit (ab Phase 2): unter der angegebenen Zeit bleiben."
+      ],
+      "tips": [
+        "Ball eng am Fuß, viele kleine Kontakte.",
+        "Tempo wie angegeben, nicht volles Tempo – das schont die Leiste."
+      ]
+    },
+    "tempowechsel": {
+      "setup": "Mit 4 Hütchen ein Quadrat von 10 × 10 m markieren (ca. 13 große Schritte pro Seite).",
+      "steps": [
+        "Frei im Feld dribbeln, Ball eng führen, Blick hoch.",
+        "Immer wieder plötzlich 2–3 m antreten, dann abbremsen und die Richtung ändern.",
+        "Innen- und Außenseite und beide Füße nutzen, im Feld bleiben."
+      ],
+      "tips": [
+        "Antritte und Richtungswechsel mit dem angegebenen Tempo, nicht voll."
+      ]
+    },
+    "wand-paesse": {
+      "setup": "Wand, 5–10 m Abstand.",
+      "steps": [
+        "Ball hart und flach an die Wand spielen.",
+        "Abpraller annehmen, ordnen, nächster Pass."
+      ],
+      "tips": [
+        "Ein Ziel an der Wand festlegen (Fleck, Fuge) und treffen.",
+        "Standfuß neben den Ball, Fußgelenk fest."
+      ]
+    },
+    "1g1": {
+      "setup": "Kleines Feld (z. B. 15 × 20 m) mit zwei Mini- oder Hütchentoren, 1–3 Mitspieler.",
+      "steps": [
+        "Spielen, solange der Timer läuft, dann Pause.",
+        "Zwischen 1 gegen 1 und 2 gegen 2 wechseln."
+      ],
+      "tips": [
+        "Vor dem Abschluss die Kurzform der Routine: ein Atemzug + Ecke.",
+        "Richtungswechsel kontrolliert – Leiste im Blick."
+      ]
+    },
+    "einschiessen": {
+      "setup": "Ball, Tor, 12–16 m Abstand.",
+      "steps": [
+        "5 lockere Schüsse mit ca. 50–60 % Kraft.",
+        "Dabei schon die Routine üben: atmen, Ecke ansagen, schießen."
+      ],
+      "tips": [
+        "Werden nicht erfasst – nur zum Warmwerden."
+      ]
+    },
+    "ruhend": {
+      "setup": "Ball 12–16 m vor dem Tor hinlegen. Mehrere Bälle bereitlegen spart Zeit.",
+      "steps": [
+        "Vor jedem Schuss die Routine: 4 s ein, 6 s aus atmen, Ecke festlegen und laut ansagen.",
+        "Schießen, ohne dich umzuentscheiden.",
+        "In der App Routine, Zielzone und Tor eintragen."
+      ],
+      "tips": [
+        "Nach einem Fehlschuss der Reset: ausatmen, am Trikot ziehen, „Nächster Ball“.",
+        "Bei Druckstufe 3 (Challenge): 3 von 5 in die Zielzone, sonst 10 Liegestütze."
+      ]
+    },
+    "ruhend-schwach": {
+      "setup": "Wie bei den Schüssen vom ruhenden Ball.",
+      "steps": [
+        "Nur mit dem schwachen Fuß schießen, Routine wie immer.",
+        "Erst Genauigkeit, dann Kraft."
+      ],
+      "tips": [
+        "Zielzone nicht zu klein wählen – eine untere Ecke reicht."
+      ]
+    },
+    "a": {
+      "setup": "Bälle 16 m vor dem Tor.",
+      "steps": [
+        "Routine bei jedem Schuss: atmen, Ecke ansagen, schießen ohne Umentscheiden.",
+        "Jeden Schuss in der App erfassen."
+      ],
+      "tips": [
+        "Ab Phase 2 als Challenge: 3 von 5 in die Zielzone, sonst 10 Liegestütze."
+      ]
+    },
+    "b": {
+      "setup": "Slalom-Hütchen, die vor dem Strafraum enden. Bälle am Start bereitlegen.",
+      "steps": [
+        "Durch den Slalom dribbeln und den Ball nach dem letzten Hütchen vorlegen.",
+        "Kurzer Atemzug + Ecke ansagen, dann aus 14–18 m abschließen."
+      ],
+      "tips": [
+        "Erst die Routine, dann schießen – auch wenn du außer Atem bist. Genau das wird hier trainiert."
+      ]
+    },
+    "c": {
+      "setup": "Wand oder Partner seitlich vom Tor. Pro Winkel eine Position (z. B. links, Mitte, rechts).",
+      "steps": [
+        "Pass an die Wand, den Abpraller direkt aufs Tor schießen.",
+        "Schuss innerhalb des Zeitlimits.",
+        "Eine Serie pro Winkel."
+      ],
+      "tips": [
+        "Die Ecke schon festlegen, während der Ball zurückkommt."
+      ]
+    },
+    "d": {
+      "setup": "Bälle 14–16 m vor dem Tor.",
+      "steps": [
+        "Nur mit dem schwachen Fuß abschließen, Routine wie immer."
+      ],
+      "tips": [
+        "Ab Phase 2 als Challenge: 3 von 5 in die Zielzone."
+      ]
+    },
+    "e": {
+      "setup": "Ball 18–22 m vor dem Tor. Wenn möglich eine Mauer aus Stangen, Hütchen oder einem Dummy.",
+      "steps": [
+        "Vor jedem Freistoß die Routine: atmen, Ecke festlegen, ansagen.",
+        "Jeden Versuch in der App erfassen."
+      ],
+      "tips": [
+        "Abwechselnd Torwartecke und über die Mauer."
+      ]
+    },
+    "steckpass": {
+      "setup": "Zwei Hütchen als 1 m breites Tor, 15–20 m entfernt. Eine Wand dahinter spart Laufwege.",
+      "steps": [
+        "Ball flach durch das Hütchentor spielen – wie ein Steckpass in die Tiefe.",
+        "Erst alle Pässe mit rechts, dann mit links."
+      ],
+      "tips": [
+        "Vor dem Pass aufschauen, als würdest du einen Mitspieler suchen."
+      ]
+    },
+    "slalom-pass": {
+      "setup": "Slalom-Hütchen wie am Montag, dahinter das Hütchentor oder eine Wand.",
+      "steps": [
+        "Durch den Slalom dribbeln.",
+        "Direkt nach dem letzten Hütchen einen genauen Pass ins Tor oder an die Wand spielen."
+      ],
+      "tips": [
+        "Beim letzten Hütchen schon den Kopf heben."
+      ]
+    },
+    "steckpass-abschluss": {
+      "setup": "Ein Partner spielt dir den Steckpass in den Lauf.",
+      "steps": [
+        "Loslaufen und den Steckpass im Lauf mitnehmen.",
+        "Ein Atemzug + Ecke, dann abschließen."
+      ],
+      "tips": [
+        "Challenge: 3 von 5 in die Zielzone."
+      ]
+    },
+    "steckpass-tw": {
+      "setup": "Partner spielt den Steckpass, Torwart im Tor, jemand zählt mit oder filmt.",
+      "steps": [
+        "Steckpass mitnehmen, den Torwart lesen, abschließen.",
+        "Vor dem Schuss die Kurzform der Routine."
+      ]
+    },
+    "spielform": {
+      "setup": "Mit Mitspielern ein kleines Spiel auf ein Tor, z. B. 2 gegen 1 mit Torwart.",
+      "steps": [
+        "Spielen und jeden deiner Abschlüsse frei in der App erfassen (Routine, Zielzone, Tor)."
+      ],
+      "tips": [
+        "Druckstufe 4: Mitspieler oder Zuschauer zählen mit."
+      ]
+    },
+    "belastung": {
+      "setup": "Bälle schon vor dem Ausdauerblock ans Tor legen.",
+      "steps": [
+        "Direkt nach dem letzten Lauf zum Ball – nicht erst ausruhen.",
+        "Kurzform der Routine: ein Atemzug + Ecke, dann schießen."
+      ],
+      "tips": [
+        "Das ist die Spielsituation: müde und trotzdem ruhig abschließen."
+      ]
+    },
+    "rotslam": {
+      "setup": "Slamball (springt nicht zurück) oder schwerer Medizinball, freie Fläche, Matte.",
+      "steps": [
+        "Im Stand oder Kniestand den Ball mit beiden Händen über eine Schulter heben.",
+        "Mit einer Drehung des Oberkörpers diagonal neben dir kräftig auf den Boden werfen.",
+        "Ball aufnehmen, Seite wechseln. Jeder Wurf zählt als 1."
+      ],
+      "tips": [
+        "Die Kraft kommt aus Hüfte und Rumpf – wie beim Schuss.",
+        "Steht am Anfang, weil explosive Übungen frisch am besten klappen."
+      ]
+    },
+    "ballcurl": {
+      "setup": "Gymnastikball und Matte.",
+      "steps": [
+        "Rückenlage, Arme seitlich am Boden, Fersen auf dem Ball.",
+        "Hüfte hochdrücken, bis Schultern, Hüfte und Knie eine Linie bilden.",
+        "Ball mit den Fersen zum Po ziehen, dann langsam wieder wegrollen – die Hüfte bleibt oben."
+      ],
+      "tips": [
+        "Langsam zurückrollen (2–3 s), das bringt am meisten.",
+        "Krampf in der Wade: Fußspitzen zu dir ziehen."
+      ]
+    },
+    "pullthrough": {
+      "setup": "Kettlebell (oder Kurzhantel) und Matte.",
+      "steps": [
+        "Liegestützposition, Hände unter den Schultern, die Kettlebell neben einer Hand.",
+        "Mit der anderen Hand unter dem Körper durchgreifen und die Kettlebell auf die andere Seite ziehen.",
+        "Hand zurück, nächste Wiederholung mit der anderen Hand."
+      ],
+      "tips": [
+        "Die Hüfte bleibt ruhig und tief – nicht hin- und herschaukeln.",
+        "Füße breiter = leichter."
+      ]
+    },
+    "rollout": {
+      "setup": "Gymnastikball und Matte.",
+      "steps": [
+        "Kniestand, Unterarme auf dem Ball.",
+        "Ball langsam nach vorn rollen, bis der Körper fast gestreckt ist.",
+        "Mit Bauchspannung zurückrollen."
+      ],
+      "tips": [
+        "Kein Hohlkreuz – lieber weniger weit rollen.",
+        "Po leicht anspannen."
+      ]
+    },
+    "russian": {
+      "setup": "Medizinball oder Hantelscheibe, Matte.",
+      "steps": [
+        "Sitzen, Knie gebeugt, Oberkörper leicht nach hinten, Rücken lang.",
+        "Ball vor dem Bauch von einer Seite zur anderen führen, die Schultern drehen mit.",
+        "Jede Seite zählt als 1."
+      ],
+      "tips": [
+        "Schwerer: Füße vom Boden heben.",
+        "Kontrolliert drehen, nicht reißen."
+      ]
+    },
+    "copenhagen": {
+      "setup": "Bank (oder ein Partner hält dein Bein), Matte.",
+      "steps": [
+        "Seitstütz auf dem Unterarm neben der Bank. Das obere Bein liegt mit dem Knie auf der Bank (Kurzhebel).",
+        "Hüfte anheben, bis der Körper eine gerade Linie ist. Das untere Bein hängt locker.",
+        "Position halten, dann Seite wechseln."
+      ],
+      "tips": [
+        "Hüfte nicht nach hinten knicken lassen.",
+        "Ziehen in der Leiste = sofort aufhören und beim Abschluss eintragen."
+      ]
+    },
+    "antritt": {
+      "setup": "Zwei Markierungen im angegebenen Abstand (10 m ≈ 13 große Schritte).",
+      "steps": [
+        "Schrittstellung, Oberkörper leicht nach vorn.",
+        "Explosiv lossprinten: kurze, schnelle Schritte, kräftiger Armeinsatz.",
+        "Nach der Linie langsam auslaufen. Zurückgehen und erst wieder starten, wenn du frisch bist (ca. 60 s)."
+      ],
+      "tips": [
+        "Jeder Antritt soll schnell sein – lieber etwas länger Pause."
+      ]
+    },
+    "antritte": {
+      "setup": "Strecke im angegebenen Abstand, Ball.",
+      "steps": [
+        "Ball kurz vorlegen und mit Ball explosiv antreten.",
+        "Nach der Strecke auslaufen, zurückgehen = Pause."
+      ],
+      "tips": [
+        "Tempo wie angegeben, Ball bleibt unter Kontrolle."
+      ]
+    },
+    "ausdauer": {
+      "steps": [
+        "Zügig und gleichmäßig laufen, solange der Timer läuft.",
+        "In der Pause locker traben – nicht stehen bleiben oder gehen.",
+        "In der App einmal auf „▶ Start“ tippen: Laufen und Traben wechseln automatisch, mit Piepton."
+      ],
+      "tips": [
+        "RPE 7: anstrengend, aber kurze Sätze gehen noch. Nur noch einzelne Wörter? Langsamer laufen."
+      ]
+    },
+    "ausdauer-ball": {
+      "setup": "Freie Fläche oder Platz, Ball.",
+      "steps": [
+        "Mit Ball am Stück laufen und dribbeln: Richtungswechsel, Tempowechsel, Finten.",
+        "In der Pause locker traben.",
+        "In der App einmal auf „▶ Start“ – die Wechsel kommen automatisch mit Piepton."
+      ],
+      "tips": [
+        "RPE 8: hart, du kannst nur noch kurze Wörter sagen."
+      ]
+    },
+    "sprints30": {
+      "setup": "30 m abmessen.",
+      "steps": [
+        "Alle 30 s startet ein Sprint – die Zeit nach dem Sprint ist deine Pause.",
+        "Langsam zurückgehen und pünktlich wieder starten."
+      ],
+      "tips": [
+        "Jeder Sprint schnell, auch der letzte."
+      ]
+    },
+    "abwaermen": {
+      "steps": [
+        "Ca. 5 Minuten ganz locker traben.",
+        "Ca. 5 Minuten leicht dehnen und mobilisieren: Hüfte, Oberschenkel vorn und hinten, Waden."
+      ]
+    },
+    "locker-ball": {
+      "steps": [
+        "Ganz locker mit Ball dribbeln und jonglieren – nur zum Auslockern."
+      ]
+    },
+    "spaziergang": {
+      "steps": [
+        "Locker draußen gehen, so lange es sich gut anfühlt (z. B. 20–30 Minuten)."
+      ],
+      "tips": [
+        "Kein Training – nur Bewegung und frische Luft."
+      ]
+    },
+    "mobility": {
+      "steps": [
+        "Hüftkreisen und Beinpendeln, je ca. 10 pro Seite.",
+        "Tiefer Ausfallschritt, Hüfte nach vorn schieben, je ca. 30 s.",
+        "Seitlicher Ausfallschritt, langsam, je ca. 8.",
+        "Waden und Oberschenkel-Rückseite locker dehnen."
+      ],
+      "tips": [
+        "Leichtes Ziehen ist okay, Schmerz nicht – an der Leiste besonders vorsichtig."
+      ]
+    },
+    "t-ruhend": {
+      "setup": "10 Bälle, Tor, 16 m Abstand. Zielzonen vorher festlegen (z. B. die vier Ecken).",
+      "steps": [
+        "Nach dem kompletten Aufwärmen, mit vollem Einsatz.",
+        "Jeden Schuss in der App erfassen (Routine, Zielzone, Tor)."
+      ],
+      "tips": [
+        "Abstand und Zielzonen notieren – beim Endtest genauso."
+      ]
+    },
+    "t-dribbling": {
+      "setup": "Kurzer Dribbel-Parcours (z. B. 3–4 Hütchen) vor dem Strafraum, 10 Bälle.",
+      "steps": [
+        "Durch die Hütchen dribbeln, dann abschließen.",
+        "Jeden Versuch in der App erfassen."
+      ],
+      "tips": [
+        "Gleicher Aufbau beim Endtest."
+      ]
+    },
+    "t-direkt": {
+      "setup": "Ein Partner spielt zu, oder der Ball prallt von einer Wand zurück. 10 Bälle.",
+      "steps": [
+        "Das Zuspiel direkt (ohne Annahme) aufs Tor schießen.",
+        "Jeden Versuch in der App erfassen."
+      ]
+    },
+    "t-druck": {
+      "setup": "Wie „direkt nach Zuspiel“, dazu Druckstufe 4: jemand zählt laut mit oder das Handy filmt.",
+      "steps": [
+        "Direktschüsse, die Routine trotz Druck durchziehen.",
+        "Jeden Versuch erfassen – hier zählen Routine und Zielzone."
+      ]
+    },
+    "t-sprint10": {
+      "setup": "10 m abmessen. Ein Partner stoppt mit dem Handy, oder du filmst und liest die Zeit später ab.",
+      "steps": [
+        "Aus der Schrittstellung starten, die Zeit läuft ab der ersten Bewegung.",
+        "2–3 Versuche mit voller Pause, den besten eintragen."
+      ],
+      "tips": [
+        "Beim Endtest gleicher Untergrund und gleiche Schuhe."
+      ]
+    },
+    "t-5105": {
+      "setup": "3 Hütchen je 5 m Abstand, Zeitnahme wie beim 10-m-Sprint.",
+      "steps": [
+        "Start in der Mitte: 5 m zur einen Seite, Linie berühren, 10 m zur anderen, berühren, 5 m zurück durch die Mitte.",
+        "2 Versuche (je eine Startrichtung), den besten eintragen."
+      ],
+      "tips": [
+        "Nur nach komplettem Aufwärmen. Ziehen in der Leiste = abbrechen."
+      ]
+    },
+    "t-sprung": {
+      "setup": "Wand und Kreide oder ein Klebezettel.",
+      "steps": [
+        "Seitlich an die Wand stellen.",
+        "Aus dem Stand mit Armschwung hochspringen und so hoch wie möglich an die Wand tippen.",
+        "Die erreichte Höhe in cm messen. 3 Versuche, den besten eintragen."
+      ],
+      "tips": [
+        "Beim Endtest genauso messen."
+      ]
+    },
+    "t-wdh": {
+      "setup": "30 m abmessen, Stoppuhr, am besten ein Partner.",
+      "steps": [
+        "Alle 30 s startet ein Sprint über 30 m.",
+        "Alle 6 Zeiten notieren und unter „Tests“ eintragen – Durchschnitt und Abfall rechnet die App."
+      ],
+      "tips": [
+        "Jeder Sprint voll, auch der letzte."
+      ]
+    }
   }
 }

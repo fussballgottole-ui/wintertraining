@@ -1523,3 +1523,27 @@ textarea.input {
   border-color: var(--accent);
   box-shadow: inset 0 0 0 1px var(--accent);
 }
+
+/* ---------- Anleitung „So geht's“ ---------- */
+.guide {
+  margin-top: 6px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--surface-2);
+  font-size: 0.9rem;
+}
+.guide__setup {
+  margin: 0 0 6px;
+}
+.guide .list--steps {
+  margin: 0 0 6px;
+}
+.guide__tips {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  color: var(--muted);
+}
+.guide__tips li + li {
+  margin-top: 4px;
+}

@@ -167,6 +167,18 @@ describe('App: eine Einheit komplett protokollieren', () => {
     expect(await screen.findByText('Erholung + Visualisierung')).toBeTruthy();
   });
 
+  it('klappt bei einer Übung die Anleitung „So geht\'s“ auf', async () => {
+    const user = userEvent.setup();
+    renderApp('#/tag/2026-12-26');
+    const card = (await screen.findByText('5-10-5-Lauf')).closest('li')!;
+    expect(within(card).queryByText('Start am mittleren Hütchen.')).toBeNull();
+    await user.click(within(card).getByRole('button', { name: "So geht's" }));
+    expect(within(card).getByText('Start am mittleren Hütchen.')).toBeTruthy();
+    expect(within(card).getByText(/3 Hütchen in einer Reihe, je 5 m Abstand/)).toBeTruthy();
+    await user.click(within(card).getByRole('button', { name: "So geht's ausblenden" }));
+    expect(within(card).queryByText('Start am mittleren Hütchen.')).toBeNull();
+  });
+
   describe('Zeitübung mit Timer', () => {
     afterEach(() => {
       vi.useRealTimers();

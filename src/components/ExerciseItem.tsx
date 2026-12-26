@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { formatDose, formatRest, formatSeconds, setCount, shotTarget } from '../plan/plan';
+import { formatDose, formatRest, formatSeconds, guideFor, setCount, shotTarget } from '../plan/plan';
 import type { Exercise, Plan, TestSlot } from '../plan/types';
 import { restSegment, timedSetSegments } from '../logic/timerEngine';
 import { useTimer } from '../store/timer';
@@ -19,6 +19,8 @@ interface Props {
 export function ExerciseItem({ plan, exercise: ex, date, doneSets, onSetsChange, shotsLogged, locked, testSlot }: Props) {
   const timer = useTimer();
   const [showSteps, setShowSteps] = useState(false);
+  const [showGuide, setShowGuide] = useState(false);
+  const guide = guideFor(plan, ex);
   const sets = setCount(ex);
   const rest = formatRest(ex);
   const target = shotTarget(ex);
@@ -69,6 +71,35 @@ export function ExerciseItem({ plan, exercise: ex, date, doneSets, onSetsChange,
         </div>
       )}
       {ex.note && <div className="exercise__note">{ex.note}</div>}
+
+      {guide && (
+        <>
+          <button type="button" className="linkish" onClick={() => setShowGuide((s) => !s)} aria-expanded={showGuide}>
+            {showGuide ? 'So geht\'s ausblenden' : 'So geht\'s'}
+          </button>
+          {showGuide && (
+            <div className="guide">
+              {guide.setup && (
+                <p className="guide__setup">
+                  <strong>Aufbau:</strong> {guide.setup}
+                </p>
+              )}
+              <ol className="list list--steps">
+                {guide.steps.map((s) => (
+                  <li key={s}>{s}</li>
+                ))}
+              </ol>
+              {guide.tips && guide.tips.length > 0 && (
+                <ul className="guide__tips">
+                  {guide.tips.map((t) => (
+                    <li key={t}>💡 {t}</li>
+                  ))}
+                </ul>
+              )}
+            </div>
+          )}
+        </>
+      )}
 
       {ex.tool === 'warmup' && (
         <>

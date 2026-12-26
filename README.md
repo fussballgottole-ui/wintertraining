@@ -46,6 +46,7 @@ z. B. beim Handywechsel.
   läuft nach „▶ Start“ alles von selbst: Satz → Piep → Pause → Piep → nächster Satz, und die Sätze
   werden abgehakt. Steht im Plan keine Pause (z. B. Plank), startet nur der nächste Satz.
   Bei „pro Seite“ gibt es 5 s zum Seitenwechsel.
+- **So geht's:** Bei jeder Übung lässt sich eine Anleitung aufklappen (Aufbau, Ablauf, Tipps).
 - **Einheit ersetzen:** Wenn du an einem Trainingstag etwas anderes machst (z. B. Mannschaftstraining
   oder ein Spiel), tippst du auf „Einheit ersetzen“. Das gilt nur für diesen Tag. Die Einheit zählt für die
   Steigerungsregel als erledigt, ihr RPE aber nicht für den Zielbereich. Die Leiste zählt wie immer.
@@ -87,6 +88,8 @@ steht in `src/plan/types.ts`. Die wichtigsten:
 - `weeks`: Woche → Tag (`mo` … `so`) → Blöcke → Übungen mit `sets`, `reps`, `durationSec`,
   `restSec`, `shots` (Schüsse pro Serie), `pressureLevel`, `intensity`, `note`
 - `mental`, `pressureLadder`, `progressionRule`, `groinRule`, `warmup`, `tests`: Regeln und Texte
+- `guides`: Anleitungen „So geht's“ je Übungs-ID (`setup`, `steps`, `tips`). Eine Übung kann mit
+  `guideId` auf eine andere Anleitung zeigen. Ein Test prüft, dass jede Übung eine Anleitung hat.
 - `mental.visualizationTest`: Szenen, Fragen, Tipps, Skala und Bewertungsstufen des Visualisierungs-Tests
 
 Nach einer Änderung `npm test` ausführen. Ein Test prüft, ob der Plan gültig ist (z. B. doppelte

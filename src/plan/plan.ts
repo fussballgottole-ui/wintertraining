@@ -1,6 +1,6 @@
 // Laden, Prüfen und Anzeigen des Plans.
 import planJson from '../data/plan.json';
-import { DAY_KEYS, type Exercise, type Plan } from './types';
+import { DAY_KEYS, type Exercise, type ExerciseGuide, type Plan } from './types';
 
 export const defaultPlan = planJson as unknown as Plan;
 
@@ -143,7 +143,27 @@ export function validatePlan(input: unknown): string[] {
     errors.push('"groinRule.lockHours" fehlt.');
   }
   if (!isObj(p.progressionRule)) errors.push('"progressionRule" fehlt.');
+  if (p.guides !== undefined) {
+    if (!isObj(p.guides)) errors.push('"guides" muss ein Objekt sein.');
+    else {
+      for (const [id, g] of Object.entries(p.guides as Record<string, unknown>)) {
+        const guide = g as Record<string, unknown>;
+        if (!isObj(guide) || !Array.isArray(guide.steps) || guide.steps.length === 0 || !guide.steps.every(isStr)) {
+          errors.push(`guides.${id}: "steps" braucht mindestens einen Schritt (Text).`);
+        } else if (guide.tips !== undefined && (!Array.isArray(guide.tips) || !guide.tips.every(isStr))) {
+          errors.push(`guides.${id}: "tips" muss eine Liste von Texten sein.`);
+        } else if (guide.setup !== undefined && !isStr(guide.setup)) {
+          errors.push(`guides.${id}: "setup" muss ein Text sein.`);
+        }
+      }
+    }
+  }
   return errors;
+}
+
+/** Anleitung zu einer Übung (oder undefined). */
+export function guideFor(plan: Plan, ex: Exercise): ExerciseGuide | undefined {
+  return plan.guides?.[ex.guideId ?? ex.id];
 }
 
 /** Wochenlängen, die der Plan anbietet, z. B. [4, 6]. */
