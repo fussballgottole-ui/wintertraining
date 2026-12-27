@@ -2,7 +2,7 @@ import { Button, Card, Check, PageHeader, Pill, Stat } from '../components/ui';
 import { addDays, formatFull, formatShort } from '../logic/dates';
 import { evaluateWeek, isDone, verdictText } from '../logic/progression';
 import { computeRates, formatPercent } from '../logic/quotes';
-import { calendarWeekOf, datesOfWeek, getPlanWeek, getSchedule, planEnd, sessionKeyOf, shotTarget, swapPartner, weekSequence } from '../logic/schedule';
+import { calendarWeekOf, datesOfWeek, getPlanDay, getPlanWeek, getSchedule, planEnd, sessionKeyOf, shotTarget, swapPartner, weekSequence } from '../logic/schedule';
 import { DAY_KEYS, DAY_NAMES } from '../plan/types';
 import { useToday } from '../router';
 import { useStore } from '../store/AppStore';
@@ -58,7 +58,8 @@ export function WeekScreen({ week }: { week?: number }) {
         <ul className="weeklog">
           {DAY_KEYS.map((key, i) => {
             const date = dates[i];
-            const session = info.week.days[sessionKeyOf(settings, date)];
+            const pd = getPlanDay(plan, settings, date);
+            const session = pd.status === 'active' ? pd.session : info.week.days[sessionKeyOf(settings, date)];
             const log = data.logs[date];
             const done = isDone(log);
             const rates = computeRates(log?.shots ?? []);

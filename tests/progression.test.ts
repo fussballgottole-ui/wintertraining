@@ -146,6 +146,19 @@ describe('Getauschte Tage', () => {
   });
 });
 
+describe('Nachgeholter Starttest', () => {
+  it('zählt als Montags-Einheit, der RPE (voller Einsatz) aber nicht für den Zielbereich', () => {
+    const moved = { ...settings6, startTestDate: '2026-12-28' };
+    const w2 = ['2026-12-28', '2026-12-29', '2026-12-31', '2027-01-02'];
+    const logs = w2.map((d, i) => log(d, { rpe: i === 0 ? 9 : 7 }, moved));
+    const ev = evaluateWeek(plan, moved, 1, toRecord(logs), '2027-01-04')!;
+    expect(ev.sessions.ok).toBe(true);
+    expect(ev.rpe.ok).toBe(true);
+    expect(ev.rpe.detail).toContain('Testtage zählen hier nicht');
+    expect(ev.verdict).toBe('progress');
+  });
+});
+
 describe('Druck-Leiter', () => {
   it('hält eine Stufe, wenn die Routine-Quote unter 70 % liegt', () => {
     const shots = [

@@ -136,3 +136,31 @@ describe('Einheit verschieben (Tage tauschen)', () => {
     expect(active('2026-12-28', cross).swappedWith).toBeUndefined();
   });
 });
+
+describe('Starttest nachholen', () => {
+  const moved = { ...settings6, startTestDate: '2026-12-28' };
+
+  it('legt den Starttest auf Montag von Woche 2 und ersetzt dort die geplante Einheit', () => {
+    const mo = active('2026-12-28', moved);
+    expect(mo.session.title).toBe('Starttest');
+    expect(mo.session.type).toBe('training');
+    expect(mo.movedTestFrom).toBe('2026-12-24');
+    expect(mo.replacedByTest).toContain('Technik und Dribbling');
+    expect(mo.session.blocks.map((b) => b.kind)).toEqual(['prep', 'test']);
+    expect(testDates(plan, moved, 'start')).toEqual(['2026-12-28']);
+  });
+
+  it('nimmt den Test aus dem ursprünglichen Donnerstag heraus', () => {
+    const doTag = active('2026-12-24', moved);
+    expect(doTag.testMovedTo).toBe('2026-12-28');
+    expect(doTag.session.blocks.some((b) => b.testSlot === 'start')).toBe(false);
+    expect(doTag.session.notes ?? []).toEqual([]);
+    expect(doTag.session.title).toContain('Zehner- und Stürmertraining');
+  });
+
+  it('ändert nichts, wenn der Termin dem geplanten entspricht', () => {
+    const same = { ...settings6, startTestDate: '2026-12-24' };
+    expect(active('2026-12-24', same).session.blocks.some((b) => b.testSlot === 'start')).toBe(true);
+    expect(testDates(plan, same, 'start')).toEqual(['2026-12-24']);
+  });
+});

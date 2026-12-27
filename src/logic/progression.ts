@@ -3,7 +3,7 @@ import { DAY_KEYS, DAY_NAMES, type DayKey, type Plan } from '../plan/types';
 import type { ISODate } from './dates';
 import type { SessionLog, Settings } from './model';
 import { computeRates, ratesByPressure, type LevelRates, type Rates } from './quotes';
-import { datesOfWeek, dayKeyOf, getPlanWeek, sessionDate, type PlanWeek } from './schedule';
+import { datesOfWeek, dayKeyOf, getPlanDay, getPlanWeek, sessionDate, type PlanWeek } from './schedule';
 
 export interface Check {
   ok: boolean;
@@ -91,13 +91,18 @@ export function evaluateWeek(
   const doneWithRpe = required
     .map((r) => logs[r.date])
     .filter((l): l is SessionLog => isDone(l) && typeof l.rpe === 'number');
-  // Ersatz-Einheiten (z. B. Mannschaftstraining) zählen nicht für den Zielbereich
-  const doneRequired = doneWithRpe.filter((l) => !l.replacement);
-  const replacedCount = doneWithRpe.length - doneRequired.length;
+  // Ersatz-Einheiten (z. B. Mannschaftstraining) und Testtage (voller Einsatz) zählen nicht für den Zielbereich
+  const isTestDay = (d: ISODate) => {
+    const pd = getPlanDay(plan, settings, d);
+    return pd.status === 'active' && pd.session.blocks.some((b) => b.testSlot);
+  };
+  const testCount = doneWithRpe.filter((l) => !l.replacement && isTestDay(l.date)).length;
+  const doneRequired = doneWithRpe.filter((l) => !l.replacement && !isTestDay(l.date));
+  const replacedCount = doneWithRpe.length - doneRequired.length - testCount;
   const rpeValues = doneRequired.map((l) => l.rpe as number);
   let rpe: Check;
-  if (rpeValues.length === 0 && replacedCount > 0) {
-    rpe = { ok: true, detail: 'Nur Ersatz-Einheiten – kein RPE aus dem Plan zu prüfen' };
+  if (rpeValues.length === 0 && replacedCount + testCount > 0) {
+    rpe = { ok: true, detail: 'Nur Ersatz-Einheiten oder Tests – kein RPE aus dem Plan zu prüfen' };
   } else if (rpeValues.length === 0) {
     rpe = { ok: false, detail: `Noch kein RPE eingetragen (Ziel ${min}–${max})` };
   } else if (rule.rpeCheck === 'average') {
@@ -122,6 +127,9 @@ export function evaluateWeek(
 
   if (replacedCount > 0 && rpeValues.length > 0) {
     rpe = { ...rpe, detail: `${rpe.detail} (Ersatz-Einheiten wie Mannschaftstraining zählen hier nicht)` };
+  }
+  if (testCount > 0 && rpeValues.length > 0) {
+    rpe = { ...rpe, detail: `${rpe.detail} (Testtage zählen hier nicht)` };
   }
 
   // 3. Leiste bei 0?

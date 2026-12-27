@@ -203,6 +203,23 @@ describe('App: eine Einheit komplett protokollieren', () => {
     });
   });
 
+  it('holt den verpassten Starttest am Montag nach und kann es rückgängig machen', async () => {
+    const user = userEvent.setup();
+    window.history.replaceState(null, '', '/?heute=2026-12-28');
+    renderApp('#/tag/2026-12-28');
+    expect(await screen.findByText('📏 Starttest nachholen?')).toBeTruthy();
+    await user.click(screen.getByRole('button', { name: 'Starttest an diesem Tag machen' }));
+
+    expect(await screen.findByText('📏 Heute: Starttest nachholen')).toBeTruthy();
+    expect(screen.getByText('Schusstest: ruhender Ball aus 16 m')).toBeTruthy();
+    expect(screen.queryByText('Wandpässe rechts/links')).toBeNull();
+    expect(stored().settings.startTestDate).toBe('2026-12-28');
+
+    await user.click(screen.getByRole('button', { name: 'Rückgängig' }));
+    expect(await screen.findByText('Wandpässe rechts/links')).toBeTruthy();
+    expect(stored().settings.startTestDate).toBeUndefined();
+  });
+
   describe('Zeitübung mit Timer', () => {
     afterEach(() => {
       vi.useRealTimers();

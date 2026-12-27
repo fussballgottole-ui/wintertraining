@@ -62,6 +62,7 @@ export function parseBackup(text: string): ParseResult {
         breakWeeks: s.breakWeeks,
         repeatWeeks: Array.isArray(s.repeatWeeks) ? s.repeatWeeks.filter((n) => typeof n === 'number') : [],
         ...(s.soundMode === 'always' || s.soundMode === 'mix' ? { soundMode: s.soundMode } : {}),
+        ...(typeof s.startTestDate === 'string' && isValidISO(s.startTestDate) ? { startTestDate: s.startTestDate } : {}),
         ...(Array.isArray(s.swaps)
           ? {
               swaps: s.swaps.filter(

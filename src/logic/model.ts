@@ -22,6 +22,11 @@ export interface Settings {
    * Die Einheit vom 24. findet am 23. statt und umgekehrt.
    */
   swaps?: [ISODate, ISODate][];
+  /**
+   * Starttest an einem anderen Tag nachholen (z. B. weil er auf Heiligabend fiel).
+   * Er ersetzt an diesem Tag die geplante Einheit.
+   */
+  startTestDate?: ISODate;
 }
 
 export interface Shot {

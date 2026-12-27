@@ -46,6 +46,9 @@ z. B. beim Handywechsel.
   läuft nach „▶ Start“ alles von selbst: Satz → Piep → Pause → Piep → nächster Satz, und die Sätze
   werden abgehakt. Steht im Plan keine Pause (z. B. Plank), startet nur der nächste Satz.
   Bei „pro Seite“ gibt es 5 s zum Seitenwechsel.
+- **Starttest nachholen:** Fehlt der Starttest, bietet die App ihn in den 2 Wochen danach an jedem Tag an
+  („Starttest an diesem Tag machen“). Er ersetzt dort die geplante Einheit und zählt als erledigt. An Testtagen
+  zählt der RPE nicht für den Zielbereich der Steigerungsregel, weil du mit vollem Einsatz testest.
 - **So geht's:** Bei jeder Übung lässt sich eine Anleitung aufklappen (Aufbau, Ablauf, Tipps).
 - **Einheit ersetzen:** Wenn du an einem Trainingstag etwas anderes machst (z. B. Mannschaftstraining
   oder ein Spiel), tippst du auf „Einheit ersetzen“. Das gilt nur für diesen Tag. Die Einheit zählt für die

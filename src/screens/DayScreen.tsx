@@ -3,11 +3,11 @@ import { ExerciseItem } from '../components/ExerciseItem';
 import { GroinWarning } from '../components/GroinWarning';
 import { RoutineCard } from '../components/RoutineCard';
 import { Button, Card, LinkButton, PageHeader, Pill, Stat } from '../components/ui';
-import { addDays, formatDayShort, formatFull, formatLong } from '../logic/dates';
+import { addDays, diffDays, formatDayShort, formatFull, formatLong } from '../logic/dates';
 import { groinStatus } from '../logic/groin';
 import { hasLogData, isDone } from '../logic/progression';
 import { computeRates, formatPercent } from '../logic/quotes';
-import { datesOfWeek, getPlanDay, sessionKeyOf, swapPartner } from '../logic/schedule';
+import { datesOfWeek, getPlanDay, plannedTestDates, sessionKeyOf, swapPartner } from '../logic/schedule';
 import { setCount, shotTarget } from '../plan/plan';
 import type { Exercise } from '../plan/types';
 import type { Settings } from '../logic/model';
@@ -105,6 +105,19 @@ export function DayScreen({ date }: { date?: string }) {
   const replaced = log?.replacement;
   const showBlocks = !replaced || showPlanned;
 
+  // Starttest verpasst? Dann an diesem Tag nachholen (bis 2 Wochen nach dem geplanten Termin)
+  const plannedStart = plannedTestDates(plan, data.settings, 'start')[0];
+  const startTestMissing =
+    !data.tests.start && !Object.values(data.logs).some((l) => l.shots.some((s) => s.testSlot === 'start'));
+  const canCatchUpTest =
+    Boolean(plannedStart) &&
+    !data.settings.startTestDate &&
+    startTestMissing &&
+    day > plannedStart &&
+    diffDays(plannedStart, day) <= 14 &&
+    day >= today &&
+    !hasLogData(log);
+
   return (
     <>
       <PageHeader title={title} sub={sub} />
@@ -121,6 +134,36 @@ export function DayScreen({ date }: { date?: string }) {
       </div>
 
       {groin.locked && <GroinWarning plan={plan} status={groin} compact />}
+
+      {canCatchUpTest && (
+        <Card tone="warn" title="📏 Starttest nachholen?">
+          <p className="small">
+            Dein Starttest (geplant am {formatDayShort(plannedStart)}) fehlt noch. Du brauchst ihn für den Vergleich mit dem Endtest. Machst du ihn an
+            diesem Tag, ersetzt er die geplante Einheit „{session.title}“.
+          </p>
+          <Button variant="primary" onClick={() => updateSettings({ startTestDate: day })}>
+            Starttest an diesem Tag machen
+          </Button>
+        </Card>
+      )}
+      {planDay.movedTestFrom && (
+        <Card tone="accent" title="📏 Heute: Starttest nachholen">
+          <p className="small">
+            Geplant war er am {formatDayShort(planDay.movedTestFrom)} – heute ersetzt er „{planDay.replacedByTest}“ und zählt als erledigte Einheit.
+            Der RPE zählt an Testtagen nicht für den Zielbereich.
+          </p>
+          {!hasLogData(log) && (
+            <Button small variant="ghost" onClick={() => updateSettings({ startTestDate: undefined })}>
+              Rückgängig
+            </Button>
+          )}
+        </Card>
+      )}
+      {planDay.testMovedTo && (
+        <Card>
+          <p className="small">📏 Der Starttest wurde auf {formatDayShort(planDay.testMovedTo)} verschoben.</p>
+        </Card>
+      )}
 
       <Card
         className="session"
@@ -190,10 +233,10 @@ export function DayScreen({ date }: { date?: string }) {
         </Card>
       )}
 
-      {!replaced && !done && (
+      {!replaced && !done && !planDay.movedTestFrom && (
         <ReplaceSession training={training} onReplace={(r) => updateLog(day, (l) => ({ ...l, replacement: r }))} />
       )}
-      {!planDay.swappedWith && !hasLogData(log) && (
+      {!planDay.swappedWith && !planDay.movedTestFrom && !hasLogData(log) && (
         <MoveSession
           day={day}
           settings={data.settings}

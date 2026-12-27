@@ -132,6 +132,12 @@ export type PlanDay =
       sessionKey: DayKey;
       /** Getauscht mit diesem Datum */
       swappedWith?: ISODate;
+      /** Heute wird der Starttest nachgeholt (geplant war er an diesem Datum) */
+      movedTestFrom?: ISODate;
+      /** Titel der Einheit, die der nachgeholte Starttest heute ersetzt */
+      replacedByTest?: string;
+      /** Der Starttest dieses Tages wurde auf dieses Datum verschoben */
+      testMovedTo?: ISODate;
       session: Session;
     } & PlanWeek);
 
@@ -148,8 +154,8 @@ export function getPlanDay(plan: Plan, settings: Settings, date: ISODate): PlanD
   const dayKey = dayKeyOf(date);
   const partner = swapPartner(settings, date);
   const sessionKey = partner ? dayKeyOf(partner) : dayKey;
-  return {
-    status: 'active',
+  const base = {
+    status: 'active' as const,
     date,
     dayKey,
     sessionKey,
@@ -157,6 +163,41 @@ export function getPlanDay(plan: Plan, settings: Settings, date: ISODate): PlanD
     session: info.week.days[sessionKey],
     ...info,
   };
+
+  // Starttest nachholen: an startTestDate ersetzt er die Einheit, am ursprünglichen Tag fällt er weg
+  const moved = settings.startTestDate;
+  if (!moved) return base;
+  const original = plannedTestDates(plan, settings, 'start');
+  if (original.length === 0 || original.includes(moved)) return base;
+  if (date === moved) {
+    const src = getPlanDay(plan, { ...settings, startTestDate: undefined }, original[0]);
+    if (src.status !== 'active') return base;
+    const prep = src.session.blocks.find((b) => b.kind === 'prep');
+    const tests = src.session.blocks.filter((b) => b.testSlot === 'start');
+    return {
+      ...base,
+      movedTestFrom: original[0],
+      replacedByTest: base.session.title,
+      session: {
+        title: 'Starttest',
+        type: 'training',
+        notes: (src.session.notes ?? []).filter((n) => n.includes('Starttest')),
+        blocks: [...(prep ? [prep] : []), ...tests],
+      },
+    };
+  }
+  if (original.includes(date)) {
+    return {
+      ...base,
+      testMovedTo: moved,
+      session: {
+        ...base.session,
+        notes: (base.session.notes ?? []).filter((n) => !n.includes('Starttest')),
+        blocks: base.session.blocks.filter((b) => b.testSlot !== 'start'),
+      },
+    };
+  }
+  return base;
 }
 
 /** Letzter Tag des Plans (Sonntag der letzten Woche, inkl. Wiederholungen). */
@@ -183,8 +224,17 @@ export function shotTarget(week: WeekTemplate, phase: Phase) {
   return week.shotsPerWeek ?? phase.shotsPerWeek;
 }
 
-/** Datum, an dem in einer Woche ein Testblock liegt (z. B. Starttest am Do von Woche 1). */
+/** Testtage – mit nachgeholtem Starttest, falls eingestellt. */
 export function testDates(plan: Plan, settings: Settings, slot: 'start' | 'end'): ISODate[] {
+  if (slot === 'start' && settings.startTestDate) {
+    const original = plannedTestDates(plan, settings, 'start');
+    if (original.length > 0 && !original.includes(settings.startTestDate)) return [settings.startTestDate];
+  }
+  return plannedTestDates(plan, settings, slot);
+}
+
+/** Datum, an dem laut Plan ein Testblock liegt (z. B. Starttest am Do von Woche 1). */
+export function plannedTestDates(plan: Plan, settings: Settings, slot: 'start' | 'end'): ISODate[] {
   const schedule = getSchedule(plan, settings.breakWeeks);
   const seq = weekSequence(schedule.length, settings.repeatWeeks);
   const result: ISODate[] = [];
