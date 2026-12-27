@@ -50,7 +50,9 @@ z. B. beim Handywechsel.
 - **Einheit ersetzen:** Wenn du an einem Trainingstag etwas anderes machst (z. B. Mannschaftstraining
   oder ein Spiel), tippst du auf „Einheit ersetzen“. Das gilt nur für diesen Tag. Die Einheit zählt für die
   Steigerungsregel als erledigt, ihr RPE aber nicht für den Zielbereich. Die Leiste zählt wie immer.
-  Die geplanten Übungen lassen sich trotzdem einblenden.
+  Die geplanten Übungen lassen sich trotzdem einblenden. An Ruhetagen heißt der Link „Heute doch trainiert
+  oder gekickt? Eintragen“, z. B. für „Mit Freunden kicken“. Ruhetage zählen nicht für die Steigerungsregel,
+  die Leiste schon.
 - **Einheit verschieben:** Eine Einheit mit einem anderen Tag derselben Woche tauschen, z. B. wenn ein
   Feiertag dazwischenkommt. Die Steigerungsregel und die Testtermine zählen die Einheit dann am neuen Tag.
   „Tausch rückgängig“ geht, solange noch nichts eingetragen ist.

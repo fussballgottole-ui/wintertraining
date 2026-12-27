@@ -153,11 +153,12 @@ export function DayScreen({ date }: { date?: string }) {
         )}
       </Card>
 
-      {training && replaced && (
+      {replaced && (
         <Card tone="accent" title={`🔁 Heute: ${replaced.title}${replaced.note ? ` (${replaced.note})` : ''}`}>
           <p className="small">
-            Statt „{session.title}“ – gilt nur für diesen Tag. Zählt für die Steigerungsregel als erledigte Einheit, der RPE aber nicht
-            für den Zielbereich.
+            {training
+              ? `Statt „${session.title}“ – gilt nur für diesen Tag. Zählt für die Steigerungsregel als erledigte Einheit, der RPE aber nicht für den Zielbereich.`
+              : `Statt „${session.title}“ – gilt nur für diesen Tag. Ruhetage zählen nicht für die Steigerungsregel, die Leiste aber schon.`}
           </p>
           <div className="row">
             <Button small variant="ghost" onClick={() => setShowPlanned((v) => !v)} aria-expanded={showPlanned}>
@@ -189,7 +190,9 @@ export function DayScreen({ date }: { date?: string }) {
         </Card>
       )}
 
-      {training && !replaced && !done && <ReplaceSession onReplace={(r) => updateLog(day, (l) => ({ ...l, replacement: r }))} />}
+      {!replaced && !done && (
+        <ReplaceSession training={training} onReplace={(r) => updateLog(day, (l) => ({ ...l, replacement: r }))} />
+      )}
       {!planDay.swappedWith && !hasLogData(log) && (
         <MoveSession
           day={day}
@@ -263,17 +266,20 @@ export function DayScreen({ date }: { date?: string }) {
   );
 }
 
-const REPLACEMENTS = ['Mannschaftstraining', 'Spiel'];
+const REPLACEMENTS = ['Mannschaftstraining', 'Spiel', 'Mit Freunden kicken'];
 
-/** Einheit für diesen einen Tag durch etwas anderes ersetzen (z. B. Mannschaftstraining). */
-function ReplaceSession({ onReplace }: { onReplace: (r: { title: string; note?: string }) => void }) {
+/**
+ * Einheit für diesen einen Tag durch etwas anderes ersetzen (z. B. Mannschaftstraining).
+ * An Ruhetagen: eintragen, wenn du doch etwas gemacht hast (z. B. mit Freunden kicken).
+ */
+function ReplaceSession({ training, onReplace }: { training: boolean; onReplace: (r: { title: string; note?: string }) => void }) {
   const [open, setOpen] = useState(false);
-  const [title, setTitle] = useState(REPLACEMENTS[0]);
+  const [title, setTitle] = useState(training ? REPLACEMENTS[0] : REPLACEMENTS[2]);
   const [note, setNote] = useState('');
   if (!open) {
     return (
       <button type="button" className="linkish replace-link" onClick={() => setOpen(true)}>
-        Heute etwas anderes gemacht? Einheit ersetzen
+        {training ? 'Heute etwas anderes gemacht? Einheit ersetzen' : 'Heute doch trainiert oder gekickt? Eintragen'}
       </button>
     );
   }
@@ -293,7 +299,7 @@ function ReplaceSession({ onReplace }: { onReplace: (r: { title: string; note?: 
       </label>
       <label className="field">
         <span className="field__label">Notiz (optional)</span>
-        <input className="input" value={note} onChange={(e) => setNote(e.target.value)} placeholder="z. B. Halle" />
+        <input className="input" value={note} onChange={(e) => setNote(e.target.value)} placeholder={training ? 'z. B. Halle' : 'z. B. 2 Touch, Lattenschießen'} />
       </label>
       <div className="row">
         <Button

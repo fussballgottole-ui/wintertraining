@@ -59,7 +59,7 @@ export function FinishScreen({ date, abort }: { date: string; abort: boolean }) 
     }
     updateLog(date, (l) => ({
       ...l,
-      rpe: training ? rpe : l.rpe,
+      rpe: training || replaced ? rpe : l.rpe,
       groin,
       nervousNote: nervous.trim(),
       journal: journal.map((j) => j.trim()),
@@ -102,7 +102,7 @@ export function FinishScreen({ date, abort }: { date: string; abort: boolean }) 
       </Card>
 
       <Card>
-        {training && (
+        {(training || replaced) && (
           <ScaleInput
             label="RPE (Anstrengung)"
             hint={

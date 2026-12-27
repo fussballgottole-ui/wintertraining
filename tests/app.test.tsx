@@ -179,6 +179,30 @@ describe('App: eine Einheit komplett protokollieren', () => {
     expect(within(card).queryByText('Start am mittleren Hütchen.')).toBeNull();
   });
 
+  it('trägt am Ruhetag „Mit Freunden kicken“ ein (z. B. 2 Touch)', async () => {
+    const user = userEvent.setup();
+    renderApp('#/tag/2026-12-27');
+    await screen.findByText('Spaziergang');
+    await user.click(screen.getByRole('button', { name: 'Heute doch trainiert oder gekickt? Eintragen' }));
+    expect(screen.getByRole('radio', { name: 'Mit Freunden kicken' }).getAttribute('aria-checked')).toBe('true');
+    await user.type(screen.getByPlaceholderText(/2 Touch/), '2 Touch Challenges');
+    await user.click(screen.getByRole('button', { name: 'Ersetzen' }));
+    expect(await screen.findByText('🔁 Heute: Mit Freunden kicken (2 Touch Challenges)')).toBeTruthy();
+    expect(screen.getByText(/Ruhetage zählen nicht für die Steigerungsregel/)).toBeTruthy();
+
+    await user.click(screen.getByRole('link', { name: 'Mit Freunden kicken abschließen' }));
+    await screen.findByText('Lernjournal');
+    await user.click(screen.getByRole('radio', { name: 'RPE (Anstrengung) 5' }));
+    await user.click(screen.getByRole('radio', { name: 'Leiste (0–10) 0' }));
+    await user.click(screen.getByRole('button', { name: 'Speichern' }));
+    expect(await screen.findByText('Einheit erledigt ✓')).toBeTruthy();
+    expect(stored().logs['2026-12-27']).toMatchObject({
+      replacement: { title: 'Mit Freunden kicken', note: '2 Touch Challenges' },
+      rpe: 5,
+      groin: 0,
+    });
+  });
+
   describe('Zeitübung mit Timer', () => {
     afterEach(() => {
       vi.useRealTimers();
